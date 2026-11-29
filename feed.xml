@@ -7,6 +7,14 @@
   <language>ko</language>
   <atom:link href="https://field.ynote.co.kr/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>전선 압착기 사용법: 단자 색깔·규격 맞추기와 압착 불량 확인하는 법</title>
+    <link>https://field.ynote.co.kr/posts/2026-11-30-wire-crimper-terminal-crimping-guide.html</link>
+    <guid>https://field.ynote.co.kr/posts/2026-11-30-wire-crimper-terminal-crimping-guide.html</guid>
+    <pubDate>Sun, 29 Nov 2026 18:00:00 GMT</pubDate>
+    <category>장비·공구</category>
+    <description>전선 압착기 사용법을 단자 규격(1.25-4 뜻)과 색깔 맞추기, 라쳇 압착 6단계, 당김 시험과 흔한 압착 불량 확인법까지 현장 순서대로 정리했어요.</description>
+  </item>
+  <item>
     <title>산업안전지도사 2차 답안 작성법: 단답형·논술형 손 답안 연습 루틴</title>
     <link>https://field.ynote.co.kr/posts/2026-11-27-industrial-safety-consultant-second-exam-answer-writing.html</link>
     <guid>https://field.ynote.co.kr/posts/2026-11-27-industrial-safety-consultant-second-exam-answer-writing.html</guid>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 12 Nov 2026 18:00:00 GMT</pubDate>
     <category>장비·공구</category>
     <description>전동호이스트 사용법을 정리했어요. 펜던트 스위치 조작, 작업 전 점검 순서, 상한 리밋 스위치 확인과 체인 교체 기준을 담았어요.</description>
-  </item>
-  <item>
-    <title>야간 근무 중 졸음 쫓는 법: 새벽 3~5시 고비를 넘기는 현실 요령</title>
-    <link>https://field.ynote.co.kr/posts/2026-11-13-night-shift-sleepiness-3am-5am-tips.html</link>
-    <guid>https://field.ynote.co.kr/posts/2026-11-13-night-shift-sleepiness-3am-5am-tips.html</guid>
-    <pubDate>Thu, 12 Nov 2026 18:00:00 GMT</pubDate>
-    <category>현장 생활</category>
-    <description>야간 근무 중 졸음 쫓는 법을 정리했어요. 새벽 3~5시가 가장 졸린 이유, 출근 전 낮잠, 근무 중 요령 7가지와 위험 작업 규칙을 담았어요.</description>
   </item>
 </channel>
 </rss>

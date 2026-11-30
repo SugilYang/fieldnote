@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="naver-site-verification" content="c254b450f730ddc6064c4494834efa93d383bd94">
-<title>클램프미터 사용법: 선 하나만 거는 이유, 부하·누설 전류 재기 | 현장노트</title>
-<meta name="description" content="클램프 미터의 원리와 멀티미터와의 역할 분담, 한 가닥만 걸기·영점·집게 중앙 같은 기본 사용법, 모터 정격 전류 대비 부하율·3상 불평형·기동 전류·추세로 상태 읽는 법, 전 가닥을 함께 걸어 누설 전류를 찾고 누전 트립 원인을 좁히는 요령, AC·DC·트루 RMS·CAT 등급 등 고르는 기준, 흔한 오차와 안전·관리를 정리했어요.">
+<title>클램프미터(후크미터) 사용법: 선 하나만 거는 이유와 부하·누설 전류 재기 | 현장노트</title>
+<meta name="description" content="클램프미터(후크미터) 사용법을 정리했어요. 한 가닥만 거는 이유와 기본 측정 순서, 모터 부하율·3상 불평형·기동 전류 읽는 법, 누설 전류로 누전 원인 찾기, 고르는 기준과 흔한 오차를 담았어요.">
 <meta name="author" content="황제효도르">
 <link rel="canonical" href="https://field.ynote.co.kr/posts/2026-10-19-clamp-meter-usage-guide.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="현장노트">
-<meta property="og:title" content="클램프미터 사용법: 선 하나만 거는 이유, 부하·누설 전류 재기">
-<meta property="og:description" content="클램프 미터의 원리와 멀티미터와의 역할 분담, 한 가닥만 걸기·영점·집게 중앙 같은 기본 사용법, 모터 정격 전류 대비 부하율·3상 불평형·기동 전류·추세로 상태 읽는 법, 전 가닥을 함께 걸어 누설 전류를 찾고 누전 트립 원인을 좁히는 요령, AC·DC·트루 RMS·CAT 등급 등 고르는 기준, 흔한 오차와 안전·관리를 정리했어요.">
+<meta property="og:title" content="클램프미터(후크미터) 사용법: 선 하나만 거는 이유와 부하·누설 전류 재기">
+<meta property="og:description" content="클램프미터(후크미터) 사용법을 정리했어요. 한 가닥만 거는 이유와 기본 측정 순서, 모터 부하율·3상 불평형·기동 전류 읽는 법, 누설 전류로 누전 원인 찾기, 고르는 기준과 흔한 오차를 담았어요.">
 <meta property="og:url" content="https://field.ynote.co.kr/posts/2026-10-19-clamp-meter-usage-guide.html">
 <meta property="og:image" content="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8ZWxlY3RyaWNpYW4lMjBtZWFzdXJpbmclMjBjdXJyZW50JTIwcGFuZWx8ZW58MXwwfHx8MTc5MjQzMzEwNnww&ixlib=rb-4.1.0&w=1200&h=630&q=80&auto=format&fit=crop&crop=entropy">
 <meta property="og:image:width" content="1200">
@@ -35,7 +35,7 @@
   <div class="post-hero photo" style="--photo:url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8ZWxlY3RyaWNpYW4lMjBtZWFzdXJpbmclMjBjdXJyZW50JTIwcGFuZWx8ZW58MXwwfHx8MTc5MjQzMzEwNnww&ixlib=rb-4.1.0&w=1200&h=600&q=80&auto=format&fit=crop&crop=entropy')">
     <div class="icon">🔧</div>
     <span class="cat">🔧 장비·공구</span>
-    <h1>클램프미터 사용법: 선 하나만 거는 이유, 부하·누설 전류 재기</h1>
+    <h1>클램프미터(후크미터) 사용법: 선 하나만 거는 이유와 부하·누설 전류 재기</h1>
     <div class="meta">2026.10.19 · 황제효도르 · 읽는 시간 8분</div>
   </div>
   <div class="wrap">
@@ -43,7 +43,7 @@
     <div class="summary">
       <b>이 글의 핵심 요약</b>
       <ul>
-        <li>클램프 미터는 전선을 자르거나 회로를 끊지 않고, 집게로 전선 하나를 감싸 전류를 재는 측정기예요. 설비를 돌린 채로 모터가 얼마나 힘들어하는지, 3상이 고르게 흐르는지, 어디서 새는지 바로 볼 수 있어요.</li>
+        <li>클램프미터(현장에서는 후크미터라고도 불러요)는 전선을 자르거나 회로를 끊지 않고, 집게로 전선 하나를 감싸 전류를 재는 측정기예요. 설비를 돌린 채로 모터가 얼마나 힘들어하는지, 3상이 고르게 흐르는지, 어디서 새는지 바로 볼 수 있어요.</li>
         <li>가장 흔한 실수는 "전선 두 가닥을 함께 거는 것"이에요. 가는 전류와 오는 전류가 서로 상쇄되어 0에 가깝게 나와요. 반드시 한 가닥만 걸어요.</li>
         <li>모터 점검의 기본은 명판 정격 전류와 실제 전류를 비교하고, 3상의 세 값이 서로 비슷한지 보는 거예요. 정격보다 높거나 세 상이 크게 다르면 베어링·부하·권선·전원 문제의 신호예요.</li>
       </ul>

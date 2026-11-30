@@ -148,7 +148,7 @@
     "file": "2026-10-01-digital-multimeter-usage-guide.html",
     "section": "tools",
     "title": "디지털 멀티미터(테스터기) 사용법: 전압·저항·통전 측정과 안전하게 쓰는 요령",
-    "summary": "다이얼 기호와 단자 읽는 법, 전압·저항·통전·전류 측정 순서, 클램프미터, CAT 등급·퓨즈 같은 안전 요소와 흔한 실수를 정리했어요.",
+    "summary": "디지털 멀티미터(테스터기) 사용법을 정리했어요. 다이얼 기호 읽는 법, 전압·저항·통전·전류 측정 순서, 리드선 꽂는 위치, CAT 등급·퓨즈 같은 안전 요소와 흔한 실수를 담았어요.",
     "date": "2026-10-01",
     "image": "https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8ZGlnaXRhbCUyMG11bHRpbWV0ZXIlMjBwcm9iZXMlMjBjaXJjdWl0fGVufDF8MHx8fDE3OTA3OTEzOTZ8MA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-10"
@@ -185,7 +185,7 @@
     "file": "2026-10-02-ppe-selection-and-wearing-guide.html",
     "section": "safety",
     "title": "보호구 종류별 선택·착용 기준: 안전모·보안경·마스크·귀마개·안전대 제대로 고르기",
-    "summary": "안전모 AB·AE·ABE 구분, 눈 보호구, 방진마스크 등급과 방독마스크 정화통 색, 귀마개·안전대 선택과 지급·교체 원칙을 정리했어요.",
+    "summary": "보호구 종류별 선택·착용 기준을 정리했어요. 안전모 AB·AE·ABE 구분, 보안경과 보안면, 방진·방독마스크 등급과 정화통 색, 귀마개·안전대 선택, 지급·교체 원칙을 담았어요.",
     "date": "2026-10-02",
     "image": "https://images.unsplash.com/photo-1623038896180-d81dd785a60f?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8c2FmZXR5JTIwZXF1aXBtZW50JTIwaGVsbWV0JTIwZ29nZ2xlcyUyMGdsb3Zlc3xlbnwxfDB8fHwxNzkwODc3Nzg3fDA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-10"
@@ -204,7 +204,7 @@
     "file": "2026-10-02-drill-driver-impact-hammer-comparison.html",
     "section": "tools",
     "title": "전동드릴·임팩트드라이버·해머드릴 차이와 고르는 법: 배터리 전압, 척, 비트까지",
-    "summary": "세 공구의 구조와 용도 차이, 배터리 전압·용량 읽는 법, 척과 비트 규격, 토크·속도 설정, 안전 요령과 관리법을 정리했어요.",
+    "summary": "전동드릴·임팩트드라이버·해머드릴 차이를 구조와 용도로 정리했어요. 배터리 전압·용량 읽는 법, 척과 비트 고르기, 토크·속도 설정, 안전 요령과 관리법을 담았어요.",
     "date": "2026-10-02",
     "image": "https://images.unsplash.com/photo-1504148455328-c376907d081c?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8Y29yZGxlc3MlMjBkcmlsbCUyMGltcGFjdCUyMGRyaXZlciUyMHRvb2xzfGVufDF8MHx8fDE3OTA4Nzc3ODV8MA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-05"
@@ -260,7 +260,7 @@
     "file": "2026-10-05-angle-grinder-safe-use-guide.html",
     "section": "tools",
     "title": "핸드그라인더 안전 사용법: 디스크 고르기, 킥백 막기, 안전커버와 교체 요령",
-    "summary": "디스크 종류와 용도, 규격·회전수 맞추기, 킥백의 원리와 막는 자세, 안전커버·보조 손잡이·보호구, 디스크 교체와 점검 요령을 정리했어요.",
+    "summary": "핸드그라인더 사용법을 안전 중심으로 정리했어요. 디스크 종류와 규격·회전수 맞추기, 킥백이 생기는 원리와 막는 자세, 안전커버·보조 손잡이·보호구, 디스크 교체와 점검 요령을 담았어요.",
     "date": "2026-10-05",
     "image": "https://images.unsplash.com/photo-1522322512347-a0e57fd1744c?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8YW5nbGUlMjBncmluZGVyJTIwY3V0dGluZyUyMHN0ZWVsfGVufDF8MHx8fDE3OTExMzcwOTJ8MA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-11"
@@ -351,7 +351,7 @@
     "file": "2026-10-07-safety-signs-colors-and-placement.html",
     "section": "safety",
     "title": "안전보건표지 종류와 색 의미: 금지·경고·지시·안내 표지 읽는 법과 설치 기준",
-    "summary": "4가지 분류의 모양·색 의미, 현장에서 자주 쓰는 표지 예시, 색채 기준, 설치 위치·크기·재질 요령, 흔한 잘못된 사용과 법적 의무를 정리했어요.",
+    "summary": "안전보건표지 종류와 색 의미를 정리했어요. 금지·경고·지시·안내 4가지 분류의 모양과 색, 자주 쓰는 표지 예시, 설치 위치·크기·재질 요령, 흔한 잘못된 사용과 법적 의무를 담았어요.",
     "date": "2026-10-07",
     "image": "https://images.unsplash.com/photo-1627757691942-79ade9dde534?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8d2FybmluZyUyMHNpZ25zJTIwZmFjdG9yeSUyMHdhbGx8ZW58MXwwfHx8MTc5MTMwOTc2NXww&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-06"
@@ -387,8 +387,8 @@
   {
     "file": "2026-10-07-work-clothes-washing-and-care.html",
     "section": "life",
-    "title": "작업복 세탁·관리법: 기름때·쇳가루·땀 냄새 빼는 요령과 반사띠·방염복 망가뜨리지 않는 법",
-    "summary": "오염 종류별 세탁법, 세탁 전 처리와 세제·물 온도, 반사띠·방염복·제전복 주의점, 건조·보관·교체 시기, 가족 옷과 분리 세탁과 회사 세탁 요청 기준을 정리했어요.",
+    "title": "작업복 세탁법: 기름때·쇳가루·땀 냄새 빼는 요령과 반사띠·방염복 관리",
+    "summary": "작업복 세탁법을 오염 종류별로 정리했어요. 기름때·쇳가루·시멘트·땀 냄새 빼는 법, 세제 고르기, 반사띠·방염복·정전기 방지복 주의점, 건조·보관·교체 시기와 분리 세탁 이유를 담았어요.",
     "date": "2026-10-07",
     "image": "https://images.unsplash.com/photo-1561053720-76cd73ff22c3?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8d29yayUyMGphY2tldCUyMGhhbmdpbmclMjBsYXVuZHJ5fGVufDF8MHx8fDE3OTEzMDk3NjZ8MA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-06"
@@ -424,8 +424,8 @@
   {
     "file": "2026-10-08-chain-block-lever-hoist-guide.html",
     "section": "tools",
-    "title": "체인블록·레버호이스트 사용법: 정격 하중 읽기, 걸기 전 점검, 당기는 자세와 금지 사항",
-    "summary": "체인블록과 레버호이스트의 차이, 정격 하중과 체인 규격, 사용 전 훅·체인·브레이크 점검, 걸이 지점과 수직 인양 원칙, 금지 행동, 보관·점검·폐기 기준을 정리했어요.",
+    "title": "체인블록(체인블럭) 사용법: 레버호이스트와 차이, 걸기 전 점검과 금지 사항",
+    "summary": "체인블록(체인블럭)·레버호이스트 사용법을 정리했어요. 두 장비의 차이, 정격 하중과 체인 규격 읽기, 사용 전 훅·체인·브레이크 점검, 수직 인양 원칙과 금지 행동, 보관·폐기 기준을 담았어요.",
     "date": "2026-10-08",
     "image": "https://images.unsplash.com/photo-1562590761-84a8fb108f23?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8Y2hhaW4lMjBob2lzdCUyMGxpZnRpbmclMjBzdGVlbCUyMGJlYW18ZW58MXwwfHx8MTc5MTM5NjE2OHww&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-09"
@@ -477,8 +477,8 @@
   {
     "file": "2026-10-09-insulation-resistance-earth-tester-guide.html",
     "section": "tools",
-    "title": "절연저항계(메거)·접지저항계 사용법: 측정 전압 고르기, 판정 기준, 안전하게 재는 순서",
-    "summary": "메거의 원리와 측정 전압 선택, 정전·잠금·방전을 포함한 측정 순서, 절연저항 판정 기준과 추세 해석, 접지저항 3극법과 클램프식, 기록과 측정기 관리를 정리했어요.",
+    "title": "절연저항계(메거) 사용법: 측정 전압 고르기, 판정 기준, 접지저항 재는 순서",
+    "summary": "절연저항계(메거) 사용법을 정리했어요. 측정 전압(250V·500V·1000V) 선택, 정전·방전을 포함한 측정 순서와 판정 기준, 접지저항계 3극법과 클램프식, 기록과 추세 관리를 담았어요.",
     "date": "2026-10-09",
     "image": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8ZWxlY3RyaWNpYW4lMjB0ZXN0aW5nfGVufDF8MHx8fDE3OTI5NzI0NTR8MA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-10"
@@ -504,8 +504,8 @@
   {
     "file": "2026-10-12-production-automation-craftsman-plc-exam-guide.html",
     "section": "license",
-    "title": "생산자동화기능사 준비법: PLC 래더와 공압 회로, 작업형 실기에서 시간 안에 끝내는 요령",
-    "summary": "시험 구성과 합격 기준, 공유압·전기전자·자동화·기계요소 필기 공부법, PLC 래더와 공압 회로 작업형 실기의 과제 흐름과 감점 포인트, 연습 환경, 취득 후 보전·자동화 직무 활용을 정리했어요.",
+    "title": "생산자동화기능사 필기·실기 준비법: PLC 래더와 공압 회로 시간 안에 끝내기",
+    "summary": "생산자동화기능사 준비법을 정리했어요. 시험 구성과 합격 기준, 필기 과목별 공부법, PLC 래더·공압 회로 작업형 실기의 과제 흐름과 감점 포인트, 연습 환경, 취득 후 활용을 담았어요.",
     "date": "2026-10-12",
     "image": "https://images.unsplash.com/photo-1635335874521-7987db781153?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8cGxjJTIwY29udHJvbCUyMHBhbmVsJTIwd2lyaW5nJTIwcG5ldW1hdGljfGVufDF8MHx8fDE3OTE3NDE3OTB8MA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-11"
@@ -531,8 +531,8 @@
   {
     "file": "2026-10-12-hand-pallet-truck-usage-inspection.html",
     "section": "tools",
-    "title": "핸드 팔레트 트럭(자키) 사용법과 점검: 정격 하중, 포크 넣는 법, 경사로·방향 전환, 유압 고장 신호",
-    "summary": "자키의 구조와 정격 하중, 포크 넣고 들어 올리는 순서, 당기기·방향 전환·경사로·도크 요령, 발 끼임·손 부상·전도를 막는 수칙, 일일 점검과 고장 신호, 전동식과의 차이를 정리했어요.",
+    "title": "핸드자키(핸드 팔레트 트럭) 사용법과 점검: 포크 넣는 법, 경사로, 고장 신호",
+    "summary": "핸드자키(핸드 팔레트 트럭) 사용법을 정리했어요. 정격 하중 읽기, 포크 넣고 들어 올리는 순서, 방향 전환·경사로 요령, 발 끼임을 막는 수칙, 일일 점검과 유압 고장 신호를 담았어요.",
     "date": "2026-10-12",
     "image": "https://images.unsplash.com/photo-1576669801820-a9ab287ac2d1?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8aGFuZCUyMHBhbGxldCUyMGphY2slMjB3YXJlaG91c2UlMjB3b3JrZXJ8ZW58MXwwfHx8MTc5MTc0MTc4OHww&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-09"
@@ -655,7 +655,7 @@
     "file": "2026-10-14-night-shift-drowsy-driving-prevention.html",
     "section": "life",
     "title": "야간 근무 후 졸음운전 막는 법: 출발 전 10분 체크와 대처",
-    "summary": "야간 근무 후 퇴근길이 위험한 이유, 졸음 신호 단계, 출발 전 체크리스트와 커피 냅, 운전 중 효과 있는 대처와 없는 것, 카풀·대중교통·회사 지원 대안, 사업장 조치와 장기 수면 관리를 정리했어요.",
+    "summary": "야간 근무 후 졸음운전 막는 법을 정리했어요. 퇴근길이 위험한 이유, 졸음 신호, 출발 전 10분 체크리스트, 효과 있는 대처와 없는 것, 카풀·통근 지원 같은 대안을 담았어요.",
     "date": "2026-10-14",
     "image": "https://images.unsplash.com/photo-1745956983820-6e960f7e8472?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8dGlyZWQlMjBkcml2ZXIlMjBlYXJseSUyMG1vcm5pbmclMjBoaWdod2F5fGVufDF8MHx8fDE3OTE5MTQ1ODh8MA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-11"
@@ -664,7 +664,7 @@
     "file": "2026-10-15-fire-safety-manager-grade2-guide.html",
     "section": "license",
     "title": "소방안전관리자 2급 취득법: 교육·시험 구성과 선임 기준",
-    "summary": "소방안전관리자 등급과 선임 대상, 2급을 얻는 두 가지 길(강습 교육 후 시험·자격 보유), 시험 구성과 공부 요령, 선임 후 업무와 시설관리 취업 활용법을 정리했어요.",
+    "summary": "소방안전관리자 2급 취득법을 정리했어요. 등급별 선임 대상, 강습 교육 후 시험과 자격 보유 두 가지 길, 시험 구성과 공부 요령, 선임 후 업무와 시설관리 취업 활용을 담았어요.",
     "date": "2026-10-15",
     "image": "https://images.unsplash.com/photo-1653353436174-a8e724190fd3?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8ZmlyZSUyMGFsYXJtJTIwY29udHJvbCUyMHBhbmVsJTIwYnVpbGRpbmd8ZW58MXwwfHx8MTc5MjAwMTExMnww&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-10"
@@ -744,7 +744,7 @@
     "file": "2026-10-16-micrometer-dial-gauge-reading-guide.html",
     "section": "tools",
     "title": "마이크로미터·다이얼게이지 읽는 법: 0.01mm 눈금과 영점 맞추기",
-    "summary": "마이크로미터 눈금 읽는 순서와 0.5mm 실수, 래칫·영점·온도 같은 측정 요령, 종류별 선택, 다이얼게이지로 흔들림·단차·축 정렬 재는 법, 오차 원인과 보관법을 정리했어요.",
+    "summary": "마이크로미터 읽는 법을 슬리브·딤블 눈금 순서와 0.5mm 실수 중심으로 정리했어요. 영점 맞추기와 래칫 요령, 다이얼게이지 읽는 법과 흔들림·단차 측정, 오차 원인과 보관법도 담았어요.",
     "date": "2026-10-16",
     "image": "https://images.unsplash.com/photo-1661921364026-ab10edfd9031?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8bWljcm9tZXRlciUyMG1lYXN1cmluZyUyMG1ldGFsJTIwcGFydHxlbnwxfDB8fHwxNzkyMDg3NDk3fDA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-06"
@@ -779,7 +779,7 @@
     "file": "2026-10-19-emergency-evacuation-drill-guide.html",
     "section": "safety",
     "title": "공장 비상 대피 훈련 제대로 하는 법: 시나리오별 절차와 역할 분담",
-    "summary": "비상시 사람이 늦게 움직이는 이유, 대피 계획 항목, 화재·가스 누출·정전·지진 시나리오별 절차, 역할 분담, 훈련 진행과 평가 항목, 형식적인 훈련을 실제 훈련으로 바꾸는 요령을 정리했어요.",
+    "summary": "공장 비상 대피 훈련 하는 법을 정리했어요. 대피 계획 항목, 화재·가스 누출·정전·지진 시나리오별 절차, 역할 분담표, 훈련 진행과 평가 항목, 형식적인 훈련을 바꾸는 요령을 담았어요.",
     "date": "2026-10-19",
     "image": "https://images.unsplash.com/photo-1760774123109-f4b9e6083970?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8ZW1lcmdlbmN5JTIwZXZhY3VhdGlvbiUyMGFzc2VtYmx5JTIwcG9pbnR8ZW58MXwwfHx8MTc5MjM0NjY2OHww&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-10"
@@ -796,8 +796,8 @@
   {
     "file": "2026-10-19-clamp-meter-usage-guide.html",
     "section": "tools",
-    "title": "클램프미터 사용법: 선 하나만 거는 이유, 부하·누설 전류 재기",
-    "summary": "클램프 미터의 원리, 한 가닥만 거는 이유와 기본 사용법, 모터 정격 전류·3상 불평형·기동 전류 읽는 법, 누설 전류로 누전 트립 원인 찾기, 트루 RMS·CAT 등급 등 고르는 기준과 흔한 오차를 정리했어요.",
+    "title": "클램프미터(후크미터) 사용법: 선 하나만 거는 이유와 부하·누설 전류 재기",
+    "summary": "클램프미터(후크미터) 사용법을 정리했어요. 한 가닥만 거는 이유와 기본 측정 순서, 모터 부하율·3상 불평형·기동 전류 읽는 법, 누설 전류로 누전 원인 찾기, 고르는 기준과 흔한 오차를 담았어요.",
     "date": "2026-10-19",
     "image": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8ZWxlY3RyaWNpYW4lMjBtZWFzdXJpbmclMjBjdXJyZW50JTIwcGFuZWx8ZW58MXwwfHx8MTc5MjQzMzEwNnww&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-09"
@@ -832,7 +832,7 @@
     "file": "2026-10-20-special-health-examination-guide.html",
     "section": "safety",
     "title": "특수건강진단 총정리: 대상 유해인자, 주기, A·C·D 판정 읽는 법",
-    "summary": "일반·특수 건강진단의 차이, 소음·분진·유기용제·야간작업 등 특수건강진단 대상 유해인자와 주기, 인자별 검사 항목, 결과표의 A·C·D 판정과 1·2의 뜻, 사후 조치와 근로자의 권리, 흔한 오해를 정리했어요.",
+    "summary": "특수건강진단 대상 유해인자와 주기, 결과표의 A·C·D 판정 읽는 법을 정리했어요. 일반건강진단과의 차이, 인자별 검사 항목, 사후 조치와 근로자의 권리, 흔한 오해도 담았어요.",
     "date": "2026-10-20",
     "image": "https://images.unsplash.com/photo-1691139601099-932c01ec198b?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8b2NjdXBhdGlvbmFsJTIwaGVhbHRoJTIwY2hlY2t1cCUyMHdvcmtlcnxlbnwxfDB8fHwxNzkyNDMzMTEyfDA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-06"
@@ -1111,8 +1111,8 @@
   {
     "file": "2026-10-27-welding-helmet-shade-number-guide.html",
     "section": "tools",
-    "title": "용접면 차광도 몇 번을 써야 하나요? 작업별 기준과 자동차광면 고르는 법",
-    "summary": "용접면 차광도 몇 번을 써야 하는지 작업별 기준표와 자동차광면 고르는 법, 사용 전 점검, 광각막염 신호와 주변 작업자 보호를 정리했어요.",
+    "title": "용접면 차광도 번호 몇 번을 써야 하나요? 작업별 기준표와 자동차광면 고르는 법",
+    "summary": "용접면 차광도 번호를 가스 용접·피복아크·CO2·TIG·플라즈마 절단별 기준표로 정리했어요. 자동차광면 고르는 법, 사용 전 점검, 광각막염 신호와 주변 작업자 보호도 담았어요.",
     "date": "2026-10-27",
     "image": "https://images.unsplash.com/photo-1636297911748-cebd6b2dfed7?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8d2VsZGluZyUyMGhlbG1ldCUyMGF1dG8lMjBkYXJrZW5pbmclMjBsZW5zfGVufDF8MHx8fDE3OTMwMzc2NDZ8MA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
     "updated": "2026-11-06"

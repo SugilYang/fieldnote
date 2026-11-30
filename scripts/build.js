@@ -86,6 +86,48 @@ ${footer}
 `);
 }
 
+// 1-1) 허브 페이지: 같은 주제 글을 순서대로 묶은 모음 (글 목록은 여기서 고른다, 없는 파일은 건너뜀)
+const HUBS = {
+  'hub-safety-shoes': ['안전화 총정리: 수명·고르는 법·깔창·냄새 관리', '👟', 'life', '안전화 수명과 교체 신호, 고르는 법, 깔창, 냄새·무좀 관리까지 안전화 글을 순서대로 모았어요.',
+    '안전화는 법으로 정한 수명이 없어서 상태를 보고 바꿔야 해요. 처음 고를 때는 종류·인증·사이즈를, 신는 동안은 깔창과 건조를, 바꿀 때는 교체 신호를 보면 돼요. 아래 글을 위에서부터 읽으면 한 켤레를 사서 버릴 때까지 필요한 내용이 이어져요.',
+    [['apps/ppe.html', '🦺 보호구 교체 알림판']],
+    [['고르기와 교체', ['safety-shoes-choosing-and-care', 'ppe-provision-employer-duty-10-items', 'ppe-selection-and-wearing-guide']], ['신는 동안 관리', ['safety-shoe-insole-choosing-guide', 'safety-shoes-odor-removal-athletes-foot-care']], ['발·다리 건강', ['standing-work-leg-foot-knee-care']]]],
+  'hub-shift': ['교대근무 총정리: 수면·식사·건강·수당 한 번에', '🌙', 'life', '교대근무 수면 관리, 야간 식사와 체중, 운동·건강검진, 근무 형태와 야간수당 계산까지 교대근무 글을 주제별로 모았어요.',
+    '교대근무에서 가장 먼저 무너지는 건 잠이고, 그다음이 식사와 체중이에요. 그래서 수면 → 식사 → 건강 → 근무 형태·수당 순서로 묶었어요. 내 근무표는 달력 도구로 만들고, 이번 달 야간·연장 수당은 계산기로 미리 볼 수 있어요.',
+    [['apps/shift.html', '📅 교대근무 달력 만들기'], ['apps/shift.html#pay', '💰 수당 예상 계산기']],
+    [['수면과 졸음', ['shift-work-sleep-management', 'shift-worker-day-off-sleep-rhythm-reset', 'night-shift-sleepiness-3am-5am-tips', 'night-shift-drowsy-driving-prevention']], ['식사·카페인·체중', ['shift-work-meal-timing-diet', 'shift-worker-caffeine-intake-timing', 'shift-work-weight-gain-diet-management']], ['운동과 건강 수치', ['shift-worker-exercise-routine', 'shift-worker-blood-pressure-glucose-management', 'shift-worker-sunlight-vitamin-d-tips']], ['근무 형태와 수당', ['4-crew-vs-3-crew-two-shift-comparison', 'night-shift-allowance-calculation-overtime-holiday']]]],
+  'hub-consultant': ['산업안전지도사 시험 총정리: 1차·2차·3차 공부 순서', '📋', 'guide', '산업안전지도사 응시자격과 일정, 1차 과목별 공부법과 기출 유형, 2차 전공별 공부법과 답안 작성, 3차 면접까지 시험 순서대로 모았어요.',
+    '산업안전지도사 시험은 1차(객관식 3과목) → 2차(전공 1과목 논술) → 3차(면접) 순서로 치러요. 처음이라면 "시작하기"의 세 편으로 전체 흐름을 잡고, 지금 준비하는 차수의 묶음으로 내려가면 돼요. 과목·일정·합격 기준은 해마다 바뀔 수 있으니 큐넷 시행 공고를 함께 확인하세요.',
+    [['apps/dday.html', '⏳ 시험 D-day 계산기']],
+    [['시작하기', ['consultant-what-they-do', 'consultant-eligibility-schedule', 'consultant-first-exam-structure']], ['1차 과목별 공부법', ['consultant-law-subject-study', 'consultant-safety-general-study', 'consultant-business-diagnosis-study']], ['1차 기출 유형', ['consultant-law-exam-question-types', 'consultant-safety-general-question-types', 'consultant-business-diagnosis-question-types']], ['2차 전공과 답안', ['consultant-second-exam-major-choice', 'consultant-mechanical-safety-study', 'consultant-electrical-safety-study', 'consultant-chemical-safety-study', 'consultant-construction-safety-study', 'consultant-second-exam-answer-writing']], ['3차 면접과 법령 개정', ['consultant-third-interview-guide', 'consultant-law-amendment-2026-study']]]],
+};
+const hubDate = {};
+for (const [id, [title, icon, sec, desc, intro, tools, groups]] of Object.entries(HUBS)) {
+  const find = k => posts.find(p => p.file.endsWith(k + '.html') && !p.noindex);
+  const all = groups.flatMap(([, ks]) => ks.map(find).filter(Boolean));
+  hubDate[id] = all.reduce((m, p) => (p.updated || p.date) > m ? (p.updated || p.date) : m, '');
+  const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description: desc, url: `${BASE}${id}.html`,
+    mainEntity: { '@type': 'ItemList', itemListElement: all.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.title, url: `${BASE}posts/${p.file}` })) } };
+  write(`${id}.html`, `<!DOCTYPE html>
+<html lang="ko">
+<head>
+${head(`${title} | 현장노트`, desc, `${BASE}${id}.html`)}
+<script type="application/ld+json">${JSON.stringify(ld)}</script>
+</head>
+<body>
+${header}
+<main class="home">
+  <div class="banner c-${sec}"><h1>${icon} ${esc(title)}</h1><p>${esc(desc)}</p>${tools.map(([u, n]) => `<a class="tool" href="${u}">${n}</a>`).join(' ')}</div>
+  <p style="font-size:17px;line-height:1.8;margin:0 0 8px">${esc(intro)}</p>
+${groups.map(([g, ks]) => `  <h2>${esc(g)}</h2>\n  <div class="grid">${ks.map(find).filter(Boolean).map(p => card(p)).join('\n')}</div>`).join('\n')}
+  <p style="margin:36px 0 0"><a href="${sec}.html">${SECTIONS[sec][1]} ${SECTIONS[sec][0]} 글 전체 보기 →</a></p>
+</main>
+${footer}
+</body>
+</html>
+`);
+}
+
 // 2) 메인 페이지: 정적 카드(최신 12편)와 섹션 링크를 심는다 (JS가 뜨면 대체됨)
 let idx = read('index.html');
 idx = idx.replace(/<div class="grid" id="grid">[\s\S]*?<!--\/grid-->/, `<div class="grid" id="grid">${posts.slice(0, 12).map((p, i) => card(p, i === 0)).join('\n')}<!--/grid-->`);
@@ -136,7 +178,7 @@ for (const p of posts) {
 write('search.json', JSON.stringify(index));
 
 // 정적 페이지에도 네이버 인증 태그와 애드센스 코드, 디자인 파일 버전
-for (const f of ['index.html', 'about.html', 'contact.html', 'privacy.html', 'templates/post.html', 'apps/shift.html', 'apps/injury-rate.html', 'apps/convert.html', 'apps/dday.html']) {
+for (const f of ['index.html', 'about.html', 'contact.html', 'privacy.html', 'templates/post.html', 'apps/shift.html', 'apps/injury-rate.html', 'apps/convert.html', 'apps/dday.html', 'apps/ppe.html']) {
   let h = read(f);
   if (!h.includes('naver-site-verification')) h = h.replace('<meta name="viewport" content="width=device-width, initial-scale=1.0">', `$&\n${NAVER}`);
   if (!h.includes('adsbygoogle')) h = h.replace('</head>', `${ADS}\n</head>`);
@@ -195,8 +237,9 @@ ${paras2}
 // 4) sitemap / feed / robots
 // lastmod: 실제로 바뀐 날만 적는다 (매일 오늘 날짜로 갱신하면 신호로서 의미가 없다)
 const gitDate = f => { try { return require('child_process').execSync(`git log -1 --format=%cs -- "${f}"`, { cwd: ROOT }).toString().trim() || today; } catch { return today; } };
-const pages = [['', posts[0].date], ...['about.html', 'contact.html', 'privacy.html', 'apps/shift.html', 'apps/injury-rate.html', 'apps/convert.html', 'apps/dday.html'].map(f => [f, gitDate(f)]),
-  ...Object.keys(SECTIONS).map(s => [`${s}.html`, (posts.find(p => p.section === s) || { date: today }).date])];
+const pages = [['', posts[0].date], ...['about.html', 'contact.html', 'privacy.html', 'apps/shift.html', 'apps/injury-rate.html', 'apps/convert.html', 'apps/dday.html', 'apps/ppe.html'].map(f => [f, gitDate(f)]),
+  ...Object.keys(SECTIONS).map(s => [`${s}.html`, (posts.find(p => p.section === s) || { date: today }).date]),
+  ...Object.keys(HUBS).map(h => [`${h}.html`, hubDate[h] || today])];
 // 사이트맵 인덱스: 글 사이트맵(매일 갱신)과 페이지 사이트맵을 나눠 구글이 변경을 알아채기 쉽게 한다
 const urlset = items => `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

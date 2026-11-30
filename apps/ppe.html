@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="naver-site-verification" content="c254b450f730ddc6064c4494834efa93d383bd94">
+<title>보호구 교체 알림판: 안전화·안전모·마스크 교체일 한눈에 | 현장노트</title>
+<meta name="description" content="보호구 교체 알림판이에요. 안전화·안전모·안전대·마스크·장갑의 사용 시작일과 점검 주기를 넣으면 다음 점검·교체일까지 남은 날짜가 표시돼요. 기록은 내 기기에만 저장돼요.">
+<meta name="author" content="황제효도르">
+<link rel="canonical" href="https://field.ynote.co.kr/apps/ppe.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="현장노트">
+<meta property="og:title" content="보호구 교체 알림판: 안전화·안전모·마스크 교체일 한눈에">
+<meta property="og:description" content="보호구 교체 알림판이에요. 안전화·안전모·안전대·마스크·장갑의 사용 시작일과 점검 주기를 넣으면 다음 점검·교체일까지 남은 날짜가 표시돼요. 기록은 내 기기에만 저장돼요.">
+<meta property="og:url" content="https://field.ynote.co.kr/apps/ppe.html">
+<meta property="og:image" content="https://field.ynote.co.kr/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GMS58YZHEH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-GMS58YZHEH');</script>
+<link rel="stylesheet" href="../assets/style.css?v=76dde82c">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9274785237746410" crossorigin="anonymous"></script>
+<style>
+.form{display:grid;gap:12px;margin:24px 0}.form label{font-size:14px;font-weight:700;display:block;margin-bottom:4px}
+.form input,.form select{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:600px){.row{grid-template-columns:1fr}}
+.res{background:var(--accent-bg);border-radius:14px;padding:18px 20px;margin:16px 0}.res b{font-size:22px;color:var(--accent)}.res small{color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:20px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
+table.small{font-size:14px}
+.list{display:grid;gap:10px;margin:16px 0}.item{border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center}.item b{font-size:17px}.item .dd{font-size:24px;font-weight:900;color:var(--accent);text-align:right}.item small{color:var(--sub);display:block}.item .x{background:none;border:0;color:var(--sub);cursor:pointer;font-size:14px}.item.past .dd{color:#dc2626}.item.soon .dd{color:#d97706}.hint{font-size:14px;color:var(--sub);margin:-4px 0 0}</style>
+</head>
+<body>
+<header class="site"><div class="in">
+  <a class="logo" href="../index.html">현장<span>노트</span></a>
+  <nav><a href="../license.html">자격증</a><a href="../safety.html">산업안전</a><a href="../case.html">사고사례</a><a href="../tools.html">장비·공구</a><a href="../trend.html">산업 트렌드</a><a href="../life.html">현장 생활</a><a href="../guide.html">산업안전지도사</a></nav>
+</div></header>
+
+<article class="c-safety">
+  <div class="post-hero">
+    <div class="icon">🦺</div>
+    <span class="cat">🧰 현장 도구</span>
+    <h1>보호구 교체 알림판</h1>
+    <div class="meta">사용 시작일과 점검 주기를 넣으면 다음 점검·교체일이 보여요</div>
+  </div>
+  <div class="wrap">
+
+    <div class="form">
+      <div class="row">
+        <div><label for="kind">보호구</label><select id="kind"></select></div>
+        <div><label for="memo">메모 (선택)</label><input id="memo" placeholder="예: 2번 사물함, 260mm"></div>
+      </div>
+      <div class="row">
+        <div><label for="start">사용 시작일</label><input id="start" type="date"></div>
+        <div><label for="cycle">점검·교체 주기 (개월)</label><input id="cycle" type="number" min="1" max="120" inputmode="numeric" placeholder="예: 6"></div>
+      </div>
+      <p class="hint" id="hint"></p>
+      <div class="chips"><button id="add">＋ 추가</button></div>
+    </div>
+    <div class="list" id="list"></div>
+
+    <div class="ad"></div>
+    <h2>사용 방법</h2>
+    <ol>
+      <li>보호구를 고르고 <b>쓰기 시작한 날</b>을 넣어요. 지급받은 날이나 포장을 뜯은 날이면 돼요.</li>
+      <li><b>주기</b>는 회사 지급 주기나 제조사 설명서의 권장 사용 기간을 개월 수로 넣어요. 보호구를 고르면 아래에 그 보호구의 교체 기준 안내가 나와요.</li>
+      <li>추가하면 다음 점검·교체일까지 남은 날짜가 표시돼요. 30일 안으로 들어오면 주황색, 지나면 빨간색으로 바뀌어요. 새것으로 바꿨으면 <b>교체함</b>을 눌러 오늘부터 다시 세요.</li>
+    </ol>
+    <div class="warn"><b>⚠️ 날짜보다 상태가 먼저예요</b><p>대부분의 보호구는 법으로 정한 교체 연수가 없고, 손상·오염 같은 상태로 판단해요. 이 알림판의 날짜는 "이날에는 꼭 한 번 점검하자"는 약속이에요. 날짜가 남았어도 충격을 받았거나 손상이 보이면 바로 바꿔요.</p></div>
+
+    <h2>보호구별 교체 기준 한눈에</h2>
+    <table class="small">
+      <tr><th>보호구</th><th>바꾸는 기준</th><th>자세한 글</th></tr>
+      <tr><td>안전화</td><td>법정 수명 없음. 보통 6개월~1년 사이에 교체 신호(선심 노출, 밑창 마모)가 나타나요</td><td><a href="../posts/2026-09-30-safety-shoes-choosing-and-care.html">안전화 수명</a></td></tr>
+      <tr><td>안전모</td><td>법정 연수 없음. 제조사 권장 사용 기간과 상태 점검으로 판단해요</td><td><a href="../posts/2026-11-04-hard-hat-replacement-cycle-wearing-guide.html">안전모 교체 주기</a></td></tr>
+      <tr><td>안전대</td><td>추락을 한 번이라도 받았으면 겉이 멀쩡해도 폐기해요</td><td><a href="../posts/2026-10-22-safety-harness-wearing-anchor-guide.html">안전대 착용법</a></td></tr>
+      <tr><td>방진마스크</td><td>숨쉬기 힘들어질 때, 오염·손상됐을 때. 일회용은 보통 한 교대 쓰고 버려요</td><td><a href="../posts/2026-11-09-dust-mask-respirator-wearing-replacement-guide.html">방진마스크 교체 주기</a></td></tr>
+      <tr><td>방독마스크 정화통</td><td>농도·사용 시간·습도에 따라 달라요. 냄새나 자극이 느껴지면 즉시 나와서 바꿔요</td><td><a href="../posts/2026-11-13-gas-mask-cartridge-replacement-wearing-guide.html">정화통 교체 주기</a></td></tr>
+      <tr><td>절연장갑</td><td>쓰기 전마다 공기를 넣어 점검하고, 애매하면 교체해요</td><td><a href="../posts/2026-11-05-insulating-gloves-inspection-air-test-guide.html">절연장갑 점검법</a></td></tr>
+    </table>
+    <div class="key"><h3>💡 기억할 점</h3><p>기록은 이 기기의 브라우저에만 저장돼요. 서버로 보내지 않아요. 브라우저 데이터를 지우면 함께 사라지니, 중요한 지급일은 회사 지급 대장에도 남겨 두세요.</p></div>
+
+    <h2>자주 묻는 질문</h2>
+    <details class="faq"><summary>주기를 몇 개월로 넣어야 하나요?</summary><p>회사 보호구 지급 기준이 있으면 그 주기를, 없으면 제조사 설명서의 권장 사용 기간을 넣어요. 둘 다 모르면 짧게 잡고 그날 상태를 점검한 뒤 더 쓸지 정하면 돼요. 안전화는 보통 6개월~1년 사이에 교체 신호가 나타나서 6개월로 미리 넣어 두었어요.</p></details>
+    <details class="faq"><summary>알림이 휴대폰으로 오나요?</summary><p>푸시 알림은 보내지 않아요. 이 페이지를 열면 남은 날짜가 가까운 순서로 보여요. 홈 화면에 추가해 두고 월초에 한 번 열어 보는 방식을 권해요.</p></details>
+    <details class="faq"><summary>보호구는 누가 사 줘야 하나요?</summary><p>작업에 필요한 보호구는 사업주가 지급하는 게 원칙이에요. 자세한 내용은 <a href="../posts/2026-11-17-ppe-provision-employer-duty-10-items.html">보호구 지급 의무 글</a>에 정리했어요.</p></details>
+    <div class="ad"></div>
+    <h2>함께 보면 좋은 글</h2>
+    <div class="related">
+      <a href="../posts/2026-10-02-ppe-selection-and-wearing-guide.html"><small>산업안전</small>보호구 종류별 선택·착용 기준</a>
+      <a href="../posts/2026-09-30-safety-shoes-choosing-and-care.html"><small>현장 생활</small>안전화 수명은 몇 개월? 교체 신호 6가지와 고르는 법</a>
+      <a href="../posts/2026-11-04-hard-hat-replacement-cycle-wearing-guide.html"><small>산업안전</small>안전모 교체 주기는 몇 년? 바로 바꿔야 하는 신호와 바르게 쓰는 법</a>
+    </div>
+
+    <p class="note">이 도구는 날짜 계산만 해요. 교체 여부는 제조사 설명서와 실제 상태 점검을 우선으로 판단하세요.</p>
+
+    <div class="author"><div class="av">효</div><div><b>황제효도르</b> · 현장노트 운영자<br>제조 현장에서 일하며 배운 것들을 쉽게 정리해요.</div></div>
+  </div>
+</article>
+<footer>
+  <div><a href="../about.html">소개</a>·<a href="../contact.html">문의</a>·<a href="../privacy.html">개인정보처리방침</a></div>
+  <div style="margin-top:8px">© 2026 현장노트 · 운영 황제효도르</div>
+</footer>
+<script>
+const $ = id => document.getElementById(id);
+const pad = n => String(n).padStart(2, '0');
+const iso = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const day = s => { const [y, m, d] = s.split('-').map(Number); return Date.UTC(y, m - 1, d) / 86400000; };
+const todayIso = iso(new Date()), today = day(todayIso);
+// [이름, 기본 주기(개월, 글에서 확인된 것만), 안내]
+const KINDS = [
+  ['안전화', 6, '법정 수명은 없고 보통 6개월~1년 사이에 교체 신호가 나타나요. 6개월에 한 번 점검하도록 넣어 두었어요.'],
+  ['안전모', '', '법정 연수는 없어요. 모체나 설명서에 적힌 제조사 권장 사용 기간을 넣어요.'],
+  ['안전대', '', '추락을 한 번이라도 받았으면 날짜와 상관없이 폐기해요. 주기는 회사 점검 주기를 넣어요.'],
+  ['방진마스크(필터)', '', '숨쉬기 힘들거나 오염되면 바로 바꿔요. 주기는 회사 지급 주기를 넣어요.'],
+  ['방독마스크 정화통', '', '냄새·자극이 느껴지면 즉시 교체예요. 주기는 사업장에서 정한 교체 기준을 넣어요.'],
+  ['절연장갑', '', '쓰기 전마다 공기 점검이 원칙이에요. 주기는 회사 정기 점검 주기를 넣어요.'],
+  ['귀마개·귀덮개', '', '회사 지급 주기나 제조사 권장 기간을 넣어요.'],
+  ['보안경·보안면', '', '렌즈 흠집으로 시야가 흐리면 바꿔요. 주기는 회사 지급 주기를 넣어요.'],
+  ['작업 장갑', '', '회사 지급 주기를 넣어요.'],
+  ['기타', '', '메모에 이름을 적고 주기를 넣어요.'],
+];
+$('kind').innerHTML = KINDS.map(([n], i) => `<option value="${i}">${n}</option>`).join('');
+const pick = () => { const k = KINDS[$('kind').value]; $('cycle').value = k[1]; $('hint').textContent = k[2]; };
+$('kind').onchange = pick; pick(); $('start').value = todayIso;
+let items = [];
+try { items = JSON.parse(localStorage.getItem('ppe') || '[]'); } catch { items = []; }
+// 시작일에 개월 수를 더한다 (31일 → 다음 달 말일로 맞춤)
+const due = it => { const [y, m, d] = it.start.split('-').map(Number); const t = new Date(y, m - 1 + it.cycle, 1); t.setDate(Math.min(d, new Date(t.getFullYear(), t.getMonth() + 1, 0).getDate())); return iso(t); };
+const dd = n => n > 0 ? `D-${n}` : n === 0 ? 'D-DAY' : `D+${-n}`;
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function render() {
+  items.sort((a, b) => due(a).localeCompare(due(b)));
+  $('list').innerHTML = items.map((it, i) => {
+    const u = due(it), n = day(u) - today;
+    return `<div class="item${n < 0 ? ' past' : n <= 30 ? ' soon' : ''}"><div><b>${esc(it.name)}${it.memo ? ` <small style="display:inline">· ${esc(it.memo)}</small>` : ''}</b><small>시작 ${it.start.replace(/-/g, '.')} · ${it.cycle}개월 주기 · 점검·교체일 ${u.replace(/-/g, '.')}</small></div><div><div class="dd">${dd(n)}</div><button class="x" data-r="${i}">교체함</button> <button class="x" data-i="${i}">삭제</button></div></div>`;
+  }).join('') || '<p style="color:var(--sub)">아직 추가한 보호구가 없어요.</p>';
+  document.querySelectorAll('.x[data-i]').forEach(b => b.onclick = () => { if (confirm('이 보호구 기록을 삭제할까요?')) { items.splice(+b.dataset.i, 1); save(); } });
+  document.querySelectorAll('.x[data-r]').forEach(b => b.onclick = () => { if (confirm('오늘 새것으로 교체한 것으로 기록할까요?')) { items[+b.dataset.r].start = todayIso; save(); } });
+}
+function save() { try { localStorage.setItem('ppe', JSON.stringify(items)); } catch {} render(); }
+$('add').onclick = () => {
+  const k = KINDS[$('kind').value], start = $('start').value, cycle = parseInt($('cycle').value, 10), memo = $('memo').value.trim();
+  if (!start) return alert('사용 시작일을 넣어주세요.');
+  if (!(cycle >= 1 && cycle <= 120)) return alert('주기를 1~120개월 사이로 넣어주세요.');
+  items.push({ name: k[0], start, cycle, memo }); $('memo').value = ''; save();
+};
+render();
+</script>
+</body>
+</html>

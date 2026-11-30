@@ -112,6 +112,17 @@ async function search(query, section, used) {
       changed++;
       console.log('사진 삽입:', file);
     }
+    // 네이버용 글: naver/날짜.txt의 [사진] 줄(영문 검색어 | 설명)마다 사진을 찾아 naver/날짜.json에 저장한다
+    const nvDir = path.join(__dirname, '..', 'naver');
+    for (const f of fs.existsSync(nvDir) ? fs.readdirSync(nvDir).filter(f => /^\d{4}-\d{2}-\d{2}\.txt$/.test(f)) : []) {
+      const out = path.join(nvDir, f.replace('.txt', '.json'));
+      const lines = ((fs.readFileSync(path.join(nvDir, f), 'utf8').split('[사진]')[1] || '').split('[태그]')[0]).split('\n').map(l => l.split('|').map(s => s.trim())).filter(a => a[0]);
+      if (!lines.length || fs.existsSync(out)) continue;
+      const used = new Set(), shots = [];
+      for (const [q, caption] of lines.slice(0, 6)) { const p = await search(q, 'tools', used); if (p) shots.push({ url: p.body, caption: caption || '', alt: p.alt }); }
+      fs.writeFileSync(out, JSON.stringify(shots, null, 2) + '\n');
+      console.log('네이버 사진:', f, shots.length + '장');
+    }
   } catch (e) {
     if (!(e instanceof RateLimit)) throw e;
     console.log(`사용량 한도 도달 — 남은 사진은 다음 배포 때 채움 (${e.message})`);

@@ -190,7 +190,7 @@ const nvDir = path.join(ROOT, 'naver');
 if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d{4}-\d{2}-\d{2}\.txt$/.test(f))) {
   const t = fs.readFileSync(path.join(nvDir, f), 'utf8');
   const title = (t.match(/\[제목\]\s*(.+)/) || [, ''])[1].trim();
-  const body = ((t.split('[본문]')[1] || '').split('[태그]')[0]).trim();
+  const body = ((t.split('[본문]')[1] || '').split('[태그]')[0].split('[사진]')[0]).trim();
   const tags = (t.match(/\[태그\]\s*(.+)/) || [, ''])[1].trim();
   const postFile = (body.match(/posts\/([\w-]+\.html)/) || [])[1];
   const post = postFile && posts.find(p => p.file === postFile);
@@ -206,15 +206,19 @@ if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d
   // 본문 사진: 현장노트 글의 본문 사진 1장을 중간(두 번째 소제목 앞)에 넣는다
   const postHtml = post && fs.existsSync(path.join(ROOT, 'posts', post.file)) ? fs.readFileSync(path.join(ROOT, 'posts', post.file), 'utf8') : '';
   const midImg = jpg((postHtml.match(/<figure><img src="([^"]+)"/) || [])[1] || '');
+  // 새 형식: [사진] 5줄 → add-photos.js가 naver/날짜.json에 사진 주소를 채운다. 있으면 그 사진들을, 없으면 예전처럼 현장노트 글 사진 2장을 쓴다.
+  const shotFile = path.join(nvDir, f.replace('.txt', '.json'));
+  const shots = fs.existsSync(shotFile) ? JSON.parse(fs.readFileSync(shotFile, 'utf8')).filter(x => x && x.url) : [];
+  const imgs = shots.length ? shots.map(x => jpg(x.url)) : [img, midImg].filter(Boolean);
   let headCount = 0;
   const paras = lines.map(s => {
-    if (/^■\s*/.test(s)) { headCount++; const h = `<p><b>■ ${esc(s.replace(/^■\s*/, ''))}</b></p>`; return headCount === 2 && midImg ? `<p>📷 [사진 2 자리 — 이 줄 지우고 사진 넣기]</p>\n<p>&nbsp;</p>\n${h}` : h; }
+    if (/^■\s*/.test(s)) { headCount++; const h = `<p><b>■ ${esc(s.replace(/^■\s*/, ''))}</b></p>`; return headCount >= 2 && imgs[headCount - 1] ? `<p>📷 [사진 ${headCount} 자리 — 이 줄 지우고 사진 넣기]</p>\n<p>&nbsp;</p>\n${h}` : h; }
     return '<p>' + esc(s).replace(/\n/g, ' ').replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1">$1</a>') + '</p>';
   }).join('\n<p>&nbsp;</p>\n');
   // 소제목이 없는 날(경험담형)은 세 번째 문단 뒤에 사진 2 자리를 둔다
   let paras1 = paras;
-  if (midImg && !paras.includes('사진 2 자리')) { const parts = paras.split('\n<p>&nbsp;</p>\n'); if (parts.length > 4) { parts.splice(3, 0, '<p>📷 [사진 2 자리 — 이 줄 지우고 사진 넣기]</p>'); paras1 = parts.join('\n<p>&nbsp;</p>\n'); } }
-  const paras2 = (img ? '<p>📷 [사진 1 자리 — 이 줄 지우고 사진 넣기]</p>\n<p>&nbsp;</p>\n' : '') + paras1;
+  if (imgs[1] && !paras.includes('사진 2 자리')) { const parts = paras.split('\n<p>&nbsp;</p>\n'); if (parts.length > 4) { parts.splice(3, 0, '<p>📷 [사진 2 자리 — 이 줄 지우고 사진 넣기]</p>'); paras1 = parts.join('\n<p>&nbsp;</p>\n'); } }
+  const paras2 = (imgs[0] ? '<p>📷 [사진 1 자리 — 이 줄 지우고 사진 넣기]</p>\n<p>&nbsp;</p>\n' : '') + paras1;
   write(`naver/${f.replace('.txt', '.html')}`, `<!DOCTYPE html>
 <html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex,nofollow">
 <title>네이버 붙여넣기용 ${esc(title)}</title>
@@ -223,9 +227,8 @@ if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d
 <div class="how"><b>휴대폰 앱 기준 순서</b><br>① 아래 <b>사진을 길게 눌러 저장</b> (네이버에 직접 올려야 "사진 있는 글"로 인정돼요)<br>② 점선 상자 안 글 전체 선택 → 복사<br>③ 네이버 앱 글쓰기 → 붙여넣기 → 본문 맨 앞 누르고 <b>📷 아이콘 → 저장한 사진 첨부</b><br>④ 제목 입력 → 등록 → 카테고리·태그(한 줄씩 입력 후 Enter) → 발행</div>
 <p><b>제목:</b> ${esc(title)}</p>
 <p><b>카테고리:</b> ${cat}</p>
-${img ? `<p><b>① 저장할 사진</b> (각각 길게 눌러 저장 — JPG로 저장돼요)</p><p><b>사진 1</b> (글 맨 위)</p><p><img src="${img}" alt="${esc(title)}" style="max-width:100%;border-radius:8px"></p>` : ''}
-${midImg ? `<p><b>사진 2</b> (두 번째 소제목 앞)</p><p><img src="${midImg}" alt="" style="max-width:100%;border-radius:8px"></p>` : ''}
-<p><b>② 복사할 글</b> — 붙여넣은 뒤 📷 표시 줄을 지우고 그 자리에 사진을 넣으세요. 사진 1은 첫 번째 사진, 사진 2는 두 번째 사진이에요.</p>
+${imgs.length ? `<p><b>① 저장할 사진 ${imgs.length}장</b> (각각 길게 눌러 저장 — JPG로 저장돼요)</p>` + imgs.map((u, n) => `<p><b>사진 ${n + 1}</b> (${n === 0 ? '글 맨 위' : `${n + 1}번째 소제목 앞`})${shots[n] && shots[n].caption ? ' · ' + esc(shots[n].caption) : ''}</p><p><img src="${u}" alt="" style="max-width:100%;border-radius:8px"></p>`).join('\n') : ''}
+<p><b>② 복사할 글</b> — 붙여넣은 뒤 📷 표시 줄을 지우고 그 자리에 사진을 넣으세요. 사진 번호대로 넣으면 돼요.</p>
 <div class="copy">
 ${paras2}
 </div>

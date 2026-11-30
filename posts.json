@@ -117,7 +117,7 @@
     "summary": "안전화 수명은 법정 기간이 없고 현장에서는 보통 6개월~1년에 교체 신호가 나타나요. 선심 노출·밑창 마모 등 교체 신호 6가지, 종류·인증·사이즈 고르는 법을 정리했어요.",
     "date": "2026-09-30",
     "image": "https://images.unsplash.com/photo-1509099074304-74309ab2af3d?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8d29yayUyMGJvb3RzfGVufDF8MHx8fDE3OTI5NzI0NDl8MA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
-    "updated": "2026-11-05"
+    "updated": "2026-11-30"
   },
   {
     "file": "2026-10-01-hazardous-materials-craftsman-exam-guide.html",
@@ -433,7 +433,7 @@
     "summary": "체인블록(체인블럭)·레버호이스트 사용법을 정리했어요. 두 장비의 차이, 정격 하중과 체인 규격 읽기, 사용 전 훅·체인·브레이크 점검, 수직 인양 원칙과 금지 행동, 보관·폐기 기준을 담았어요.",
     "date": "2026-10-08",
     "image": "https://images.unsplash.com/photo-1562590761-84a8fb108f23?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8Y2hhaW4lMjBob2lzdCUyMGxpZnRpbmclMjBzdGVlbCUyMGJlYW18ZW58MXwwfHx8MTc5MTM5NjE2OHww&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
-    "updated": "2026-11-09"
+    "updated": "2026-11-30"
   },
   {
     "file": "2026-10-08-ess-energy-storage-industry-overview.html",
@@ -1656,7 +1656,8 @@
     "summary": "방진마스크 착용법과 교체 주기를 정리했어요. 방진·방독마스크 차이, 특급·1급·2급 등급 고르기, 음압·양압 밀착 확인 순서, 필터 교체 신호와 보관 요령을 담았어요.",
     "date": "2026-11-09",
     "image": "https://images.unsplash.com/photo-1613620855495-129bee8746b7?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8ZHVzdCUyMG1hc2slMjByZXNwaXJhdG9yJTIwd29ya2VyfGVufDF8MHx8fDE3OTQxNjA4OTR8MA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
-    "noindex": true
+    "noindex": true,
+    "updated": "2026-11-30"
   },
   {
     "file": "2026-11-09-arc-flash-burn-accident-analysis.html",
@@ -1857,7 +1858,8 @@
     "summary": "슬링벨트 사용법과 폐기 기준을 정리했어요. 라벨과 색깔별 사용하중 읽기, 걸이 방법과 각도별 하중 변화, 인양 전·중·후 순서, 점검과 보관 요령을 담았어요.",
     "date": "2026-11-12",
     "image": "https://images.unsplash.com/photo-1590662646881-f0bfda9848c3?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8bGlmdGluZyUyMHNsaW5nJTIwcG9seWVzdGVyJTIwY3JhbmV8ZW58MXwwfHx8MTc5NDQyMDA0MXww&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
-    "noindex": true
+    "noindex": true,
+    "updated": "2026-11-30"
   },
   {
     "file": "2026-11-12-battery-materials-plant-nickel-sulfate-cathode-jobs.html",
@@ -1899,7 +1901,8 @@
     "title": "방독마스크 정화통 교체 주기와 착용법: 색깔 구분·파과 신호 총정리",
     "summary": "방독마스크 정화통 교체 주기와 착용법을 정리했어요. 정화통 색깔별 구분, 밀착 확인, 파과 신호와 쓰면 안 되는 장소까지 담았어요.",
     "date": "2026-11-13",
-    "image": "https://images.unsplash.com/photo-1505185166728-2c573eee20ad?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8Z2FzJTIwbWFzayUyMHJlc3BpcmF0b3IlMjBjYXJ0cmlkZ2V8ZW58MXwwfHx8MTc5NDUwNjY0MXww&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy"
+    "image": "https://images.unsplash.com/photo-1505185166728-2c573eee20ad?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8Z2FzJTIwbWFzayUyMHJlc3BpcmF0b3IlMjBjYXJ0cmlkZ2V8ZW58MXwwfHx8MTc5NDUwNjY0MXww&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
+    "updated": "2026-11-30"
   },
   {
     "file": "2026-11-13-gas-leak-explosion-accident-analysis.html",
@@ -2198,7 +2201,8 @@
     "title": "와이어로프 폐기 기준과 점검법: 소선 끊김·지름 감소·킹크 확인하는 순서",
     "summary": "와이어로프 폐기 기준과 점검법을 정리했어요. 소선 끊김 10%·지름 감소 7% 같은 사용 금지 기준, 작업 전 점검 순서, 클립 체결 방향과 안전계수 확인법을 담았어요.",
     "date": "2026-11-23",
-    "image": "https://images.unsplash.com/photo-1718738002405-b149aac720bf?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8c3RlZWwlMjB3aXJlJTIwcm9wZSUyMGNyYW5lJTIwaG9va3xlbnwxfDB8fHwxNzk1MzcwMTc1fDA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy"
+    "image": "https://images.unsplash.com/photo-1718738002405-b149aac720bf?ixid=M3wxMDg2OTIzfDB8MXxzZWFyY2h8MXx8c3RlZWwlMjB3aXJlJTIwcm9wZSUyMGNyYW5lJTIwaG9va3xlbnwxfDB8fHwxNzk1MzcwMTc1fDA&ixlib=rb-4.1.0&w=600&h=300&q=70&auto=format&fit=crop&crop=entropy",
+    "updated": "2026-11-30"
   },
   {
     "file": "2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html",

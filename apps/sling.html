@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="naver-site-verification" content="c254b450f730ddc6064c4494834efa93d383bd94">
+<title>줄걸이 각도 하중 계산기: 슬링 한 가닥에 걸리는 힘 바로 계산 | 현장노트</title>
+<meta name="description" content="줄걸이 각도 하중 계산기예요. 화물 무게, 줄 수, 줄 사이 각도를 넣으면 슬링·와이어로프 한 가닥에 걸리는 힘과 각도별 장력 배율이 바로 나와요. 사용하중을 넣으면 초과 여부도 보여줘요.">
+<meta name="author" content="황제효도르">
+<link rel="canonical" href="https://field.ynote.co.kr/apps/sling.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="현장노트">
+<meta property="og:title" content="줄걸이 각도 하중 계산기: 슬링 한 가닥에 걸리는 힘 바로 계산">
+<meta property="og:description" content="줄걸이 각도 하중 계산기예요. 화물 무게, 줄 수, 줄 사이 각도를 넣으면 슬링·와이어로프 한 가닥에 걸리는 힘과 각도별 장력 배율이 바로 나와요. 사용하중을 넣으면 초과 여부도 보여줘요.">
+<meta property="og:url" content="https://field.ynote.co.kr/apps/sling.html">
+<meta property="og:image" content="https://field.ynote.co.kr/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GMS58YZHEH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-GMS58YZHEH');</script>
+<link rel="stylesheet" href="../assets/style.css?v=76dde82c">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9274785237746410" crossorigin="anonymous"></script>
+<style>
+.form{display:grid;gap:12px;margin:24px 0}.form label{font-size:14px;font-weight:700;display:block;margin-bottom:4px}
+.form input,.form select{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:600px){.row{grid-template-columns:1fr}}
+.res{background:var(--accent-bg);border-radius:14px;padding:18px 20px;margin:16px 0}.res b{font-size:22px;color:var(--accent)}.res small{color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:20px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
+table.small{font-size:14px}
+.list{display:grid;gap:10px;margin:16px 0}.item{border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center}.item b{font-size:17px}.item .dd{font-size:24px;font-weight:900;color:var(--accent);text-align:right}.item small{color:var(--sub);display:block}.item .x{background:none;border:0;color:var(--sub);cursor:pointer;font-size:14px}.item.past .dd{color:var(--sub)}.res.bad{background:#fef2f2}.res.bad b{color:#dc2626}.res p{margin:6px 0 0}.chk{display:flex;gap:8px;align-items:center;font-size:15px}.chk input{width:auto}
+</style>
+</head>
+<body>
+<header class="site"><div class="in">
+  <a class="logo" href="../index.html">현장<span>노트</span></a>
+  <nav><a href="../license.html">자격증</a><a href="../safety.html">산업안전</a><a href="../case.html">사고사례</a><a href="../tools.html">장비·공구</a><a href="../trend.html">산업 트렌드</a><a href="../life.html">현장 생활</a><a href="../guide.html">산업안전지도사</a></nav>
+</div></header>
+
+<article class="c-tools">
+  <div class="post-hero">
+    <div class="icon">🏗️</div>
+    <span class="cat">🧰 현장 도구</span>
+    <h1>줄걸이 각도 하중 계산기</h1>
+    <div class="meta">줄 사이 각도가 벌어지면 한 가닥에 걸리는 힘이 얼마나 커지는지 계산해요</div>
+  </div>
+  <div class="wrap">
+
+    <div class="form">
+      <div class="row">
+        <div><label for="w">화물 무게 (kg)</label><input id="w" type="number" min="0" inputmode="decimal" placeholder="예: 1000"></div>
+        <div><label for="n">줄 수</label><select id="n"><option value="1">1줄 (수직)</option><option value="2" selected>2줄 걸이</option><option value="3">3줄 걸이</option><option value="4">4줄 걸이</option></select></div>
+      </div>
+      <div class="row">
+        <div><label for="a">줄 사이 각도 (도, 마주 보는 두 줄 사이)</label><input id="a" type="number" min="0" max="150" inputmode="decimal" value="60"></div>
+        <div><label for="wll">줄 한 가닥의 사용하중 (kg, 선택)</label><input id="wll" type="number" min="0" inputmode="decimal" placeholder="라벨·하중표의 값"></div>
+      </div>
+      <label class="chk" id="consWrap"><input id="cons" type="checkbox"> 보수적으로 계산 (2줄만 힘을 받는다고 가정)</label>
+    </div>
+    <div class="res" id="res"></div>
+
+    <div class="ad"></div>
+    <h2>사용 방법</h2>
+    <ol>
+      <li><b>화물 무게</b>를 넣어요. 무게를 모르면 들지 않는 게 원칙이에요. 명판·도면·송장으로 먼저 확인해요.</li>
+      <li><b>줄 수</b>와 <b>줄 사이 각도</b>를 넣어요. 각도는 훅에서 내려온 마주 보는 두 줄이 벌어진 각도예요. 줄 길이와 걸이점 간격으로 어림할 수 있어요. 줄 길이와 걸이점 간격이 같으면 60도예요.</li>
+      <li>슬링 라벨이나 와이어로프 하중표의 <b>사용하중</b>을 넣으면 한 가닥에 걸리는 힘과 비교해 초과 여부를 보여줘요.</li>
+    </ol>
+
+    <h2>각도가 벌어지면 왜 힘이 커지나요?</h2>
+    <p>줄이 비스듬해지면 줄은 화물을 위로 드는 힘뿐 아니라 안쪽으로 당기는 힘까지 함께 버텨야 해요. 그래서 같은 화물이라도 줄 사이 각도가 벌어질수록 한 가닥에 걸리는 힘이 커져요. 계산식은 <b>한 가닥 힘 = 화물 무게 ÷ (줄 수 × cos(각도 ÷ 2))</b>예요.</p>
+    <table class="small">
+      <tr><th>줄 사이 각도</th><th>장력 배율 (수직일 때의 몇 배)</th><th>1,000kg을 2줄로 들 때 한 가닥</th></tr>
+      <tr><td>0도 (수직)</td><td>1.00배</td><td>500kg</td></tr>
+      <tr><td>30도</td><td>1.04배</td><td>약 518kg</td></tr>
+      <tr><td>60도</td><td>1.15배</td><td>약 577kg</td></tr>
+      <tr><td>90도</td><td>1.41배</td><td>약 707kg</td></tr>
+      <tr><td>120도</td><td>2.00배</td><td>1,000kg</td></tr>
+    </table>
+    <div class="warn"><b>⚠️ 60도 이내로 거는 게 기본이에요</b><p>줄걸이 교육 자료에서는 줄 사이 각도를 60도 이내로 유지하도록 권해요. 120도가 되면 2줄로 들어도 한 가닥이 화물 무게 전체를 받아요. 각도를 줄일 수 없으면 더 긴 줄을 쓰거나 사용하중이 큰 줄로 바꿔요.</p></div>
+    <div class="key"><h3>💡 기억할 점</h3><p>이 계산은 화물 무게중심이 가운데 있고 줄 길이가 같을 때의 값이에요. 무게중심이 한쪽으로 치우치면 그쪽 줄이 더 많이 받아요. 3줄·4줄 걸이는 줄 길이가 조금만 달라도 일부 줄만 힘을 받을 수 있어서, "보수적으로 계산"을 켜고 확인하는 걸 권해요. 초크 걸이처럼 걸이 방법에 따라 사용하중이 줄어드는 경우는 슬링 라벨과 제조사 하중표를 따르세요.</p></div>
+
+    <h2>자주 묻는 질문</h2>
+    <details class="faq"><summary>줄 사이 각도는 어떻게 재나요?</summary><p>각도기를 대기 어려우니 길이로 어림해요. 줄 길이와 두 걸이점 사이 간격이 같으면 60도, 간격이 줄 길이의 약 1.4배면 90도예요. 간격이 줄 길이보다 짧으면 60도 이내예요.</p></details>
+    <details class="faq"><summary>4줄로 걸면 4분의 1씩 받나요?</summary><p>계산상으로는 그렇지만 실제로는 줄 길이 차이나 화물 변형 때문에 고르게 나뉘지 않는 경우가 많아요. 그래서 여유를 두고, "보수적으로 계산"으로 2줄만 받는 경우도 확인해 보세요.</p></details>
+    <details class="faq"><summary>계산 결과가 사용하중 이내면 들어도 되나요?</summary><p>각도에 의한 힘만 본 결과예요. 줄의 손상 여부, 걸이 방법, 모서리 보호, 훅 해지장치까지 확인해야 해요. 점검 기준은 <a href="../posts/2026-11-12-lifting-sling-belt-usage-discard-criteria.html">슬링벨트 사용법과 폐기 기준</a>, <a href="../posts/2026-11-23-wire-rope-discard-criteria-inspection-guide.html">와이어로프 폐기 기준</a> 글에 정리했어요.</p></details>
+    <div class="ad"></div>
+    <h2>함께 보면 좋은 글</h2>
+    <div class="related">
+      <a href="../posts/2026-11-12-lifting-sling-belt-usage-discard-criteria.html"><small>장비·공구</small>슬링벨트 사용법과 폐기 기준</a>
+      <a href="../posts/2026-11-23-wire-rope-discard-criteria-inspection-guide.html"><small>장비·공구</small>와이어로프 폐기 기준과 점검법</a>
+      <a href="../posts/2026-10-08-chain-block-lever-hoist-guide.html"><small>장비·공구</small>체인블록(체인블럭) 사용법</a>
+    </div>
+
+    <p class="src">참고: 산업안전보건기준에 관한 규칙 제163조~제170조(달기구 안전계수·줄걸이), 안전보건공단 줄걸이 작업 안전 자료</p>
+    <p class="note">이 도구는 각도에 따른 힘만 계산해요. 실제 작업은 슬링·와이어로프 제조사 하중표와 사업장 작업 기준을 우선으로 확인하세요.</p>
+
+    <div class="author"><div class="av">효</div><div><b>황제효도르</b> · 현장노트 운영자<br>제조 현장에서 일하며 배운 것들을 쉽게 정리해요.</div></div>
+  </div>
+</article>
+<footer>
+  <div><a href="../about.html">소개</a>·<a href="../contact.html">문의</a>·<a href="../privacy.html">개인정보처리방침</a></div>
+  <div style="margin-top:8px">© 2026 현장노트 · 운영 황제효도르</div>
+</footer>
+<script>
+const $ = id => document.getElementById(id);
+const fmt = x => (Math.round(x * 10) / 10).toLocaleString('ko-KR');
+function calc() {
+  const w = parseFloat($('w').value), n = +$('n').value, a = n === 1 ? 0 : parseFloat($('a').value), wll = parseFloat($('wll').value);
+  $('a').disabled = n === 1; $('consWrap').style.display = n >= 3 ? '' : 'none';
+  const r = $('res'); r.className = 'res';
+  if (!(w > 0)) return r.innerHTML = '<small>화물 무게를 넣으면 한 가닥에 걸리는 힘이 나와요.</small>';
+  if (!(a >= 0 && a <= 150)) return r.innerHTML = '<small>줄 사이 각도를 0~150도 사이로 넣어주세요.</small>';
+  const eff = n >= 3 && $('cons').checked ? 2 : n;              // 힘을 받는다고 보는 줄 수
+  const k = 1 / Math.cos(a / 2 * Math.PI / 180), t = w / eff * k; // 장력 배율, 한 가닥 힘
+  let h = `<small>줄 한 가닥에 걸리는 힘</small><br><b>${fmt(t)} kg</b><p>장력 배율 ${k.toFixed(2)}배 · ${eff}줄이 힘을 받는 기준${eff !== n ? ' (보수적 가정)' : ''}</p>`;
+  if (a > 120) h += '<p>⚠️ 120도를 넘으면 한 가닥이 화물 무게보다 큰 힘을 받아요. 이 각도로는 들지 마세요.</p>';
+  else if (a > 60) h += '<p>⚠️ 60도를 넘었어요. 더 긴 줄로 각도를 줄이는 걸 권해요.</p>';
+  if (wll > 0) { const over = t > wll; if (over) r.className = 'res bad'; h += `<p>${over ? `❌ 사용하중 ${fmt(wll)}kg을 ${fmt(t - wll)}kg 초과해요. 들면 안 돼요.` : `✅ 사용하중 ${fmt(wll)}kg 이내예요 (사용률 ${Math.round(t / wll * 100)}%).`}</p>`; }
+  r.innerHTML = h;
+}
+['w', 'n', 'a', 'wll', 'cons'].forEach(id => $(id).oninput = calc); calc();
+</script>
+</body>
+</html>

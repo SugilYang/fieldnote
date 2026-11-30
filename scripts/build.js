@@ -103,7 +103,7 @@ const HUBS = {
 };
 const hubDate = {};
 for (const [id, [title, icon, sec, desc, intro, tools, groups]] of Object.entries(HUBS)) {
-  const find = k => posts.find(p => p.file.endsWith(k + '.html') && !p.noindex);
+  const find = k => posts.find(p => p.file.endsWith(k + '.html'));
   const all = groups.flatMap(([, ks]) => ks.map(find).filter(Boolean));
   hubDate[id] = all.reduce((m, p) => (p.updated || p.date) > m ? (p.updated || p.date) : m, '');
   const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description: desc, url: `${BASE}${id}.html`,
@@ -178,7 +178,7 @@ for (const p of posts) {
 write('search.json', JSON.stringify(index));
 
 // 정적 페이지에도 네이버 인증 태그와 애드센스 코드, 디자인 파일 버전
-for (const f of ['index.html', 'about.html', 'contact.html', 'privacy.html', 'templates/post.html', 'apps/shift.html', 'apps/injury-rate.html', 'apps/convert.html', 'apps/dday.html', 'apps/ppe.html']) {
+for (const f of ['index.html', 'about.html', 'contact.html', 'privacy.html', 'templates/post.html', 'apps/shift.html', 'apps/injury-rate.html', 'apps/convert.html', 'apps/dday.html', 'apps/ppe.html', 'apps/sling.html']) {
   let h = read(f);
   if (!h.includes('naver-site-verification')) h = h.replace('<meta name="viewport" content="width=device-width, initial-scale=1.0">', `$&\n${NAVER}`);
   if (!h.includes('adsbygoogle')) h = h.replace('</head>', `${ADS}\n</head>`);
@@ -237,7 +237,7 @@ ${paras2}
 // 4) sitemap / feed / robots
 // lastmod: 실제로 바뀐 날만 적는다 (매일 오늘 날짜로 갱신하면 신호로서 의미가 없다)
 const gitDate = f => { try { return require('child_process').execSync(`git log -1 --format=%cs -- "${f}"`, { cwd: ROOT }).toString().trim() || today; } catch { return today; } };
-const pages = [['', posts[0].date], ...['about.html', 'contact.html', 'privacy.html', 'apps/shift.html', 'apps/injury-rate.html', 'apps/convert.html', 'apps/dday.html', 'apps/ppe.html'].map(f => [f, gitDate(f)]),
+const pages = [['', posts[0].date], ...['about.html', 'contact.html', 'privacy.html', 'apps/shift.html', 'apps/injury-rate.html', 'apps/convert.html', 'apps/dday.html', 'apps/ppe.html', 'apps/sling.html'].map(f => [f, gitDate(f)]),
   ...Object.keys(SECTIONS).map(s => [`${s}.html`, (posts.find(p => p.section === s) || { date: today }).date]),
   ...Object.keys(HUBS).map(h => [`${h}.html`, hubDate[h] || today])];
 // 사이트맵 인덱스: 글 사이트맵(매일 갱신)과 페이지 사이트맵을 나눠 구글이 변경을 알아채기 쉽게 한다

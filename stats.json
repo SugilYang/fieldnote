@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-02",
-  "yesterday": 7,
-  "total": 336,
+  "yesterday": 11,
+  "total": 344,
   "pages": {
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 87,
-    "apps/shift.html": 63,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 88,
+    "apps/shift.html": 66,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 12,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
     "posts/2026-09-30-portable-ladder-fall-accident-analysis.html": 4,
@@ -59,6 +59,7 @@
     "posts/2026-10-01-digital-multimeter-usage-guide.html": 1,
     "posts/2026-10-05-welding-spark-fire-accident-analysis.html": 1,
     "posts/2026-10-07-ai-machine-vision-inspection-jobs.html": 1,
+    "posts/2026-10-09-truck-loading-unloading-accident-analysis.html": 1,
     "posts/2026-10-12-production-automation-craftsman-plc-exam-guide.html": 1,
     "posts/2026-10-13-predictive-maintenance-vibration-sensors.html": 1,
     "posts/2026-10-14-multi-gas-detector-usage-bump-test.html": 1,
@@ -68,6 +69,7 @@
     "posts/2026-10-20-cad-mechanical-drawing-craftsman-exam-guide.html": 1,
     "posts/2026-10-21-serious-accident-workplace-list-disclosure.html": 1,
     "posts/2026-10-21-voltage-tester-insulated-tools-guide.html": 1,
+    "posts/2026-10-22-confined-space-asphyxiation-accident-analysis.html": 1,
     "posts/2026-10-23-fire-explosion-inspection-november-checklist.html": 1,
     "posts/2026-10-27-national-technical-qualification-2027-changes.html": 1,
     "posts/2026-10-29-semiconductor-back-end-packaging-test-jobs.html": 1,
@@ -89,8 +91,8 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 32,
-      "naver / organic": 21,
+      "(direct) / (none)": 33,
+      "naver / organic": 23,
       "m.search.naver.com / referral": 10
     },
     "apps/convert.html": {
@@ -112,10 +114,10 @@
     "source": [
       [
         "(direct) / (none)",
-        2
+        6
       ],
       [
-        "bing / organic",
+        "m.search.naver.com / referral",
         2
       ],
       [
@@ -134,24 +136,24 @@
     "country": [
       [
         "South Korea",
-        7
+        8
+      ],
+      [
+        "United States",
+        3
       ]
     ],
     "city": [
       [
         "Seoul",
-        2
+        5
       ],
       [
-        "",
-        1
+        "Council Bluffs",
+        3
       ],
       [
-        "Anseong-si",
-        1
-      ],
-      [
-        "Asan-si",
+        "Gumi-si",
         1
       ],
       [
@@ -159,51 +161,43 @@
         1
       ],
       [
-        "Yeosu-si",
+        "Seosan-si",
         1
       ]
     ],
     "device": [
       [
         "desktop",
-        5
+        8
       ],
       [
         "mobile",
-        2
+        3
       ]
     ],
     "pages": [
+      [
+        "/",
+        4
+      ],
       [
         "/apps/shift.html",
         3
       ],
       [
-        "/",
-        2
-      ],
-      [
         "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
-        2
+        3
       ],
       [
-        "/index.html",
+        "/posts/2026-10-09-truck-loading-unloading-accident-analysis.html",
         1
       ],
       [
-        "/posts/2026-10-12-msds-reading-ghs-pictograms.html",
+        "/posts/2026-10-22-confined-space-asphyxiation-accident-analysis.html",
         1
       ],
       [
-        "/posts/2026-10-16-permit-to-work-system-guide.html",
-        1
-      ],
-      [
-        "/posts/2026-11-19-grease-gun-usage-amount-nipple-cartridge-guide.html",
-        1
-      ],
-      [
-        "/posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html",
+        "/posts/2026-11-04-hard-hat-replacement-cycle-wearing-guide.html",
         1
       ]
     ]
@@ -763,28 +757,28 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-04-hard-hat-replacement-cycle-wearing-guide.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-06",
       "indexedOn": "2026-11-08",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-04-woodworking-circular-saw-hand-injury-accident-analysis.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-06",
       "indexedOn": "2026-11-08",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-04-electric-pallet-truck-usage-guide.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-06",
       "indexedOn": "2026-11-08",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-04-industrial-drone-inspection-jobs-trend.html": {
@@ -1519,49 +1513,49 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-15",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-05-fire-watch-assignment-welding-hot-work.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-05-pressure-vessel-air-tank-rupture-accident-analysis.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-05-insulating-gloves-inspection-air-test-guide.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-05-lfp-vs-ncm-battery-difference-production.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-05-hand-warmer-low-temperature-burn-prevention.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-05-industrial-safety-consultant-safety-general-study.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-10-12-roof-skylight-fall-accident-analysis.html": {
@@ -1981,343 +1975,343 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-06-risk-assessment-guideline-amendment-2026-penalty.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-06-grinding-wheel-burst-accident-analysis.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-06-flange-bolt-tightening-sequence-torque-steps.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-06-humanoid-robot-factory-jobs-trend.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-06-back-support-belt-effect-how-to-wear.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-06-industrial-safety-consultant-business-diagnosis-study.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-09-fluid-power-craftsman-exam-guide.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-09-dust-mask-respirator-wearing-replacement-guide.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-09-arc-flash-burn-accident-analysis.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-09-bolt-size-thread-pitch-strength-grade-guide.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-09-semiconductor-equipment-engineer-jobs.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-09-hypothermia-frostbite-symptoms-first-aid.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-09-industrial-safety-consultant-second-exam-major-choice.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-10-electrical-construction-engineer-vs-electrical-engineer.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-10-safety-glasses-face-shield-wearing-guide.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-10-organic-solvent-poisoning-accident-analysis.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-10-tape-measure-reading-accurate-measuring-tips.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-10-solid-state-battery-mass-production-trend.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-10-winter-work-clothes-static-electricity-tips.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-10-industrial-safety-consultant-mechanical-safety-study.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-11-machinery-maintenance-industrial-engineer-guide.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-11-moel-surprise-reinspection-basic-safety-rules.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-11-welding-electric-shock-accident-analysis.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-11-pressure-washer-nozzle-usage-safety-guide.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-11-battery-formation-process-aging-jobs.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-11-shift-worker-day-off-sleep-rhythm-reset.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-11-industrial-safety-consultant-electrical-safety-study.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-12-welding-industrial-engineer-exam-guide.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-12-guardrail-installation-standard-height-toe-board.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-12-floor-opening-fall-accident-analysis.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-12-lifting-sling-belt-usage-discard-criteria.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-12-battery-materials-plant-nickel-sulfate-cathode-jobs.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-12-knee-pads-choosing-kneeling-work-knee-care.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-12-industrial-safety-consultant-chemical-safety-study.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-13-construction-safety-industrial-engineer-exam-guide.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-13-gas-mask-cartridge-replacement-wearing-guide.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-13-gas-leak-explosion-accident-analysis.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-13-electric-hoist-pendant-inspection-usage-guide.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-13-transformer-factory-power-equipment-jobs.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-13-night-shift-sleepiness-3am-5am-tips.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-13-industrial-safety-consultant-construction-safety-study.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-16-written-exam-exemption-2-years-practical-retake.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-16-cut-resistant-gloves-en388-level-guide.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-16-cargo-crane-truck-tip-over-load-drop-accident-analysis.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-16-impact-wrench-usage-socket-wheel-nut-guide.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-16-industrial-exoskeleton-wearable-robot-trend.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-16-winter-dehydration-water-drinking-tips-field-workers.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-16-industrial-safety-consultant-third-interview-guide.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-01",
+      "checked": "2026-12-02",
       "baseline": false
     },
     "posts/2026-11-17-tower-crane-operator-craftsman-exam-guide.html": {
@@ -2522,7 +2516,7 @@
     "checked": 263,
     "unchecked": 0,
     "indexedAmongChecked": 3,
-    "lastRun": "2026-12-02T00:57:13.847Z",
+    "lastRun": "2026-12-02T18:01:25.381Z",
     "cohort": {
       "new": {
         "total": 91,

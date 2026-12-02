@@ -120,9 +120,9 @@ KF94 같은 보건용 마스크도 짚고 갈게요. 생활용으로는 좋지�
 
 [사진]
 dust mask worker | 방진마스크를 쓰고 작업하는 모습
-respirator mask | 필터를 끼우는 반면형 마스크
+construction worker respirator | 호흡보호구를 쓴 작업자
 putting on face mask | 마스크를 얼굴에 맞춰 쓰는 모습
-welding sparks | 용접 흄이 나오는 작업
-sanding dust | 연마 작업에서 날리는 분진
+welder | 금속 흄이 나오는 용접 작업
+angle grinder | 분진이 날리는 그라인더 연마 작업
 
 [태그] #방진마스크착용법 #방진마스크 #방진마스크등급 #방진마스크교체주기 #분진마스크 #용접마스크 #호흡보호구 #산업안전

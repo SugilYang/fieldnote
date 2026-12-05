@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-05",
   "yesterday": 7,
-  "total": 369,
+  "total": 371,
   "pages": {
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 96,
-    "apps/shift.html": 70,
+    "apps/shift.html": 71,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 13,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
     "posts/2026-09-30-portable-ladder-fall-accident-analysis.html": 4,
@@ -15,6 +15,7 @@
     "posts/2026-10-28-welding-robot-automation-welder-jobs.html": 3,
     "posts/2026-11-10-tape-measure-reading-accurate-measuring-tips.html": 3,
     "posts/2026-11-11-shift-worker-day-off-sleep-rhythm-reset.html": 3,
+    "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 3,
     "apps/injury-rate.html": 2,
     "apps/ppe.html": 2,
     "posts/2026-09-30-electrician-craftsman-exam-guide.html": 1,
@@ -40,7 +41,7 @@
     "posts/2026-11-13-gas-mask-cartridge-replacement-wearing-guide.html": 2,
     "posts/2026-11-18-safety-glasses-anti-fog-mask-winter-tips.html": 2,
     "posts/2026-11-19-grease-gun-usage-amount-nipple-cartridge-guide.html": 2,
-    "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 2,
+    "posts/2026-11-27-industrial-safety-consultant-second-exam-answer-writing.html": 2,
     "apps/convert.html": 1,
     "posts/2026-09-29-battery-manufacturing-process-overview.html": 1,
     "posts/2026-09-30-safety-shoes-choosing-and-care.html": 1,
@@ -83,12 +84,13 @@
     "posts/2026-11-11-pressure-washer-nozzle-usage-safety-guide.html": 1,
     "posts/2026-11-13-construction-safety-industrial-engineer-exam-guide.html": 1,
     "posts/2026-11-16-impact-wrench-usage-socket-wheel-nut-guide.html": 1,
+    "posts/2026-11-18-electrical-engineer-written-exam-self-study-order.html": 1,
     "posts/2026-11-18-factory-amr-charging-standard-semiconductor-trend.html": 1,
     "posts/2026-11-18-spirit-level-bubble-reading-accuracy-check.html": 1,
     "posts/2026-11-19-fire-safety-manager-grade1-vs-grade2-difference.html": 1,
     "posts/2026-11-20-night-shift-allowance-calculation-overtime-holiday.html": 1,
     "posts/2026-11-26-engineer-eligibility-documents-career-certificate-guide.html": 1,
-    "posts/2026-11-27-industrial-safety-consultant-second-exam-answer-writing.html": 1
+    "posts/2026-11-30-wire-crimper-terminal-crimping-guide.html": 1
   },
   "helpful": {
     "posts/2026-11-27-industrial-safety-consultant-second-exam-answer-writing.html": 1
@@ -97,7 +99,7 @@
     "apps/shift.html": {
       "(direct) / (none)": 34,
       "naver / organic": 25,
-      "m.search.naver.com / referral": 11
+      "m.search.naver.com / referral": 12
     },
     "apps/ppe.html": {
       "naver / organic": 2
@@ -118,35 +120,55 @@
   "yesterdayDetail": {
     "source": [
       [
-        "naver / organic",
-        4
-      ],
-      [
         "(direct) / (none)",
-        2
+        3
       ],
       [
-        "bing / organic",
+        "(not set)",
+        1
+      ],
+      [
+        "daum / organic",
+        1
+      ],
+      [
+        "m.blog.naver.com / referral",
+        1
+      ],
+      [
+        "m.search.naver.com / referral",
+        1
+      ],
+      [
+        "naver / organic",
         1
       ]
     ],
     "country": [
       [
         "South Korea",
-        6
+        5
       ],
       [
         "United States",
-        1
+        2
       ]
     ],
     "city": [
       [
-        "Seoul",
-        3
+        "Council Bluffs",
+        2
       ],
       [
-        "Council Bluffs",
+        "Asan-si",
+        1
+      ],
+      [
+        "Daegu",
+        1
+      ],
+      [
+        "Gyeongju-si",
         1
       ],
       [
@@ -154,63 +176,55 @@
         1
       ],
       [
-        "Sejong-si",
-        1
-      ],
-      [
-        "Ulsan",
+        "Seoul",
         1
       ]
     ],
     "device": [
       [
         "desktop",
-        6
+        4
       ],
       [
         "mobile",
-        1
+        3
       ]
     ],
     "pages": [
       [
-        "/apps/shift.html",
-        3
-      ],
-      [
-        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
-        3
-      ],
-      [
         "/",
-        2
+        5
       ],
       [
         "/index.html",
         2
       ],
       [
-        "/apps/injury-rate.html",
+        "/apps/shift.html",
         1
       ],
       [
-        "/apps/ppe.html",
+        "/license.html",
         1
       ],
       [
-        "/case.html",
+        "/posts/2026-09-29-torque-wrench-types-and-usage.html",
         1
       ],
       [
-        "/posts/2026-10-02-ppe-selection-and-wearing-guide.html",
+        "/posts/2026-11-18-electrical-engineer-written-exam-self-study-order.html",
         1
       ],
       [
-        "/posts/2026-10-06-aerial-work-platform-safety-guide.html",
+        "/posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html",
         1
       ],
       [
-        "/posts/2026-10-06-crane-rigging-load-drop-accident-analysis.html",
+        "/posts/2026-11-27-industrial-safety-consultant-second-exam-answer-writing.html",
+        1
+      ],
+      [
+        "/posts/2026-11-30-wire-crimper-terminal-crimping-guide.html",
         1
       ]
     ]
@@ -2447,7 +2461,7 @@
     "checked": 263,
     "unchecked": 0,
     "indexedAmongChecked": 3,
-    "lastRun": "2026-12-05T13:09:13.302Z",
+    "lastRun": "2026-12-05T17:39:38.842Z",
     "cohort": {
       "new": {
         "total": 91,

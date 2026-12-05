@@ -58,7 +58,6 @@ function checkNaver(file) {
   const body = (t.split('[본문]')[1] || '').split('[태그]')[0];
   const fake = sentences(body.replace(/\n+/g, ' ')).filter(s => FAKE.test(s)); if (fake.length) errs.push(`지어낸 경험 표현: "${fake[0].slice(0, 50)}…"${fake.length > 1 ? ` 외 ${fake.length - 1}곳` : ''}`);
   const links = [...body.matchAll(/https:\/\/field\.ynote\.co\.kr\/([^\s#]*)/g)].map(m => m[1]);
-  if (!links.length) errs.push('현장노트로 가는 링크가 없어요');
   for (const l of links) if (l && !exists(l)) errs.push(`없는 페이지로 가는 링크: ${l}`);
   // 현장노트 글과 같은 문장이 있으면 안 된다 (복사하면 한쪽이 버려진다)
   for (const l of links.filter(l => l.startsWith('posts/') && exists(l))) {

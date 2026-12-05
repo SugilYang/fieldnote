@@ -231,7 +231,8 @@ if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d
   let headCount = 0;
   const paras = lines.map(s => {
     if (/^■\s*/.test(s)) { headCount++; const h = `<p><b>■ ${esc(s.replace(/^■\s*/, ''))}</b></p>`; if (headCount === 1 && chart) return `<p>🖼 [정리 그림 자리 — 이 줄 지우고 그림 넣기]</p>\n<p>&nbsp;</p>\n${h}`; return headCount >= 2 && headCount - 1 < imgs.length ? `<p>📷 [사진 ${headCount} 자리 — 이 줄 지우고 사진 넣기]</p>\n<p>&nbsp;</p>\n${h}` : h; }
-    return '<p>' + esc(s).replace(/\n/g, ' ').replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1">$1</a>') + '</p>';
+    // 번호·줄표 목록("1) …", "- …")은 한 줄씩 보이게 줄바꿈을 살린다. 일반 문단은 한 줄로 잇는다.
+    return '<p>' + esc(s).replace(/\n/g, /^\s*(\d+\)|- )/m.test(s) ? '<br>' : ' ').replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1">$1</a>') + '</p>';
   }).join('\n<p>&nbsp;</p>\n');
   // 소제목이 없는 날(경험담형)은 세 번째 문단 뒤에 사진 2 자리를 둔다
   let paras1 = paras;

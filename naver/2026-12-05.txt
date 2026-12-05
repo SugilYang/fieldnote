@@ -120,7 +120,15 @@
 angle grinder cutting metal sparks | 그라인더로 철을 자르며 튀는 불티
 grinder cutting disc | 얇은 절단석
 angle grinder disc label | 날에 적힌 규격 표시
-worker angle grinder both hands | 양손으로 그라인더를 잡은 작업자
-face shield safety glasses grinding | 보안경 위에 보안면을 쓴 모습
+angle grinder side handle | 보조 손잡이가 달린 그라인더
+face shield safety glasses | 보안면과 보안경
+
+[표] 그라인더 날, 종류별로 쓰는 곳과 하면 안 되는 것
+날 종류 | 쓰는 곳 | 하면 안 되는 것
+절단석 (1~3mm) | 철판·파이프·볼트 자르기 | 옆면으로 갈기
+연마석 (6mm 안팎) | 용접 비드·모서리 갈기 | 자르기
+플랩 디스크 | 표면 마감, 페인트 벗기기 | 깊게 갈기, 자르기
+와이어 브러시 | 녹·스케일 벗기기 | 회전수 넘겨 돌리기
+다이아몬드 날 | 콘크리트·타일·석재 | 금속 자르기 (제품 표시 확인)
 
 [태그] #그라인더사용법 #핸드그라인더 #그라인더날교체 #절단석 #그라인더킥백 #앵글그라인더 #그라인더안전 #공구사용법

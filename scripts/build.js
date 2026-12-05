@@ -185,12 +185,29 @@ for (const f of ['index.html', 'about.html', 'contact.html', 'privacy.html', 'te
   write(f, ver(h));
 }
 
+// 정리 그림(표·체크리스트)을 보는 사람 브라우저에서 캔버스로 그려 PNG <img>로 바꾼다 (길게 눌러 저장 → 네이버에 사진으로 올림)
+const CHART_HTML = c => `<p><b>정리 그림</b> (첫 소제목 앞) · 길게 눌러 저장하거나 <a id="chartdl" download="정리그림.png">여기를 눌러 저장</a></p><p><img id="chart" alt="${esc(c.title)}" style="max-width:100%;border:1px solid #d5dce6;border-radius:8px"></p>
+<script>(function(){var C=${JSON.stringify(c).replace(/</g, '\\u003c')},W=1080,P=44,F='"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif',cv=document.createElement('canvas'),x=cv.getContext('2d');
+function wrap(s,w,font){x.font=font;var out=[],cur='';s.split(' ').forEach(function(wd){var t=cur?cur+' '+wd:wd;if(x.measureText(t).width<=w){cur=t;return}if(cur)out.push(cur);cur='';Array.from(wd).forEach(function(ch){if(x.measureText(cur+ch).width>w){out.push(cur);cur=ch}else cur+=ch})});if(cur)out.push(cur);return out}
+var TF='bold 46px '+F,HF='bold 30px '+F,BF='30px '+F,IF='34px '+F,LH=44,pad=18,tl=wrap(C.title,W-P*2,TF),th=tl.length*60+56,rows=[],y=th+P;
+if(C.type==='표'){var n=C.rows[0].length,wt=[];for(var i=0;i<n;i++)wt.push(Math.min(14,Math.max(5,Math.max.apply(null,C.rows.map(function(r){return Array.from(r[i]||'').length})))));var sum=wt.reduce(function(a,b){return a+b},0),cw=wt.map(function(v){return (W-P*2)*v/sum});
+C.rows.forEach(function(r,ri){var cells=r.map(function(s,i){return wrap(s,cw[i]-pad*2,ri?BF:HF)}),h=Math.max.apply(null,cells.map(function(l){return l.length}))*LH+pad*2;rows.push({cells:cells,h:h,y:y});y+=h})}
+else C.rows.forEach(function(r){var l=wrap(r[0],W-P*2-70,IF),h=l.length*50+26;rows.push({l:l,h:h,y:y});y+=h});
+var H=y+P+34;cv.width=W;cv.height=H;x.fillStyle='#fff';x.fillRect(0,0,W,H);x.fillStyle='#1e3a5f';x.fillRect(0,0,W,th);x.fillStyle='#fff';x.font=TF;x.textBaseline='middle';tl.forEach(function(s,i){x.fillText(s,P,28+30+i*60)});
+if(C.type==='표'){rows.forEach(function(r,ri){x.fillStyle=ri===0?'#e3ebf5':ri%2?'#fff':'#f6f8fb';x.fillRect(P,r.y,W-P*2,r.h);var cx=P;r.cells.forEach(function(l,i){x.fillStyle=ri===0?'#1e3a5f':'#1c2430';x.font=ri===0||i===0?HF:BF;l.forEach(function(s,k){x.fillText(s,cx+pad,r.y+pad+LH/2+k*LH)});cx+=cw[i]});x.strokeStyle='#d5dce6';x.lineWidth=2;x.strokeRect(P,r.y,W-P*2,r.h)});var gx=P;cw.slice(0,-1).forEach(function(w){gx+=w;x.beginPath();x.moveTo(gx,rows[0].y);x.lineTo(gx,y);x.stroke()})}
+else rows.forEach(function(r,ri){if(ri){x.strokeStyle='#e3e8ef';x.lineWidth=2;x.beginPath();x.moveTo(P,r.y);x.lineTo(W-P,r.y);x.stroke()}var cy=r.y+13+25;x.fillStyle='#1f9d55';x.beginPath();x.arc(P+22,cy,20,0,7);x.fill();x.strokeStyle='#fff';x.lineWidth=5;x.lineCap='round';x.lineJoin='round';x.beginPath();x.moveTo(P+12,cy+1);x.lineTo(P+19,cy+8);x.lineTo(P+32,cy-7);x.stroke();x.fillStyle='#1c2430';x.font=IF;r.l.forEach(function(s,k){x.fillText(s,P+70,cy+k*50)})});
+x.fillStyle='#8a94a3';x.font='24px '+F;x.textAlign='right';x.fillText('황제효도르 · blog.naver.com/fedor0725',W-P,H-30);
+var u=cv.toDataURL('image/png');document.getElementById('chart').src=u;document.getElementById('chartdl').href=u})();</script>`;
+
 // 3-1) 네이버 블로그 붙여넣기용 페이지: naver/날짜.txt → naver/날짜.html (전체 선택·복사하면 문단·링크·사진이 그대로 들어간다)
 const nvDir = path.join(ROOT, 'naver');
 if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d{4}-\d{2}-\d{2}\.txt$/.test(f))) {
   const t = fs.readFileSync(path.join(nvDir, f), 'utf8');
   const title = (t.match(/\[제목\]\s*(.+)/) || [, ''])[1].trim();
-  const body = ((t.split('[본문]')[1] || '').split('[태그]')[0].split('[사진]')[0]).trim();
+  const body = ((t.split('[본문]')[1] || '').split(/\n\[(?:태그|사진|표|체크)\]/)[0]).trim();
+  // 정리 그림: [표] 제목 + "칸 | 칸" 줄, 또는 [체크] 제목 + 항목 줄 → 붙여넣기 페이지에서 PNG 그림으로 그린다
+  const gm = t.match(/\n\[(표|체크)\][ \t]*(.*)\n([\s\S]*?)(?=\n\s*\n|\n\[|$)/);
+  const chart = gm ? { type: gm[1], title: gm[2].trim(), rows: gm[3].split('\n').map(l => l.trim()).filter(Boolean).map(l => gm[1] === '표' ? l.split('|').map(s => s.trim()) : [l.replace(/^[-✅]\s*/, '')]) } : null;
   const tags = (t.match(/\[태그\]\s*(.+)/) || [, ''])[1].trim();
   const postFile = (body.match(/posts\/([\w-]+\.html)/) || [])[1];
   const post = postFile && posts.find(p => p.file === postFile);
@@ -208,26 +225,28 @@ if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d
   const midImg = jpg((postHtml.match(/<figure><img src="([^"]+)"/) || [])[1] || '');
   // 새 형식: [사진] 5줄 → add-photos.js가 naver/날짜.json에 사진 주소를 채운다. 있으면 그 사진들을, 없으면 예전처럼 현장노트 글 사진 2장을 쓴다.
   const shotFile = path.join(nvDir, f.replace('.txt', '.json'));
-  const shots = fs.existsSync(shotFile) ? JSON.parse(fs.readFileSync(shotFile, 'utf8')).filter(x => x && x.url) : [];
-  const imgs = shots.length ? shots.map(x => jpg(x.url)) : [img, midImg].filter(Boolean);
+  const shots = fs.existsSync(shotFile) ? JSON.parse(fs.readFileSync(shotFile, 'utf8')).filter(x => x && (x.url || x.q)) : [];
+  // url이 빈 자리는 사람 없는 사진을 못 찾은 것 → AI 그림 문구를 보여 준다
+  const imgs = shots.length ? shots.map(x => x.url ? jpg(x.url) : '') : [img, midImg].filter(Boolean);
   let headCount = 0;
   const paras = lines.map(s => {
-    if (/^■\s*/.test(s)) { headCount++; const h = `<p><b>■ ${esc(s.replace(/^■\s*/, ''))}</b></p>`; return headCount >= 2 && imgs[headCount - 1] ? `<p>📷 [사진 ${headCount} 자리 — 이 줄 지우고 사진 넣기]</p>\n<p>&nbsp;</p>\n${h}` : h; }
+    if (/^■\s*/.test(s)) { headCount++; const h = `<p><b>■ ${esc(s.replace(/^■\s*/, ''))}</b></p>`; if (headCount === 1 && chart) return `<p>🖼 [정리 그림 자리 — 이 줄 지우고 그림 넣기]</p>\n<p>&nbsp;</p>\n${h}`; return headCount >= 2 && headCount - 1 < imgs.length ? `<p>📷 [사진 ${headCount} 자리 — 이 줄 지우고 사진 넣기]</p>\n<p>&nbsp;</p>\n${h}` : h; }
     return '<p>' + esc(s).replace(/\n/g, ' ').replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1">$1</a>') + '</p>';
   }).join('\n<p>&nbsp;</p>\n');
   // 소제목이 없는 날(경험담형)은 세 번째 문단 뒤에 사진 2 자리를 둔다
   let paras1 = paras;
-  if (imgs[1] && !paras.includes('사진 2 자리')) { const parts = paras.split('\n<p>&nbsp;</p>\n'); if (parts.length > 4) { parts.splice(3, 0, '<p>📷 [사진 2 자리 — 이 줄 지우고 사진 넣기]</p>'); paras1 = parts.join('\n<p>&nbsp;</p>\n'); } }
-  const paras2 = (imgs[0] ? '<p>📷 [사진 1 자리 — 이 줄 지우고 사진 넣기]</p>\n<p>&nbsp;</p>\n' : '') + paras1;
+  if (imgs.length > 1 && !paras.includes('사진 2 자리')) { const parts = paras.split('\n<p>&nbsp;</p>\n'); if (parts.length > 4) { parts.splice(3, 0, '<p>📷 [사진 2 자리 — 이 줄 지우고 사진 넣기]</p>'); paras1 = parts.join('\n<p>&nbsp;</p>\n'); } }
+  const paras2 = (imgs.length ? '<p>📷 [사진 1 자리 — 이 줄 지우고 사진 넣기]</p>\n<p>&nbsp;</p>\n' : '') + paras1;
   write(`naver/${f.replace('.txt', '.html')}`, `<!DOCTYPE html>
 <html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex,nofollow">
 <title>네이버 붙여넣기용 ${esc(title)}</title>
-<style>body{font-family:sans-serif;max-width:720px;margin:24px auto;padding:0 16px;line-height:1.8;font-size:16px}.how{background:#fff5e0;border-radius:10px;padding:12px 16px;font-size:14px;margin-bottom:20px}.copy{border:2px dashed #999;border-radius:10px;padding:16px}.copy img{max-width:100%;height:auto;border-radius:8px}.tags{margin-top:20px;background:#eef4ff;border-radius:10px;padding:12px 16px;font-size:14px}</style></head>
+<style>body{font-family:sans-serif;max-width:720px;margin:24px auto;padding:0 16px;line-height:1.8;font-size:16px}.how{background:#fff5e0;border-radius:10px;padding:12px 16px;font-size:14px;margin-bottom:20px}.copy{border:2px dashed #999;border-radius:10px;padding:16px}.copy img{max-width:100%;height:auto;border-radius:8px}.ai{background:#f3f0ff;border-radius:10px;padding:12px 16px;font-size:14px}.tags{margin-top:20px;background:#eef4ff;border-radius:10px;padding:12px 16px;font-size:14px}</style></head>
 <body>
 <div class="how"><b>휴대폰 앱 기준 순서</b><br>① 아래 <b>사진을 길게 눌러 저장</b> (네이버에 직접 올려야 "사진 있는 글"로 인정돼요)<br>② 점선 상자 안 글 전체 선택 → 복사<br>③ 네이버 앱 글쓰기 → 붙여넣기 → 본문 맨 앞 누르고 <b>📷 아이콘 → 저장한 사진 첨부</b><br>④ 제목 입력 → 등록 → 카테고리·태그(한 줄씩 입력 후 Enter) → 발행</div>
 <p><b>제목:</b> ${esc(title)}</p>
 <p><b>카테고리:</b> ${cat}</p>
-${imgs.length ? `<p><b>① 저장할 사진 ${imgs.length}장</b> (각각 길게 눌러 저장 — JPG로 저장돼요)</p>` + imgs.map((u, n) => `<p><b>사진 ${n + 1}</b> (${n === 0 ? '글 맨 위' : `${n + 1}번째 소제목 앞`})${shots[n] && shots[n].caption ? ' · ' + esc(shots[n].caption) : ''}</p><p><img src="${u}" alt="" style="max-width:100%;border-radius:8px"></p>`).join('\n') : ''}
+${imgs.length ? `<p><b>① 저장할 사진 ${imgs.length}장</b> (각각 길게 눌러 저장 — JPG로 저장돼요)</p>` + imgs.map((u, n) => `<p><b>사진 ${n + 1}</b> (${n === 0 ? '글 맨 위' : `${n + 1}번째 소제목 앞`})${shots[n] && shots[n].caption ? ' · ' + esc(shots[n].caption) : ''}</p>${u ? `<p><img src="${u}" alt="" style="max-width:100%;border-radius:8px"></p>` : `<p class="ai">사람이 안 나오는 사진을 못 찾았어요. 아래 문구를 ChatGPT나 Gemini에 붙여넣어 그림을 만들어 저장하세요.<br><b>한국의 제조 공장 현장, ${esc(shots[n].caption)}. 실제 사진처럼 사실적으로, 자연광, 사람 얼굴은 나오지 않게, 글자와 로고 없이, 가로 16:9</b></p>`}`).join('\n') : ''}
+${chart ? CHART_HTML(chart) : ''}
 <p><b>② 복사할 글</b> — 붙여넣은 뒤 📷 표시 줄을 지우고 그 자리에 사진을 넣으세요. 사진 번호대로 넣으면 돼요.</p>
 <div class="copy">
 ${paras2}

@@ -65,6 +65,19 @@ function checkNaver(file) {
     const src = strip(bodyOf(read(l))), same = sentences(body.replace(/\n+/g, ' ')).filter(s => src.includes(s));
     if (same.length) errs.push(`현장노트 글과 같은 문장 ${same.length}개: "${same[0].slice(0, 40)}…"`);
   }
+  // 정리 그림 1장: [표] 제목 + "칸 | 칸" 줄, 또는 [체크] 제목 + 항목 줄
+  const gm = t.match(/\n\[(표|체크)\][ \t]*(.*)\n([\s\S]*?)(?=\n\s*\n|\n\[|$)/);
+  if (!gm) errs.push('[표] 또는 [체크] 칸이 없어요 (정리 그림 1장)');
+  else {
+    const rows = gm[3].split('\n').map(l => l.trim()).filter(Boolean);
+    if (!gm[2].trim()) errs.push(`[${gm[1]}] 뒤에 그림 제목이 없어요`);
+    if (rows.length < 3 || rows.length > 8) errs.push(`[${gm[1]}] 줄 수 ${rows.length}개 (3~8줄)`);
+    if (gm[1] === '표') { const n = rows.map(r => r.split('|').length); if (n[0] < 2 || n[0] > 4 || n.some(x => x !== n[0])) errs.push('[표] 칸 수는 2~4칸, 모든 줄이 같아야 해요'); }
+    if (rows.some(r => r.split('|').some(c => [...c.trim()].length > (gm[1] === '표' ? 30 : 45)))) warns.push(`[${gm[1]}] 글이 긴 칸이 있어요. 그림에서 글씨가 빽빽해져요`);
+  }
+  // 사진 검색어에 사람을 넣지 않는다 (외국인 사진이 걸린다)
+  const who = ((t.split('[사진]')[1] || '').split(/\n\[/)[0].match(/^[^|\n]*\b(worker|workers|man|woman|person|people|engineer|technician|welder)\b/im) || [])[0];
+  if (who) errs.push(`[사진] 검색어에 사람이 들어 있어요: "${who.trim()}" → 물건·장면만`);
   return { errs, warns };
 }
 

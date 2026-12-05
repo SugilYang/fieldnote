@@ -37,7 +37,7 @@ const stem = w => w.toLowerCase().replace(/(ies|es|s|ing|ed)$/, '');
 // 글자·간판·일러스트 사진은 제외 ("Noise text over black background" 같은 것)
 const BAD = /\b(text|typography|letter|word|sign|signage|logo|illustration|drawing|poster|screenshot|quote|chinese|china|japanese|japan|kanji|hanzi|calligraphy|mandarin|cantonese|arabic|hindi|thai|vietnam|cyrillic)\b/i;
 // 네이버용 사진은 사람이 나온 사진을 뺀다 (외국인 얼굴이 나오면 한국 현장 글과 어울리지 않는다)
-const PEOPLE = /\b(man|men|woman|women|person|people|worker|workers|guy|girl|boy|male|female|human|someone|couple|crowd|engineer|mechanic|technician|welder|employee|portrait|face|he|she|his|her)\b/i;
+const PEOPLE = /\b(man|men|woman|women|people|someone|crowd|male|female|portrait|he|she|his|her|(person|worker|guy|girl|boy|human|couple|engineer|mechanic|technician|welder|employee|builder|carpenter|laborer|labourer|operator)s?)\b/i;
 function relevance(photo, keys, noPeople) {
   // 태그에는 손만 나와도 person·human이 붙어서, 사진 설명 글만 본다
   if (noPeople && [photo.alt_description, photo.description].some(s => PEOPLE.test(s || ''))) return -1;

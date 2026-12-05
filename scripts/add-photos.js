@@ -20,7 +20,7 @@ class RateLimit extends Error {}
 const cache = new Map();
 async function fetchResults(query) {
   if (cache.has(query)) return cache.get(query);
-  const r = await fetch(`https://api.unsplash.com/search/photos?query=${encodeURIComponent(query)}&per_page=10&orientation=landscape&content_filter=high`,
+  const r = await fetch(`https://api.unsplash.com/search/photos?query=${encodeURIComponent(query)}&per_page=30&orientation=landscape&content_filter=high`,
     { headers: { Authorization: `Client-ID ${KEY}`, 'Accept-Version': 'v1' } });
   if (r.status === 403 || r.status === 429) throw new RateLimit(`Unsplash ${r.status}`);
   if (!r.ok) throw new Error(`Unsplash ${r.status} (${query})`);
@@ -39,7 +39,8 @@ const BAD = /\b(text|typography|letter|word|sign|signage|logo|illustration|drawi
 // 네이버용 사진은 사람이 나온 사진을 뺀다 (외국인 얼굴이 나오면 한국 현장 글과 어울리지 않는다)
 const PEOPLE = /\b(man|men|woman|women|person|people|worker|workers|guy|girl|boy|male|female|human|someone|couple|crowd|engineer|mechanic|technician|welder|employee|portrait|face|he|she|his|her)\b/i;
 function relevance(photo, keys, noPeople) {
-  if (noPeople && [photo.alt_description, photo.description, ...(photo.tags || []).map(t => t.title)].some(s => PEOPLE.test(s || ''))) return -1;
+  // 태그에는 손만 나와도 person·human이 붙어서, 사진 설명 글만 본다
+  if (noPeople && [photo.alt_description, photo.description].some(s => PEOPLE.test(s || ''))) return -1;
   const text = [photo.alt_description, photo.description, ...(photo.tags || []).map(t => t.title)].filter(Boolean).join(' ').toLowerCase();
   if (BAD.test(photo.alt_description || '') || BAD.test(photo.description || '') || (photo.tags || []).some(t => BAD.test(t.title || ''))) return -1;
   // 첫 번째 핵심 단어(주 피사체)가 반드시 들어 있어야 한다. 나머지는 가점.

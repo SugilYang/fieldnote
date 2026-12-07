@@ -204,7 +204,7 @@ const nvDir = path.join(ROOT, 'naver');
 if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d{4}-\d{2}-\d{2}\.txt$/.test(f))) {
   const t = fs.readFileSync(path.join(nvDir, f), 'utf8');
   const title = (t.match(/\[제목\]\s*(.+)/) || [, ''])[1].trim();
-  const body = ((t.split('[본문]')[1] || '').split(/\n\[(?:태그|사진|표|체크)\]/)[0]).trim();
+  const body = ((t.split('[본문]')[1] || '').split(/\n\[(?:태그|사진|그림|표|체크)\]/)[0]).trim();
   // 정리 그림: [표] 제목 + "칸 | 칸" 줄, 또는 [체크] 제목 + 항목 줄 → 붙여넣기 페이지에서 PNG 그림으로 그린다
   const gm = t.match(/\n\[(표|체크)\][ \t]*(.*)\n([\s\S]*?)(?=\n\s*\n|\n\[|$)/);
   const chart = gm ? { type: gm[1], title: gm[2].trim(), rows: gm[3].split('\n').map(l => l.trim()).filter(Boolean).map(l => gm[1] === '표' ? l.split('|').map(s => s.trim()) : [l.replace(/^[-✅]\s*/, '')]) } : null;
@@ -225,7 +225,15 @@ if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d
   const midImg = jpg((postHtml.match(/<figure><img src="([^"]+)"/) || [])[1] || '');
   // 새 형식: [사진] 5줄 → add-photos.js가 naver/날짜.json에 사진 주소를 채운다. 있으면 그 사진들을, 없으면 예전처럼 현장노트 글 사진 2장을 쓴다.
   const shotFile = path.join(nvDir, f.replace('.txt', '.json'));
-  const shots = fs.existsSync(shotFile) ? JSON.parse(fs.readFileSync(shotFile, 'utf8')).filter(x => x && (x.url || x.q)) : [];
+  // [그림] 칸(장면 묘사 | 설명)이 있으면 사진을 찾지 않고, ChatGPT에 한 번에 붙여넣을 그림 주문 문구를 보여 준다
+  const arts = ((t.split('\n[그림]')[1] || '').split(/\n\[/)[0]).split('\n').map(l => l.split('|').map(s => s.trim())).filter(a => a[0]);
+  const shots = arts.length ? arts.map(a => ({ q: a[0], caption: a[1] || '', url: '' })) : fs.existsSync(shotFile) ? JSON.parse(fs.readFileSync(shotFile, 'utf8')).filter(x => x && (x.url || x.q)) : [];
+  const artPrompt = arts.length ? `아래 ${arts.length}개 장면을 각각 따로, 한 장씩 차례로 그려 줘. 한 장을 그린 뒤 내가 "다음"이라고 하면 다음 장면을 그려 줘.\n\n공통 조건: 실제로 찍은 사진처럼 사실적으로. 가로로 긴 16:9 비율. 배경은 한국의 공장·건설 현장이나 정비소. 사람이 나오면 한국인 작업자. 그림 안에 글자·숫자·로고·워터마크는 넣지 말 것. 공구와 보호구의 모양, 손 모양은 실제와 같게.\n\n` + arts.map((a, n) => `${n + 1}. ${a[0]}`).join('\n') : '';
+  const artBlock = arts.length ? `<p><b>① 그림 ${arts.length}장 만들기</b> — 아래 문구를 통째로 복사해 ChatGPT에 붙여넣으세요. 한 장이 나오면 "다음"이라고 입력하면 다음 그림이 나와요. 만든 그림은 저장해 두세요.</p>
+<p><button onclick="navigator.clipboard.writeText(document.getElementById('artp').innerText).then(()=>{this.innerText='복사됐어요'})" style="font-size:16px;padding:8px 16px">문구 복사</button></p>
+<pre id="artp" class="ai" style="white-space:pre-wrap;font-family:inherit">${esc(artPrompt)}</pre>
+<p><b>그림 넣는 자리</b></p>
+${arts.map((a, n) => `<p>그림 ${n + 1}: ${n === 0 ? '글 맨 위' : `${n + 1}번째 소제목 앞`}${a[1] ? ' · ' + esc(a[1]) : ''}</p>`).join('\n')}` : '';
   // url이 빈 자리는 사람 없는 사진을 못 찾은 것 → AI 그림 문구를 보여 준다
   const imgs = shots.length ? shots.map(x => x.url ? jpg(x.url) : '') : [img, midImg].filter(Boolean);
   let headCount = 0;
@@ -246,7 +254,7 @@ if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d
 <div class="how"><b>휴대폰 앱 기준 순서</b><br>① 아래 <b>사진을 길게 눌러 저장</b> (네이버에 직접 올려야 "사진 있는 글"로 인정돼요)<br>② 점선 상자 안 글 전체 선택 → 복사<br>③ 네이버 앱 글쓰기 → 붙여넣기 → 본문 맨 앞 누르고 <b>📷 아이콘 → 저장한 사진 첨부</b><br>④ 제목 입력 → 등록 → 카테고리·태그(한 줄씩 입력 후 Enter) → 발행</div>
 <p><b>제목:</b> ${esc(title)}</p>
 <p><b>카테고리:</b> ${cat}</p>
-${imgs.length ? `<p><b>① 저장할 사진 ${imgs.length}장</b> (각각 길게 눌러 저장 — JPG로 저장돼요)</p>` + imgs.map((u, n) => `<p><b>사진 ${n + 1}</b> (${n === 0 ? '글 맨 위' : `${n + 1}번째 소제목 앞`})${shots[n] && shots[n].caption ? ' · ' + esc(shots[n].caption) : ''}</p>${u ? `<p><img src="${u}" alt="" style="max-width:100%;border-radius:8px"></p>` : `<p class="ai">사람이 안 나오는 사진을 못 찾았어요. 아래 문구를 ChatGPT나 Gemini에 붙여넣어 그림을 만들어 저장하세요.<br><b>한국의 제조 공장 현장, ${esc(shots[n].caption)}. 실제 사진처럼 사실적으로, 자연광, 사람 얼굴은 나오지 않게, 글자와 로고 없이, 가로 16:9</b></p>`}`).join('\n') : ''}
+${arts.length ? artBlock : imgs.length ? `<p><b>① 저장할 사진 ${imgs.length}장</b> (각각 길게 눌러 저장 — JPG로 저장돼요)</p>` + imgs.map((u, n) => `<p><b>사진 ${n + 1}</b> (${n === 0 ? '글 맨 위' : `${n + 1}번째 소제목 앞`})${shots[n] && shots[n].caption ? ' · ' + esc(shots[n].caption) : ''}</p>${u ? `<p><img src="${u}" alt="" style="max-width:100%;border-radius:8px"></p>` : `<p class="ai">사람이 안 나오는 사진을 못 찾았어요. 아래 문구를 ChatGPT나 Gemini에 붙여넣어 그림을 만들어 저장하세요.<br><b>한국의 제조 공장 현장, ${esc(shots[n].caption)}. 실제 사진처럼 사실적으로, 자연광, 사람 얼굴은 나오지 않게, 글자와 로고 없이, 가로 16:9</b></p>`}`).join('\n') : ''}
 ${chart ? CHART_HTML(chart) : ''}
 <p><b>② 복사할 글</b> — 붙여넣은 뒤 📷 표시 줄을 지우고 그 자리에 사진을 넣으세요. 사진 번호대로 넣으면 돼요.</p>
 <div class="copy">

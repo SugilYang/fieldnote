@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # 매일 0시 5분(한국 시간): 지난 날짜의 네이버 붙여넣기 페이지를 지우려고 한 번 배포한다
+  schedule:
+    - cron: '5 15 * * *'
 
 permissions:
   contents: write
@@ -46,6 +49,8 @@ jobs:
           fi
       - name: IndexNow 통보
         run: node scripts/indexnow.js
+      - name: 네이버 원고 원본은 사이트에 올리지 않음 (저장소에는 남김)
+        run: rm -f naver/*.txt naver/*.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

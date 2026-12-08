@@ -118,7 +118,7 @@ async function search(query, section, used, noPeople) {
     }
     // 네이버용 글: naver/날짜.txt의 [사진] 줄(영문 검색어 | 설명)마다 사진을 찾아 naver/날짜.json에 저장한다
     const nvDir = path.join(__dirname, '..', 'naver');
-    for (const f of fs.existsSync(nvDir) ? fs.readdirSync(nvDir).filter(f => /^\d{4}-\d{2}-\d{2}\.txt$/.test(f)) : []) {
+    for (const f of fs.existsSync(nvDir) ? fs.readdirSync(nvDir).filter(f => /^\d{4}-\d{2}-\d{2}(-\d)?\.txt$/.test(f)) : []) {
       const out = path.join(nvDir, f.replace('.txt', '.json'));
       const lines = ((fs.readFileSync(path.join(nvDir, f), 'utf8').split('[사진]')[1] || '').split(/\n\[(?:태그|표|체크)\]/)[0]).split('\n').map(l => l.split('|').map(s => s.trim())).filter(a => a[0]);
       if (!lines.length || fs.existsSync(out)) continue;

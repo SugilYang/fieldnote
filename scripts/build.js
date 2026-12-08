@@ -201,7 +201,11 @@ var u=cv.toDataURL('image/png');document.getElementById('chart').src=u;document.
 
 // 3-1) 네이버 블로그 붙여넣기용 페이지: naver/날짜.txt → naver/날짜.html (전체 선택·복사하면 문단·링크·사진이 그대로 들어간다)
 const nvDir = path.join(ROOT, 'naver');
-if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d{4}-\d{2}-\d{2}\.txt$/.test(f))) {
+// 붙여넣기 페이지는 오늘(한국 시간) 이후 날짜만 만든다. 지난 날짜 페이지는 지운다(운영자 요청: 다음 날 자동 삭제).
+// 같은 날 두 번째 글은 naver/날짜-2.txt
+const kstToday = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d{4}-\d{2}-\d{2}(-\d)?\.html$/.test(f) && f.slice(0, 10) < kstToday)) fs.unlinkSync(path.join(nvDir, f));
+if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d{4}-\d{2}-\d{2}(-\d)?\.txt$/.test(f) && f.slice(0, 10) >= kstToday)) {
   const t = fs.readFileSync(path.join(nvDir, f), 'utf8');
   const title = (t.match(/\[제목\]\s*(.+)/) || [, ''])[1].trim();
   const body = ((t.split('[본문]')[1] || '').split(/\n\[(?:태그|사진|그림|표|체크)\]/)[0]).trim();

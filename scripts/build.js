@@ -232,12 +232,11 @@ if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d
   // [그림] 칸(장면 묘사 | 설명)이 있으면 사진을 찾지 않고, ChatGPT에 한 번에 붙여넣을 그림 주문 문구를 보여 준다
   const arts = ((t.split('\n[그림]')[1] || '').split(/\n\[/)[0]).split('\n').map(l => l.split('|').map(s => s.trim())).filter(a => a[0]);
   const shots = arts.length ? arts.map(a => ({ q: a[0], caption: a[1] || '', url: '' })) : fs.existsSync(shotFile) ? JSON.parse(fs.readFileSync(shotFile, 'utf8')).filter(x => x && (x.url || x.q)) : [];
-  const artPrompt = arts.length ? `아래 ${arts.length}개 장면을 각각 따로, 한 장씩 차례로 그려 줘. 한 장을 그린 뒤 내가 "다음"이라고 하면 다음 장면을 그려 줘.\n\n공통 조건: 실제로 찍은 사진처럼 사실적으로. 가로로 긴 16:9 비율. 배경은 한국의 공장·건설 현장이나 정비소. 사람이 나오면 한국인 작업자. 그림 안에 글자·숫자·로고·워터마크는 넣지 말 것. 공구와 보호구의 모양, 손 모양은 실제와 같게.\n\n` + arts.map((a, n) => `${n + 1}. ${a[0]}`).join('\n') : '';
-  const artBlock = arts.length ? `<p><b>① 그림 ${arts.length}장 만들기</b> — 아래 문구를 통째로 복사해 ChatGPT에 붙여넣으세요. 한 장이 나오면 "다음"이라고 입력하면 다음 그림이 나와요. 만든 그림은 저장해 두세요.</p>
-<p><button onclick="navigator.clipboard.writeText(document.getElementById('artp').innerText).then(()=>{this.innerText='복사됐어요'})" style="font-size:16px;padding:8px 16px">문구 복사</button></p>
-<pre id="artp" class="ai" style="white-space:pre-wrap;font-family:inherit">${esc(artPrompt)}</pre>
-<p><b>그림 넣는 자리</b></p>
-${arts.map((a, n) => `<p>그림 ${n + 1}: ${n === 0 ? '글 맨 위' : `${n + 1}번째 소제목 앞`}${a[1] ? ' · ' + esc(a[1]) : ''}</p>`).join('\n')}` : '';
+  // 제미나이는 여러 장을 한 번에 못 그려서, 그림마다 공통 조건을 붙인 완성 문구를 따로 보여 주고 각각 복사 버튼을 단다
+  const ART_COMMON = '실제로 찍은 사진처럼 사실적으로, 가로로 긴 16:9 비율. 배경은 한국의 공장·건설 현장이나 정비소. 사람이 나오면 한국인 작업자. 그림 안에 글자·숫자·로고·워터마크는 넣지 말 것. 공구와 보호구의 모양, 손 모양은 실제와 같게.';
+  const artBlock = arts.length ? `<p><b>① 그림 ${arts.length}장 만들기</b> — 문구를 하나씩 복사해 제미나이(또는 ChatGPT)에 붙여넣으세요. 한 번에 한 장씩 만들고 저장해 두세요.</p>
+${arts.map((a, n) => `<p><b>그림 ${n + 1}</b> (${n === 0 ? '글 맨 위' : `${n + 1}번째 소제목 앞`})${a[1] ? ' · ' + esc(a[1]) : ''} <button onclick="navigator.clipboard.writeText(document.getElementById('artp${n}').innerText).then(()=>{this.innerText='복사됐어요'})" style="font-size:15px;padding:6px 14px">문구 복사</button></p>
+<pre id="artp${n}" class="ai" style="white-space:pre-wrap;font-family:inherit">${esc(`다음 장면을 그림 한 장으로 그려 줘: ${a[0]}\n\n조건: ${ART_COMMON}`)}</pre>`).join('\n')}` : '';
   // url이 빈 자리는 사람 없는 사진을 못 찾은 것 → AI 그림 문구를 보여 준다
   const imgs = shots.length ? shots.map(x => x.url ? jpg(x.url) : '') : [img, midImg].filter(Boolean);
   let headCount = 0;

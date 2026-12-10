@@ -219,8 +219,8 @@ if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d
   const jpg = u => u ? u.replace(/&(w|h|q|auto|fit|crop|fm)=[^&]*/g, '') + '&w=1200&h=675&q=85&fit=crop&crop=entropy&fm=jpg' : '';
   const img = post && post.image ? jpg(post.image.replace('w=600&q=70', 'w=1200&q=80')) : '';
   const NCAT = { license: '자격증', safety: '산업안전', case: '산업안전', tools: '장비·공구', trend: '현장 생활', life: '현장 생활', guide: '산업안전지도사' };
-  const cat = post ? NCAT[post.section] || '현장 생활' : '현장 생활';
-  const tagList = tags.replace(/#/g, ' ').trim().split(/[\s,]+/).filter(Boolean).slice(0, 6);
+  const cat = (t.match(/\[카테고리\]\s*(.+)/) || [])[1]?.trim() || (post ? NCAT[post.section] : '') || '장비·공구';
+  const tagList = tags.replace(/#/g, ' ').trim().split(/[\s,]+/).filter(Boolean);
   // 문단마다 빈 줄을 끼워 넣는다: 네이버 편집기에 붙여넣어도 문단 간격이 그대로 남는다. 링크 줄은 각각 한 문단.
   const lines = body.split(/\n\s*\n/).map(s => s.trim()).filter(Boolean)
     .flatMap(s => /https?:\/\//.test(s) || /^■/m.test(s) ? s.split('\n').map(x => x.trim()).filter(Boolean) : [s]);
@@ -239,27 +239,28 @@ ${arts.map((a, n) => `<p><b>그림 ${n + 1}</b> (${n === 0 ? '글 맨 위' : `${
 <pre id="artp${n}" class="ai" style="white-space:pre-wrap;font-family:inherit">${esc(`다음 장면을 그림 한 장으로 그려 줘: ${a[0]}\n\n조건: ${ART_COMMON}`)}</pre>`).join('\n')}` : '';
   // url이 빈 자리는 사람 없는 사진을 못 찾은 것 → AI 그림 문구를 보여 준다
   const imgs = shots.length ? shots.map(x => x.url ? jpg(x.url) : '') : [img, midImg].filter(Boolean);
+  const [IC, IN] = arts.length ? ['🖼', '그림'] : ['📷', '사진'];
   let headCount = 0;
   const paras = lines.map(s => {
-    if (/^■\s*/.test(s)) { headCount++; const h = `<p><b>■ ${esc(s.replace(/^■\s*/, ''))}</b></p>`; if (headCount === 1 && chart) return `<p>🖼 [정리 그림 자리 — 이 줄 지우고 그림 넣기]</p>\n<p>&nbsp;</p>\n${h}`; return headCount >= 2 && headCount - 1 < imgs.length ? `<p>📷 [사진 ${headCount} 자리 — 이 줄 지우고 사진 넣기]</p>\n<p>&nbsp;</p>\n${h}` : h; }
+    if (/^■\s*/.test(s)) { headCount++; const h = `<p><b>■ ${esc(s.replace(/^■\s*/, ''))}</b></p>`; if (headCount === 1 && chart) return `<p>🖼 [정리 그림 자리 — 이 줄 지우고 그림 넣기]</p>\n<p>&nbsp;</p>\n${h}`; return headCount >= 2 && headCount - 1 < imgs.length ? `<p>${IC} [${IN} ${headCount} 자리 — 이 줄 지우고 ${IN} 넣기]</p>\n<p>&nbsp;</p>\n${h}` : h; }
     // 번호·줄표 목록("1) …", "- …")은 한 줄씩 보이게 줄바꿈을 살린다. 일반 문단은 한 줄로 잇는다.
     return '<p>' + esc(s).replace(/\n/g, /^\s*(\d+\)|- )/m.test(s) ? '<br>' : ' ').replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1">$1</a>') + '</p>';
   }).join('\n<p>&nbsp;</p>\n');
   // 소제목이 없는 날(경험담형)은 세 번째 문단 뒤에 사진 2 자리를 둔다
   let paras1 = paras;
-  if (imgs.length > 1 && !paras.includes('사진 2 자리')) { const parts = paras.split('\n<p>&nbsp;</p>\n'); if (parts.length > 4) { parts.splice(3, 0, '<p>📷 [사진 2 자리 — 이 줄 지우고 사진 넣기]</p>'); paras1 = parts.join('\n<p>&nbsp;</p>\n'); } }
-  const paras2 = (imgs.length ? '<p>📷 [사진 1 자리 — 이 줄 지우고 사진 넣기]</p>\n<p>&nbsp;</p>\n' : '') + paras1;
+  if (imgs.length > 1 && !paras.includes(`${IN} 2 자리`)) { const parts = paras.split('\n<p>&nbsp;</p>\n'); if (parts.length > 4) { parts.splice(3, 0, `<p>${IC} [${IN} 2 자리 — 이 줄 지우고 ${IN} 넣기]</p>`); paras1 = parts.join('\n<p>&nbsp;</p>\n'); } }
+  const paras2 = (imgs.length ? `<p>${IC} [${IN} 1 자리 — 이 줄 지우고 ${IN} 넣기]</p>\n<p>&nbsp;</p>\n` : '') + paras1;
   write(`naver/${f.replace('.txt', '.html')}`, `<!DOCTYPE html>
 <html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex,nofollow">
 <title>네이버 붙여넣기용 ${esc(title)}</title>
 <style>body{font-family:sans-serif;max-width:720px;margin:24px auto;padding:0 16px;line-height:1.8;font-size:16px}.how{background:#fff5e0;border-radius:10px;padding:12px 16px;font-size:14px;margin-bottom:20px}.copy{border:2px dashed #999;border-radius:10px;padding:16px}.copy img{max-width:100%;height:auto;border-radius:8px}.ai{background:#f3f0ff;border-radius:10px;padding:12px 16px;font-size:14px}.tags{margin-top:20px;background:#eef4ff;border-radius:10px;padding:12px 16px;font-size:14px}</style></head>
 <body>
-<div class="how"><b>휴대폰 앱 기준 순서</b><br>① 아래 <b>사진을 길게 눌러 저장</b> (네이버에 직접 올려야 "사진 있는 글"로 인정돼요)<br>② 점선 상자 안 글 전체 선택 → 복사<br>③ 네이버 앱 글쓰기 → 붙여넣기 → 본문 맨 앞 누르고 <b>📷 아이콘 → 저장한 사진 첨부</b><br>④ 제목 입력 → 등록 → 카테고리·태그(한 줄씩 입력 후 Enter) → 발행</div>
+<div class="how"><b>휴대폰 앱 기준 순서</b><br>${arts.length ? `① 아래 <b>그림 문구를 하나씩 복사 → 제미나이로 그림 만들어 저장</b>, 정리 그림도 길게 눌러 저장<br>② 점선 상자 안 글 전체 선택 → 복사<br>③ 네이버 앱 글쓰기 → 붙여넣기 → 🖼 표시 줄을 지우고 <b>그 자리에 같은 번호 그림 첨부</b><br>④ 제목 입력 → 등록 → 카테고리·태그(한 줄씩 입력 후 Enter) → 발행</div>` : `① 아래 <b>사진을 길게 눌러 저장</b> (네이버에 직접 올려야 "사진 있는 글"로 인정돼요)<br>② 점선 상자 안 글 전체 선택 → 복사<br>③ 네이버 앱 글쓰기 → 붙여넣기 → 본문 맨 앞 누르고 <b>📷 아이콘 → 저장한 사진 첨부</b><br>④ 제목 입력 → 등록 → 카테고리·태그(한 줄씩 입력 후 Enter) → 발행</div>`}
 <p><b>제목:</b> ${esc(title)}</p>
 <p><b>카테고리:</b> ${cat}</p>
 ${arts.length ? artBlock : imgs.length ? `<p><b>① 저장할 사진 ${imgs.length}장</b> (각각 길게 눌러 저장 — JPG로 저장돼요)</p>` + imgs.map((u, n) => `<p><b>사진 ${n + 1}</b> (${n === 0 ? '글 맨 위' : `${n + 1}번째 소제목 앞`})${shots[n] && shots[n].caption ? ' · ' + esc(shots[n].caption) : ''}</p>${u ? `<p><img src="${u}" alt="" style="max-width:100%;border-radius:8px"></p>` : `<p class="ai">사람이 안 나오는 사진을 못 찾았어요. 아래 문구를 ChatGPT나 Gemini에 붙여넣어 그림을 만들어 저장하세요.<br><b>한국의 제조 공장 현장, ${esc(shots[n].caption)}. 실제 사진처럼 사실적으로, 자연광, 사람 얼굴은 나오지 않게, 글자와 로고 없이, 가로 16:9</b></p>`}`).join('\n') : ''}
 ${chart ? CHART_HTML(chart) : ''}
-<p><b>② 복사할 글</b> — 붙여넣은 뒤 📷 표시 줄을 지우고 그 자리에 사진을 넣으세요. 사진 번호대로 넣으면 돼요.</p>
+<p><b>② 복사할 글</b> — 붙여넣은 뒤 ${IC} 표시 줄을 지우고 그 자리에 ${IN}을 넣으세요. ${IN} 번호대로 넣으면 돼요.</p>
 <div class="copy">
 ${paras2}
 </div>

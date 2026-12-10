@@ -1,15 +1,17 @@
 {
   "updated": "2026-12-10",
   "yesterday": 17,
-  "total": 420,
+  "total": 423,
   "pages": {
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 111,
-    "apps/shift.html": 87,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 112,
+    "apps/shift.html": 89,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 5,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
     "posts/2026-09-30-portable-ladder-fall-accident-analysis.html": 4,
     "posts/2026-09-30-risk-assessment-procedure-guide.html": 4,
+    "posts/2026-11-12-lifting-sling-belt-usage-discard-criteria.html": 4,
+    "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 4,
     "apps/dday.html": 3,
     "apps/ppe.html": 3,
     "posts/2026-10-05-toolbox-meeting-tbm-guide.html": 3,
@@ -17,8 +19,6 @@
     "posts/2026-10-28-welding-robot-automation-welder-jobs.html": 3,
     "posts/2026-11-10-tape-measure-reading-accurate-measuring-tips.html": 3,
     "posts/2026-11-11-shift-worker-day-off-sleep-rhythm-reset.html": 3,
-    "posts/2026-11-12-lifting-sling-belt-usage-discard-criteria.html": 3,
-    "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 3,
     "apps/injury-rate.html": 2,
     "posts/2026-09-30-electrician-craftsman-exam-guide.html": 1,
     "posts/2026-09-30-smart-factory-automation-jobs.html": 2,
@@ -99,8 +99,8 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 36,
-      "naver / organic": 36,
+      "(direct) / (none)": 37,
+      "naver / organic": 37,
       "m.search.naver.com / referral": 15
     },
     "apps/ppe.html": {
@@ -2113,7 +2113,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-10T05:43:23.257Z",
+    "lastRun": "2026-12-10T10:00:37.413Z",
     "cohort": {
       "new": {
         "total": 17,

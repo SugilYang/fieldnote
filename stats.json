@@ -1,12 +1,12 @@
 {
   "updated": "2026-12-11",
   "yesterday": 11,
-  "total": 425,
+  "total": 429,
   "pages": {
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 113,
-    "apps/shift.html": 89,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 115,
+    "apps/shift.html": 91,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
-    "posts/2026-09-29-torque-wrench-types-and-usage.html": 5,
+    "posts/2026-09-29-torque-wrench-types-and-usage.html": 6,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
     "posts/2026-09-30-portable-ladder-fall-accident-analysis.html": 4,
     "posts/2026-09-30-risk-assessment-procedure-guide.html": 4,
@@ -19,6 +19,7 @@
     "posts/2026-10-28-welding-robot-automation-welder-jobs.html": 3,
     "posts/2026-11-10-tape-measure-reading-accurate-measuring-tips.html": 3,
     "posts/2026-11-11-shift-worker-day-off-sleep-rhythm-reset.html": 3,
+    "apps/convert.html": 2,
     "apps/injury-rate.html": 2,
     "posts/2026-09-30-electrician-craftsman-exam-guide.html": 1,
     "posts/2026-09-30-smart-factory-automation-jobs.html": 2,
@@ -43,7 +44,6 @@
     "posts/2026-11-18-safety-glasses-anti-fog-mask-winter-tips.html": 2,
     "posts/2026-11-19-grease-gun-usage-amount-nipple-cartridge-guide.html": 2,
     "posts/2026-11-27-industrial-safety-consultant-second-exam-answer-writing.html": 2,
-    "apps/convert.html": 1,
     "posts/2026-09-29-battery-manufacturing-process-overview.html": 1,
     "posts/2026-09-30-safety-shoes-choosing-and-care.html": 1,
     "posts/2026-10-01-conveyor-entanglement-accident-analysis.html": 1,
@@ -99,8 +99,8 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 37,
-      "naver / organic": 37,
+      "(direct) / (none)": 38,
+      "naver / organic": 38,
       "m.search.naver.com / referral": 15
     },
     "apps/ppe.html": {
@@ -108,7 +108,8 @@
       "(direct) / (none)": 1
     },
     "apps/convert.html": {
-      "(direct) / (none)": 1
+      "(direct) / (none)": 1,
+      "blog.naver.com / referral": 1
     },
     "apps/dday.html": {
       "(direct) / (none)": 1,
@@ -223,7 +224,7 @@
   "search": {
     "period": "2026-11-11~2026-12-09",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 6,
     "queries": [],
     "pages": [
       {
@@ -245,6 +246,11 @@
         "page": "posts/2026-11-09-fluid-power-craftsman-exam-guide.html",
         "clicks": 0,
         "impressions": 2
+      },
+      {
+        "page": "",
+        "clicks": 0,
+        "impressions": 1
       }
     ]
   },
@@ -2096,7 +2102,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-11T03:32:21.284Z",
+    "lastRun": "2026-12-11T07:39:01.272Z",
     "cohort": {
       "new": {
         "total": 17,

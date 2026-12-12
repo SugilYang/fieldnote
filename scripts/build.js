@@ -261,9 +261,11 @@ ${arts.map((a, n) => `<p><b>그림 ${n + 1}</b> (${n === 0 ? '글 맨 위' : `${
 ${arts.length ? artBlock : imgs.length ? `<p><b>① 저장할 사진 ${imgs.length}장</b> (각각 길게 눌러 저장 — JPG로 저장돼요)</p>` + imgs.map((u, n) => `<p><b>사진 ${n + 1}</b> (${n === 0 ? '글 맨 위' : `${n + 1}번째 소제목 앞`})${shots[n] && shots[n].caption ? ' · ' + esc(shots[n].caption) : ''}</p>${u ? `<p><img src="${u}" alt="" style="max-width:100%;border-radius:8px"></p>` : `<p class="ai">사람이 안 나오는 사진을 못 찾았어요. 아래 문구를 ChatGPT나 Gemini에 붙여넣어 그림을 만들어 저장하세요.<br><b>한국의 제조 공장 현장, ${esc(shots[n].caption)}. 실제 사진처럼 사실적으로, 자연광, 사람 얼굴은 나오지 않게, 글자와 로고 없이, 가로 16:9</b></p>`}`).join('\n') : ''}
 ${chart ? CHART_HTML(chart) : ''}
 <p><b>② 복사할 글</b> — 붙여넣은 뒤 ${IC} 표시 줄을 지우고 그 자리에 ${IN}을 넣으세요. ${IN} 번호대로 넣으면 돼요.</p>
-<div class="copy">
+<p><button onclick="var r=document.createRange();r.selectNodeContents(document.getElementById('copybox'));var s=getSelection();s.removeAllRanges();s.addRange(r);var ok=false;try{ok=document.execCommand('copy')}catch(e){}s.removeAllRanges();this.innerText=ok?'복사됐어요 ✔':'복사가 안 됐어요. 글을 길게 눌러 복사하세요'" style="font-size:17px;padding:12px 18px;width:100%;border:0;border-radius:10px;background:#1e3a5f;color:#fff;font-weight:bold">본문 전체 복사</button></p>
+<div class="copy" id="copybox">
 ${paras2}
 </div>
+<p><button onclick="var r=document.createRange();r.selectNodeContents(document.getElementById('copybox'));var s=getSelection();s.removeAllRanges();s.addRange(r);var ok=false;try{ok=document.execCommand('copy')}catch(e){}s.removeAllRanges();this.innerText=ok?'복사됐어요 ✔':'복사가 안 됐어요. 글을 길게 눌러 복사하세요'" style="font-size:17px;padding:12px 18px;width:100%;border:0;border-radius:10px;background:#1e3a5f;color:#fff;font-weight:bold">본문 전체 복사</button></p>
 <div class="tags"><b>태그</b> (한 줄씩 복사 → 붙여넣기 → Enter)<br>${tagList.map(t => `<div style="padding:4px 0;font-size:16px">${esc(t)}</div>`).join('')}</div>
 </body></html>
 `);

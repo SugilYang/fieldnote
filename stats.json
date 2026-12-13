@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-13",
   "yesterday": 5,
-  "total": 439,
+  "total": 440,
   "pages": {
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 115,
     "apps/shift.html": 98,
@@ -125,14 +125,10 @@
     "source": [
       [
         "(direct) / (none)",
-        3
+        4
       ],
       [
-        "naver / organic",
-        1
-      ],
-      [
-        "perplexity / (not set)",
+        "daum / organic",
         1
       ]
     ],
@@ -148,12 +144,8 @@
     ],
     "city": [
       [
-        "Seoul",
+        "Goyang-si",
         2
-      ],
-      [
-        "Boryeong-si",
-        1
       ],
       [
         "Council Bluffs",
@@ -161,6 +153,10 @@
       ],
       [
         "Incheon",
+        1
+      ],
+      [
+        "Seoul",
         1
       ]
     ],
@@ -176,15 +172,15 @@
     ],
     "pages": [
       [
-        "/apps/shift.html",
-        4
+        "/",
+        3
       ],
       [
-        "/",
+        "/apps/shift.html",
         2
       ],
       [
-        "/posts/2026-10-19-clamp-meter-usage-guide.html",
+        "/posts/2026-10-08-fire-extinguisher-types-use-inspection.html",
         1
       ]
     ]
@@ -265,7 +261,7 @@
       "baseline": true
     },
     "apps/shift.html": {
-      "status": "Discovered - currently not indexed",
+      "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
       "checked": "2026-12-13",
@@ -2055,7 +2051,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-13T13:40:33.009Z",
+    "lastRun": "2026-12-13T17:59:09.273Z",
     "cohort": {
       "new": {
         "total": 17,

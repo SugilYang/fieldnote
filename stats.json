@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-14",
-  "yesterday": 6,
-  "total": 448,
+  "yesterday": 9,
+  "total": 449,
   "pages": {
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 120,
-    "apps/shift.html": 98,
+    "apps/shift.html": 99,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 6,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
@@ -99,7 +99,7 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 42,
+      "(direct) / (none)": 43,
       "naver / organic": 41,
       "m.search.naver.com / referral": 15
     },
@@ -125,22 +125,30 @@
   "yesterdayDetail": {
     "source": [
       [
-        "(direct) / (none)",
-        4
+        "naver / organic",
+        5
       ],
       [
-        "blog.naver.com / referral",
+        "(direct) / (none)",
+        2
+      ],
+      [
+        "m.search.naver.com / referral",
         1
       ],
       [
-        "daum / organic",
+        "serpcraft.online / referral",
         1
       ]
     ],
     "country": [
       [
         "South Korea",
-        5
+        7
+      ],
+      [
+        "China",
+        1
       ],
       [
         "United States",
@@ -149,8 +157,8 @@
     ],
     "city": [
       [
-        "Goyang-si",
-        2
+        "Asan-si",
+        1
       ],
       [
         "Busan",
@@ -161,7 +169,19 @@
         1
       ],
       [
+        "Fuzhou",
+        1
+      ],
+      [
+        "Gyeongju-si",
+        1
+      ],
+      [
         "Incheon",
+        1
+      ],
+      [
+        "Seongnam-si",
         1
       ],
       [
@@ -176,32 +196,32 @@
     "device": [
       [
         "desktop",
-        3
+        7
       ],
       [
         "mobile",
-        3
+        2
       ]
     ],
     "pages": [
+      [
+        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
+        5
+      ],
       [
         "/",
         3
       ],
       [
-        "/apps/shift.html",
+        "/index.html",
         2
       ],
       [
-        "/apps/ppe.html",
+        "/apps/convert.html",
         1
       ],
       [
-        "/posts/2026-10-08-fire-extinguisher-types-use-inspection.html",
-        1
-      ],
-      [
-        "/posts/2026-11-09-dust-mask-respirator-wearing-replacement-guide.html",
+        "/apps/shift.html",
         1
       ]
     ]
@@ -2067,7 +2087,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-14T13:17:40.918Z",
+    "lastRun": "2026-12-14T17:58:59.142Z",
     "cohort": {
       "new": {
         "total": 17,

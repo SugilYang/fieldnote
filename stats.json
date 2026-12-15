@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-15",
-  "yesterday": 9,
-  "total": 457,
+  "yesterday": 18,
+  "total": 467,
   "pages": {
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 124,
-    "apps/shift.html": 99,
+    "apps/shift.html": 100,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 7,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
@@ -91,6 +91,7 @@
     "posts/2026-11-19-fire-safety-manager-grade1-vs-grade2-difference.html": 1,
     "posts/2026-11-19-semiconductor-package-substrate-factory-jobs-ai.html": 1,
     "posts/2026-11-20-night-shift-allowance-calculation-overtime-holiday.html": 1,
+    "posts/2026-11-23-wire-rope-discard-criteria-inspection-guide.html": 1,
     "posts/2026-11-26-engineer-eligibility-documents-career-certificate-guide.html": 1,
     "posts/2026-11-30-wire-crimper-terminal-crimping-guide.html": 1
   },
@@ -100,7 +101,7 @@
   "tools": {
     "apps/shift.html": {
       "(direct) / (none)": 43,
-      "naver / organic": 41,
+      "naver / organic": 42,
       "m.search.naver.com / referral": 15
     },
     "apps/convert.html": {
@@ -125,67 +126,71 @@
   "yesterdayDetail": {
     "source": [
       [
-        "naver / organic",
-        5
+        "(direct) / (none)",
+        11
       ],
       [
-        "(direct) / (none)",
+        "(not set)",
+        2
+      ],
+      [
+        "bing / organic",
         2
       ],
       [
         "m.search.naver.com / referral",
-        1
+        2
       ],
       [
-        "serpcraft.online / referral",
+        "naver / organic",
+        2
+      ],
+      [
+        "blog.naver.com / referral",
         1
       ]
     ],
     "country": [
       [
         "South Korea",
-        7
-      ],
-      [
-        "China",
-        1
+        9
       ],
       [
         "United States",
-        1
+        9
       ]
     ],
     "city": [
       [
-        "Asan-si",
-        1
-      ],
-      [
-        "Busan",
-        1
-      ],
-      [
         "Council Bluffs",
-        1
+        6
       ],
       [
-        "Fuzhou",
-        1
-      ],
-      [
-        "Gyeongju-si",
-        1
+        "Glenview",
+        3
       ],
       [
         "Incheon",
+        2
+      ],
+      [
+        "Seoul",
+        2
+      ],
+      [
+        "Bucheon-si",
+        1
+      ],
+      [
+        "Gimhae-si",
+        1
+      ],
+      [
+        "Pyeongtaek-si",
         1
       ],
       [
         "Seongnam-si",
-        1
-      ],
-      [
-        "Seoul",
         1
       ],
       [
@@ -196,32 +201,32 @@
     "device": [
       [
         "desktop",
-        7
+        12
       ],
       [
         "mobile",
-        2
+        6
       ]
     ],
     "pages": [
       [
-        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
-        5
-      ],
-      [
         "/",
-        3
+        11
       ],
       [
-        "/index.html",
-        2
-      ],
-      [
-        "/apps/convert.html",
-        1
+        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
+        4
       ],
       [
         "/apps/shift.html",
+        1
+      ],
+      [
+        "/posts/2026-09-29-torque-wrench-types-and-usage.html",
+        1
+      ],
+      [
+        "/posts/2026-11-23-wire-rope-discard-criteria-inspection-guide.html",
         1
       ]
     ]
@@ -2087,7 +2092,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-15T14:22:56.076Z",
+    "lastRun": "2026-12-15T17:58:46.890Z",
     "cohort": {
       "new": {
         "total": 17,

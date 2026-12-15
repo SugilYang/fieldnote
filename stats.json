@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-15",
   "yesterday": 9,
-  "total": 455,
+  "total": 457,
   "pages": {
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 123,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 124,
     "apps/shift.html": 99,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 7,
@@ -2087,7 +2087,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-15T09:00:09.758Z",
+    "lastRun": "2026-12-15T12:02:02.352Z",
     "cohort": {
       "new": {
         "total": 17,

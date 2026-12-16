@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-16",
-  "yesterday": 18,
-  "total": 475,
+  "yesterday": 9,
+  "total": 476,
   "pages": {
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 129,
-    "apps/shift.html": 100,
+    "apps/shift.html": 102,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 7,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
@@ -100,7 +100,7 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 43,
+      "(direct) / (none)": 45,
       "naver / organic": 42,
       "m.search.naver.com / referral": 15
     },
@@ -127,70 +127,58 @@
     "source": [
       [
         "(direct) / (none)",
-        11
-      ],
-      [
-        "bing / organic",
-        2
-      ],
-      [
-        "m.search.naver.com / referral",
-        2
+        5
       ],
       [
         "naver / organic",
         2
       ],
       [
-        "blog.naver.com / referral",
+        "(not set)",
+        1
+      ],
+      [
+        "bing / organic",
+        1
+      ],
+      [
+        "m.search.naver.com / referral",
         1
       ]
     ],
     "country": [
       [
         "South Korea",
-        9
+        5
       ],
       [
         "United States",
-        9
+        4
       ]
     ],
     "city": [
-      [
-        "Council Bluffs",
-        6
-      ],
-      [
-        "Glenview",
-        3
-      ],
       [
         "Incheon",
         2
       ],
       [
-        "Seoul",
+        "Los Angeles",
         2
       ],
       [
-        "Ansan-si",
+        "Busan",
         1
       ],
       [
-        "Bucheon-si",
+        "Council Bluffs",
         1
       ],
       [
-        "Gimhae-si",
+        "Gunnison",
         1
       ],
       [
-        "Pyeongtaek-si",
-        1
-      ],
-      [
-        "Seongnam-si",
+        "Miryang-si",
         1
       ],
       [
@@ -201,33 +189,25 @@
     "device": [
       [
         "desktop",
-        12
+        6
       ],
       [
         "mobile",
-        6
+        3
       ]
     ],
     "pages": [
       [
         "/",
-        11
+        5
       ],
       [
         "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
-        4
+        5
       ],
       [
         "/apps/shift.html",
-        1
-      ],
-      [
-        "/posts/2026-09-29-torque-wrench-types-and-usage.html",
-        1
-      ],
-      [
-        "/posts/2026-11-23-wire-rope-discard-criteria-inspection-guide.html",
-        1
+        2
       ]
     ]
   },
@@ -2092,7 +2072,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-16T07:43:18.382Z",
+    "lastRun": "2026-12-16T17:59:04.457Z",
     "cohort": {
       "new": {
         "total": 17,

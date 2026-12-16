@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-16",
   "yesterday": 18,
-  "total": 468,
+  "total": 472,
   "pages": {
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 125,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 126,
     "apps/shift.html": 100,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 7,
@@ -130,10 +130,6 @@
         11
       ],
       [
-        "(not set)",
-        2
-      ],
-      [
         "bing / organic",
         2
       ],
@@ -176,6 +172,10 @@
       [
         "Seoul",
         2
+      ],
+      [
+        "Ansan-si",
+        1
       ],
       [
         "Bucheon-si",
@@ -2092,7 +2092,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-16T00:23:07.041Z",
+    "lastRun": "2026-12-16T03:51:07.980Z",
     "cohort": {
       "new": {
         "total": 17,

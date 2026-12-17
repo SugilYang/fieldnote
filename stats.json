@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-17",
   "yesterday": 9,
-  "total": 476,
+  "total": 478,
   "pages": {
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 129,
-    "apps/shift.html": 102,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 130,
+    "apps/shift.html": 105,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 7,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
@@ -100,7 +100,7 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 45,
+      "(direct) / (none)": 48,
       "naver / organic": 42,
       "m.search.naver.com / referral": 15
     },
@@ -132,10 +132,6 @@
       [
         "naver / organic",
         2
-      ],
-      [
-        "(not set)",
-        1
       ],
       [
         "bing / organic",
@@ -2072,7 +2068,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-17T01:59:32.600Z",
+    "lastRun": "2026-12-17T13:06:05.566Z",
     "cohort": {
       "new": {
         "total": 17,

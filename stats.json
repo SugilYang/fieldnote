@@ -278,7 +278,7 @@
       "baseline": true
     },
     "apps/shift.html": {
-      "status": "URL is unknown to Google",
+      "status": "Discovered - currently not indexed",
       "crawled": "",
       "indexedOn": "",
       "checked": "2026-12-17",
@@ -2068,7 +2068,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-17T13:06:05.566Z",
+    "lastRun": "2026-12-17T13:21:13.814Z",
     "cohort": {
       "new": {
         "total": 17,

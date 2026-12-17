@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-17",
-  "yesterday": 9,
-  "total": 478,
+  "yesterday": 4,
+  "total": 479,
   "pages": {
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 130,
-    "apps/shift.html": 105,
+    "apps/shift.html": 106,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 7,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
@@ -100,7 +100,7 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 48,
+      "(direct) / (none)": 49,
       "naver / organic": 42,
       "m.search.naver.com / referral": 15
     },
@@ -127,42 +127,26 @@
     "source": [
       [
         "(direct) / (none)",
-        5
+        2
       ],
       [
         "naver / organic",
         2
-      ],
-      [
-        "bing / organic",
-        1
-      ],
-      [
-        "m.search.naver.com / referral",
-        1
       ]
     ],
     "country": [
       [
         "South Korea",
-        5
+        3
       ],
       [
         "United States",
-        4
+        1
       ]
     ],
     "city": [
       [
-        "Incheon",
-        2
-      ],
-      [
-        "Los Angeles",
-        2
-      ],
-      [
-        "Busan",
+        "Asan-si",
         1
       ],
       [
@@ -170,40 +154,40 @@
         1
       ],
       [
-        "Gunnison",
+        "Gyeongju-si",
         1
       ],
       [
-        "Miryang-si",
-        1
-      ],
-      [
-        "Ulsan",
+        "Incheon",
         1
       ]
     ],
     "device": [
       [
         "desktop",
-        6
+        3
       ],
       [
         "mobile",
-        3
+        1
       ]
     ],
     "pages": [
       [
+        "/apps/shift.html",
+        4
+      ],
+      [
         "/",
-        5
+        2
+      ],
+      [
+        "/index.html",
+        1
       ],
       [
         "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
-        5
-      ],
-      [
-        "/apps/shift.html",
-        2
+        1
       ]
     ]
   },
@@ -2068,7 +2052,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-17T13:21:13.814Z",
+    "lastRun": "2026-12-17T17:59:46.720Z",
     "cohort": {
       "new": {
         "total": 17,

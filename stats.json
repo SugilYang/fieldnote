@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-18",
-  "yesterday": 4,
-  "total": 481,
+  "yesterday": 12,
+  "total": 490,
   "pages": {
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 132,
-    "apps/shift.html": 106,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 134,
+    "apps/shift.html": 112,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 7,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
@@ -100,8 +100,8 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 49,
-      "naver / organic": 42,
+      "(direct) / (none)": 50,
+      "naver / organic": 47,
       "m.search.naver.com / referral": 15
     },
     "apps/convert.html": {
@@ -126,18 +126,22 @@
   "yesterdayDetail": {
     "source": [
       [
+        "naver / organic",
+        8
+      ],
+      [
         "(direct) / (none)",
         2
       ],
       [
-        "naver / organic",
+        "m.search.naver.com / referral",
         2
       ]
     ],
     "country": [
       [
         "South Korea",
-        3
+        11
       ],
       [
         "United States",
@@ -145,6 +149,18 @@
       ]
     ],
     "city": [
+      [
+        "Seoul",
+        4
+      ],
+      [
+        "Incheon",
+        2
+      ],
+      [
+        "Ulsan",
+        2
+      ],
       [
         "Asan-si",
         1
@@ -154,27 +170,31 @@
         1
       ],
       [
-        "Gyeongju-si",
+        "Siheung-si",
         1
       ],
       [
-        "Incheon",
+        "Yangpyeong-gun",
         1
       ]
     ],
     "device": [
       [
         "desktop",
-        3
+        9
       ],
       [
         "mobile",
-        1
+        3
       ]
     ],
     "pages": [
       [
         "/apps/shift.html",
+        6
+      ],
+      [
+        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
         4
       ],
       [
@@ -183,10 +203,6 @@
       ],
       [
         "/index.html",
-        1
-      ],
-      [
-        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
         1
       ]
     ]
@@ -2052,7 +2068,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-18T02:29:37.916Z",
+    "lastRun": "2026-12-18T19:44:08.980Z",
     "cohort": {
       "new": {
         "total": 17,

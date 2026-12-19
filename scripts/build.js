@@ -186,7 +186,7 @@ for (const f of ['index.html', 'about.html', 'contact.html', 'privacy.html', 'te
 }
 
 // 정리 그림(표·체크리스트)을 보는 사람 브라우저에서 캔버스로 그려 PNG <img>로 바꾼다 (길게 눌러 저장 → 네이버에 사진으로 올림)
-const CHART_HTML = c => `<p><b>정리 그림</b> (첫 소제목 앞) · 길게 눌러 저장하거나 <a id="chartdl" download="정리그림.png">여기를 눌러 저장</a></p><p><img id="chart" alt="${esc(c.title)}" style="max-width:100%;border:1px solid #d5dce6;border-radius:8px"></p>
+const CHART_HTML = (c, at) => `<p><b>정리 그림</b> (${at}번째 소제목 앞) · 길게 눌러 저장하거나 <a id="chartdl" download="정리그림.png">여기를 눌러 저장</a></p><p><img id="chart" alt="${esc(c.title)}" style="max-width:100%;border:1px solid #d5dce6;border-radius:8px"></p>
 <script>(function(){var C=${JSON.stringify(c).replace(/</g, '\\u003c')},W=1080,P=44,F='"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif',cv=document.createElement('canvas'),x=cv.getContext('2d');
 function wrap(s,w,font){x.font=font;var out=[],cur='';s.split(' ').forEach(function(wd){var t=cur?cur+' '+wd:wd;if(x.measureText(t).width<=w){cur=t;return}if(cur)out.push(cur);cur='';Array.from(wd).forEach(function(ch){if(x.measureText(cur+ch).width>w){out.push(cur);cur=ch}else cur+=ch})});if(cur)out.push(cur);return out}
 var TF='bold 46px '+F,HF='bold 30px '+F,BF='30px '+F,IF='34px '+F,LH=44,pad=18,tl=wrap(C.title,W-P*2,TF),th=tl.length*60+56,rows=[],y=th+P;
@@ -232,17 +232,27 @@ if (fs.existsSync(nvDir)) for (const f of fs.readdirSync(nvDir).filter(f => /^\d
   // [그림] 칸(장면 묘사 | 설명)이 있으면 사진을 찾지 않고, ChatGPT에 한 번에 붙여넣을 그림 주문 문구를 보여 준다
   const arts = ((t.split('\n[그림]')[1] || '').split(/\n\[/)[0]).split('\n').map(l => l.split('|').map(s => s.trim())).filter(a => a[0]);
   const shots = arts.length ? arts.map(a => ({ q: a[0], caption: a[1] || '', url: '' })) : fs.existsSync(shotFile) ? JSON.parse(fs.readFileSync(shotFile, 'utf8')).filter(x => x && (x.url || x.q)) : [];
+  // 정리 그림·그림 자리를 글마다 다르게 섞는다(파일 이름으로 고정한 무작위라 다시 배포해도 같은 자리). 그림 1은 늘 글 맨 위.
+  const nHead = lines.filter(s => /^■/.test(s)).length;
+  const nPic = shots.length || [img, midImg].filter(Boolean).length;
+  let seed = [...f].reduce((a, c) => (Math.imul(a, 31) + c.charCodeAt(0)) >>> 0, 7);
+  const rnd = () => (seed = (Math.imul(seed, 1103515245) + 12345) >>> 0) / 4294967296;
+  const slots = Array.from({ length: nHead }, (_, i) => i + 1);
+  for (let i = slots.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [slots[i], slots[j]] = [slots[j], slots[i]]; }
+  const chartAt = chart ? slots.shift() : 0;
+  const picAt = slots.slice(0, Math.max(0, nPic - 1)).sort((a, b) => a - b);
+  const where = n => n === 0 ? '글 맨 위' : picAt[n - 1] ? `${picAt[n - 1]}번째 소제목 앞` : '소제목이 모자라 넣지 않음';
   // 제미나이는 여러 장을 한 번에 못 그려서, 그림마다 공통 조건을 붙인 완성 문구를 따로 보여 주고 각각 복사 버튼을 단다
   const ART_COMMON = '실제로 찍은 사진처럼 사실적으로, 가로로 긴 16:9 비율. 배경은 한국의 공장·건설 현장이나 정비소. 사람이 나오면 한국인 작업자. 그림 안에 글자·숫자·로고·워터마크는 넣지 말 것. 공구와 보호구의 모양, 손 모양은 실제와 같게.';
   const artBlock = arts.length ? `<p><b>① 그림 ${arts.length}장 만들기</b> — 문구를 하나씩 복사해 제미나이(또는 ChatGPT)에 붙여넣으세요. 한 번에 한 장씩 만들고 저장해 두세요.</p>
-${arts.map((a, n) => `<p><b>그림 ${n + 1}</b> (${n === 0 ? '글 맨 위' : `${n + 1}번째 소제목 앞`})${a[1] ? ' · ' + esc(a[1]) : ''} <button onclick="navigator.clipboard.writeText(document.getElementById('artp${n}').innerText).then(()=>{this.innerText='복사됐어요'})" style="font-size:15px;padding:6px 14px">문구 복사</button></p>
+${arts.map((a, n) => `<p><b>그림 ${n + 1}</b> (${where(n)})${a[1] ? ' · ' + esc(a[1]) : ''} <button onclick="navigator.clipboard.writeText(document.getElementById('artp${n}').innerText).then(()=>{this.innerText='복사됐어요'})" style="font-size:15px;padding:6px 14px">문구 복사</button></p>
 <pre id="artp${n}" class="ai" style="white-space:pre-wrap;font-family:inherit">${esc(`다음 장면을 그림 한 장으로 그려 줘: ${a[0]}\n\n조건: ${ART_COMMON}`)}</pre>`).join('\n')}` : '';
   // url이 빈 자리는 사람 없는 사진을 못 찾은 것 → AI 그림 문구를 보여 준다
   const imgs = shots.length ? shots.map(x => x.url ? jpg(x.url) : '') : [img, midImg].filter(Boolean);
   const [IC, IN] = arts.length ? ['🖼', '그림'] : ['📷', '사진'];
   let headCount = 0;
   const paras = lines.map(s => {
-    if (/^■\s*/.test(s)) { headCount++; const h = `<p><b>■ ${esc(s.replace(/^■\s*/, ''))}</b></p>`; if (headCount === 1 && chart) return `<p>🖼 [정리 그림 자리 — 이 줄 지우고 그림 넣기]</p>\n<p>&nbsp;</p>\n${h}`; return headCount >= 2 && headCount - 1 < imgs.length ? `<p>${IC} [${IN} ${headCount} 자리 — 이 줄 지우고 ${IN} 넣기]</p>\n<p>&nbsp;</p>\n${h}` : h; }
+    if (/^■\s*/.test(s)) { headCount++; const h = `<p><b>■ ${esc(s.replace(/^■\s*/, ''))}</b></p>`; if (headCount === chartAt) return `<p>🖼 [정리 그림 자리 — 이 줄 지우고 그림 넣기]</p>\n<p>&nbsp;</p>\n${h}`; const pi = picAt.indexOf(headCount); return pi >= 0 && pi + 1 < imgs.length ? `<p>${IC} [${IN} ${pi + 2} 자리 — 이 줄 지우고 ${IN} 넣기]</p>\n<p>&nbsp;</p>\n${h}` : h; }
     // 번호·줄표 목록("1) …", "- …")은 한 줄씩 보이게 줄바꿈을 살린다. 일반 문단은 한 줄로 잇는다.
     return '<p>' + esc(s).replace(/\n/g, /^\s*(\d+\)|- )/m.test(s) ? '<br>' : ' ').replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1">$1</a>') + '</p>';
   }).join('\n<p>&nbsp;</p>\n');
@@ -258,8 +268,8 @@ ${arts.map((a, n) => `<p><b>그림 ${n + 1}</b> (${n === 0 ? '글 맨 위' : `${
 <div class="how"><b>휴대폰 앱 기준 순서</b><br>${arts.length ? `① 아래 <b>그림 문구를 하나씩 복사 → 제미나이로 그림 만들어 저장</b>, 정리 그림도 길게 눌러 저장<br>② <b>제목 복사</b>, <b>본문 전체 복사</b> 버튼으로 복사<br>③ 네이버 앱 글쓰기 → 붙여넣기 → 🖼 표시 줄을 지우고 <b>그 자리에 같은 번호 그림 첨부</b><br>④ 제목 입력 → 등록 → 카테고리·태그(한 줄씩 입력 후 Enter) → 발행</div>` : `① 아래 <b>사진을 길게 눌러 저장</b> (네이버에 직접 올려야 "사진 있는 글"로 인정돼요)<br>② 점선 상자 안 글 전체 선택 → 복사<br>③ 네이버 앱 글쓰기 → 붙여넣기 → 본문 맨 앞 누르고 <b>📷 아이콘 → 저장한 사진 첨부</b><br>④ 제목 입력 → 등록 → 카테고리·태그(한 줄씩 입력 후 Enter) → 발행</div>`}
 <p><b>제목:</b> <span id="ttl">${esc(title)}</span> <button onclick="navigator.clipboard.writeText(document.getElementById('ttl').innerText).then(()=>{this.innerText='복사됐어요'})" style="font-size:15px;padding:6px 14px">제목 복사</button></p>
 <p><b>카테고리:</b> ${cat}</p>
-${arts.length ? artBlock : imgs.length ? `<p><b>① 저장할 사진 ${imgs.length}장</b> (각각 길게 눌러 저장 — JPG로 저장돼요)</p>` + imgs.map((u, n) => `<p><b>사진 ${n + 1}</b> (${n === 0 ? '글 맨 위' : `${n + 1}번째 소제목 앞`})${shots[n] && shots[n].caption ? ' · ' + esc(shots[n].caption) : ''}</p>${u ? `<p><img src="${u}" alt="" style="max-width:100%;border-radius:8px"></p>` : `<p class="ai">사람이 안 나오는 사진을 못 찾았어요. 아래 문구를 ChatGPT나 Gemini에 붙여넣어 그림을 만들어 저장하세요.<br><b>한국의 제조 공장 현장, ${esc(shots[n].caption)}. 실제 사진처럼 사실적으로, 자연광, 사람 얼굴은 나오지 않게, 글자와 로고 없이, 가로 16:9</b></p>`}`).join('\n') : ''}
-${chart ? CHART_HTML(chart) : ''}
+${arts.length ? artBlock : imgs.length ? `<p><b>① 저장할 사진 ${imgs.length}장</b> (각각 길게 눌러 저장 — JPG로 저장돼요)</p>` + imgs.map((u, n) => `<p><b>사진 ${n + 1}</b> (${where(n)})${shots[n] && shots[n].caption ? ' · ' + esc(shots[n].caption) : ''}</p>${u ? `<p><img src="${u}" alt="" style="max-width:100%;border-radius:8px"></p>` : `<p class="ai">사람이 안 나오는 사진을 못 찾았어요. 아래 문구를 ChatGPT나 Gemini에 붙여넣어 그림을 만들어 저장하세요.<br><b>한국의 제조 공장 현장, ${esc(shots[n].caption)}. 실제 사진처럼 사실적으로, 자연광, 사람 얼굴은 나오지 않게, 글자와 로고 없이, 가로 16:9</b></p>`}`).join('\n') : ''}
+${chart ? CHART_HTML(chart, chartAt) : ''}
 <p><b>② 복사할 글</b> — 붙여넣은 뒤 ${IC} 표시 줄을 지우고 그 자리에 ${IN}을 넣으세요. ${IN} 번호대로 넣으면 돼요.</p>
 <p><button onclick="var r=document.createRange();r.selectNodeContents(document.getElementById('copybox'));var s=getSelection();s.removeAllRanges();s.addRange(r);var ok=false;try{ok=document.execCommand('copy')}catch(e){}s.removeAllRanges();this.innerText=ok?'복사됐어요 ✔':'복사가 안 됐어요. 글을 길게 눌러 복사하세요'" style="font-size:17px;padding:12px 18px;width:100%;border:0;border-radius:10px;background:#1e3a5f;color:#fff;font-weight:bold">본문 전체 복사</button></p>
 <div class="copy" id="copybox">

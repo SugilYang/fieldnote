@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-20",
-  "yesterday": 5,
-  "total": 498,
+  "yesterday": 6,
+  "total": 499,
   "pages": {
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 136,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 137,
     "apps/shift.html": 117,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 7,
@@ -132,33 +132,37 @@
       [
         "m.search.naver.com / referral",
         2
+      ],
+      [
+        "naver / organic",
+        1
       ]
     ],
     "country": [
       [
         "South Korea",
-        4
-      ],
-      [
-        "United States",
-        1
+        6
       ]
     ],
     "city": [
+      [
+        "Anyang-si",
+        1
+      ],
       [
         "Asan-si",
         1
       ],
       [
-        "Council Bluffs",
+        "Busan",
+        1
+      ],
+      [
+        "Gangneung-si",
         1
       ],
       [
         "Incheon",
-        1
-      ],
-      [
-        "Sejong-si",
         1
       ],
       [
@@ -169,7 +173,7 @@
     "device": [
       [
         "mobile",
-        4
+        5
       ],
       [
         "desktop",
@@ -178,20 +182,16 @@
     ],
     "pages": [
       [
-        "/apps/shift.html",
-        3
-      ],
-      [
         "/",
-        2
+        4
       ],
       [
-        "/index.html",
+        "/apps/shift.html",
         2
       ],
       [
         "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
-        1
+        2
       ]
     ]
   },
@@ -2056,7 +2056,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-20T10:39:02.956Z",
+    "lastRun": "2026-12-20T17:58:40.808Z",
     "cohort": {
       "new": {
         "total": 17,

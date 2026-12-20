@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-20",
   "yesterday": 6,
-  "total": 499,
+  "total": 500,
   "pages": {
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 137,
     "apps/shift.html": 117,
@@ -2056,7 +2056,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-20T17:58:40.808Z",
+    "lastRun": "2026-12-20T19:18:56.271Z",
     "cohort": {
       "new": {
         "total": 17,

@@ -1,20 +1,20 @@
 {
   "updated": "2026-12-21",
-  "yesterday": 6,
-  "total": 501,
+  "yesterday": 9,
+  "total": 507,
   "pages": {
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 137,
-    "apps/shift.html": 118,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 140,
+    "apps/shift.html": 119,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
-    "posts/2026-09-29-torque-wrench-types-and-usage.html": 7,
+    "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
+    "apps/ppe.html": 5,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
-    "apps/ppe.html": 4,
+    "apps/convert.html": 4,
+    "apps/dday.html": 4,
     "posts/2026-09-30-portable-ladder-fall-accident-analysis.html": 4,
     "posts/2026-09-30-risk-assessment-procedure-guide.html": 4,
     "posts/2026-11-12-lifting-sling-belt-usage-discard-criteria.html": 4,
     "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 4,
-    "apps/convert.html": 3,
-    "apps/dday.html": 3,
     "posts/2026-10-05-toolbox-meeting-tbm-guide.html": 3,
     "posts/2026-10-16-permit-to-work-system-guide.html": 3,
     "posts/2026-10-19-clamp-meter-usage-guide.html": 3,
@@ -44,6 +44,7 @@
     "posts/2026-11-18-safety-glasses-anti-fog-mask-winter-tips.html": 2,
     "posts/2026-11-19-grease-gun-usage-amount-nipple-cartridge-guide.html": 2,
     "posts/2026-11-27-industrial-safety-consultant-second-exam-answer-writing.html": 2,
+    "apps/sling.html": 1,
     "posts/2026-09-29-battery-manufacturing-process-overview.html": 1,
     "posts/2026-09-30-safety-shoes-choosing-and-care.html": 1,
     "posts/2026-10-01-conveyor-entanglement-accident-analysis.html": 1,
@@ -80,6 +81,7 @@
     "posts/2026-10-29-semiconductor-back-end-packaging-test-jobs.html": 1,
     "posts/2026-11-02-black-ice-winter-commute-driving-tips.html": 1,
     "posts/2026-11-04-2027-national-technical-qualification-exam-schedule-announcement.html": 1,
+    "posts/2026-11-04-electric-pallet-truck-usage-guide.html": 1,
     "posts/2026-11-04-hard-hat-replacement-cycle-wearing-guide.html": 1,
     "posts/2026-11-05-industrial-safety-consultant-safety-general-study.html": 1,
     "posts/2026-11-11-pressure-washer-nozzle-usage-safety-guide.html": 1,
@@ -102,24 +104,29 @@
     "apps/shift.html": {
       "(direct) / (none)": 54,
       "naver / organic": 48,
-      "m.search.naver.com / referral": 16
+      "m.search.naver.com / referral": 16,
+      "daum / organic": 1
+    },
+    "apps/ppe.html": {
+      "naver / organic": 3,
+      "(direct) / (none)": 1,
+      "blog.naver.com / referral": 1
     },
     "apps/convert.html": {
       "(direct) / (none)": 2,
-      "blog.naver.com / referral": 1
-    },
-    "apps/ppe.html": {
-      "naver / organic": 2,
-      "(direct) / (none)": 1,
-      "blog.naver.com / referral": 1
+      "blog.naver.com / referral": 1,
+      "naver / organic": 1
     },
     "apps/dday.html": {
+      "naver / organic": 2,
       "(direct) / (none)": 1,
-      "m.search.naver.com / referral": 1,
-      "naver / organic": 1
+      "m.search.naver.com / referral": 1
     },
     "apps/injury-rate.html": {
       "(direct) / (none)": 1,
+      "naver / organic": 1
+    },
+    "apps/sling.html": {
       "naver / organic": 1
     }
   },
@@ -127,38 +134,62 @@
     "source": [
       [
         "(direct) / (none)",
-        3
+        2
       ],
       [
         "m.search.naver.com / referral",
         2
       ],
       [
+        "blog.naver.com / referral",
+        1
+      ],
+      [
+        "daum / organic",
+        1
+      ],
+      [
+        "m.blog.naver.com / referral",
+        1
+      ],
+      [
         "naver / organic",
+        1
+      ],
+      [
+        "serpcraft.online / referral",
         1
       ]
     ],
     "country": [
       [
         "South Korea",
-        6
+        7
+      ],
+      [
+        "China",
+        1
+      ],
+      [
+        "United States",
+        1
       ]
     ],
     "city": [
       [
-        "Anyang-si",
-        1
+        "Seoul",
+        4
       ],
       [
         "Asan-si",
         1
       ],
       [
-        "Busan",
+        "Council Bluffs",
         1
       ],
       [
-        "Gangneung-si",
+        "Fuzhou",
         1
       ],
       [
@@ -166,32 +197,60 @@
         1
       ],
       [
-        "Seoul",
+        "Seongnam-si",
         1
       ]
     ],
     "device": [
       [
-        "mobile",
+        "desktop",
         5
       ],
       [
-        "desktop",
-        1
+        "mobile",
+        4
       ]
     ],
     "pages": [
       [
         "/",
-        4
+        3
+      ],
+      [
+        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
+        3
       ],
       [
         "/apps/shift.html",
         2
       ],
       [
-        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
-        2
+        "/apps/convert.html",
+        1
+      ],
+      [
+        "/apps/dday.html",
+        1
+      ],
+      [
+        "/apps/ppe.html",
+        1
+      ],
+      [
+        "/apps/sling.html",
+        1
+      ],
+      [
+        "/index.html",
+        1
+      ],
+      [
+        "/posts/2026-09-29-torque-wrench-types-and-usage.html",
+        1
+      ],
+      [
+        "/posts/2026-11-04-electric-pallet-truck-usage-guide.html",
+        1
       ]
     ]
   },
@@ -2056,7 +2115,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-21T07:39:56.351Z",
+    "lastRun": "2026-12-21T17:58:52.188Z",
     "cohort": {
       "new": {
         "total": 17,

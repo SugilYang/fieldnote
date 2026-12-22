@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-22",
-  "yesterday": 9,
-  "total": 510,
+  "yesterday": 19,
+  "total": 525,
   "pages": {
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 141,
-    "apps/shift.html": 120,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 147,
+    "apps/shift.html": 127,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
     "apps/ppe.html": 5,
@@ -19,15 +19,17 @@
     "posts/2026-10-16-permit-to-work-system-guide.html": 3,
     "posts/2026-10-19-clamp-meter-usage-guide.html": 3,
     "posts/2026-10-28-welding-robot-automation-welder-jobs.html": 3,
+    "posts/2026-11-04-electric-pallet-truck-usage-guide.html": 3,
     "posts/2026-11-09-dust-mask-respirator-wearing-replacement-guide.html": 3,
     "posts/2026-11-10-tape-measure-reading-accurate-measuring-tips.html": 3,
     "posts/2026-11-11-shift-worker-day-off-sleep-rhythm-reset.html": 3,
+    "posts/2026-11-13-gas-mask-cartridge-replacement-wearing-guide.html": 3,
     "apps/injury-rate.html": 2,
     "posts/2026-09-30-electrician-craftsman-exam-guide.html": 1,
     "posts/2026-09-30-smart-factory-automation-jobs.html": 2,
     "posts/2026-10-01-manual-lifting-back-pain-prevention.html": 2,
     "posts/2026-10-02-logistics-center-automation-overview.html": 1,
-    "posts/2026-10-02-ppe-selection-and-wearing-guide.html": 1,
+    "posts/2026-10-02-ppe-selection-and-wearing-guide.html": 2,
     "posts/2026-10-02-welding-craftsman-exam-guide.html": 2,
     "posts/2026-10-01-confined-space-work-procedure.html": 2,
     "posts/2026-10-08-chain-block-lever-hoist-guide.html": 2,
@@ -40,7 +42,6 @@
     "posts/2026-11-03-industrial-safety-consultant-eligibility-schedule.html": 2,
     "posts/2026-11-03-industrial-safety-consultant-first-exam-structure.html": 2,
     "posts/2026-11-03-industrial-safety-consultant-what-they-do.html": 2,
-    "posts/2026-11-13-gas-mask-cartridge-replacement-wearing-guide.html": 2,
     "posts/2026-11-18-safety-glasses-anti-fog-mask-winter-tips.html": 2,
     "posts/2026-11-19-grease-gun-usage-amount-nipple-cartridge-guide.html": 2,
     "posts/2026-11-27-industrial-safety-consultant-second-exam-answer-writing.html": 2,
@@ -81,7 +82,6 @@
     "posts/2026-10-29-semiconductor-back-end-packaging-test-jobs.html": 1,
     "posts/2026-11-02-black-ice-winter-commute-driving-tips.html": 1,
     "posts/2026-11-04-2027-national-technical-qualification-exam-schedule-announcement.html": 1,
-    "posts/2026-11-04-electric-pallet-truck-usage-guide.html": 1,
     "posts/2026-11-04-hard-hat-replacement-cycle-wearing-guide.html": 1,
     "posts/2026-11-05-industrial-safety-consultant-safety-general-study.html": 1,
     "posts/2026-11-11-pressure-washer-nozzle-usage-safety-guide.html": 1,
@@ -104,8 +104,10 @@
     "apps/shift.html": {
       "(direct) / (none)": 54,
       "naver / organic": 49,
-      "m.search.naver.com / referral": 16,
-      "daum / organic": 1
+      "m.search.naver.com / referral": 21,
+      "blog.naver.com / referral": 1,
+      "daum / organic": 1,
+      "m.blog.naver.com / referral": 1
     },
     "apps/ppe.html": {
       "naver / organic": 3,
@@ -133,55 +135,63 @@
   "yesterdayDetail": {
     "source": [
       [
-        "(direct) / (none)",
-        2
+        "m.search.naver.com / referral",
+        7
       ],
       [
-        "m.search.naver.com / referral",
+        "(direct) / (none)",
+        3
+      ],
+      [
+        "naver / organic",
+        3
+      ],
+      [
+        "bing / organic",
         2
       ],
       [
         "blog.naver.com / referral",
-        1
-      ],
-      [
-        "daum / organic",
-        1
+        2
       ],
       [
         "m.blog.naver.com / referral",
-        1
+        2
       ],
       [
-        "naver / organic",
-        1
-      ],
-      [
-        "serpcraft.online / referral",
+        "(not set)",
         1
       ]
     ],
     "country": [
       [
         "South Korea",
-        7
-      ],
-      [
-        "China",
-        1
+        17
       ],
       [
         "United States",
-        1
+        2
       ]
     ],
     "city": [
       [
         "Seoul",
-        4
+        7
+      ],
+      [
+        "Gwangyang-si",
+        2
+      ],
+      [
+        "Arlington",
+        1
       ],
       [
         "Asan-si",
+        1
+      ],
+      [
+        "Busan",
         1
       ],
       [
@@ -189,7 +199,11 @@
         1
       ],
       [
-        "Fuzhou",
+        "Hwaseong-si",
+        1
+      ],
+      [
+        "Icheon-si",
         1
       ],
       [
@@ -197,59 +211,59 @@
         1
       ],
       [
-        "Seongnam-si",
+        "Pyeongtaek-si",
+        1
+      ],
+      [
+        "Seosan-si",
+        1
+      ],
+      [
+        "Yangsan-si",
         1
       ]
     ],
     "device": [
       [
-        "desktop",
-        5
+        "mobile",
+        11
       ],
       [
-        "mobile",
-        4
+        "desktop",
+        8
       ]
     ],
     "pages": [
+      [
+        "/apps/shift.html",
+        8
+      ],
+      [
+        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
+        7
+      ],
       [
         "/",
         3
       ],
       [
-        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
-        3
-      ],
-      [
-        "/apps/shift.html",
+        "/posts/2026-11-04-electric-pallet-truck-usage-guide.html",
         2
-      ],
-      [
-        "/apps/convert.html",
-        1
-      ],
-      [
-        "/apps/dday.html",
-        1
-      ],
-      [
-        "/apps/ppe.html",
-        1
-      ],
-      [
-        "/apps/sling.html",
-        1
       ],
       [
         "/index.html",
         1
       ],
       [
-        "/posts/2026-09-29-torque-wrench-types-and-usage.html",
+        "/posts/2026-10-02-ppe-selection-and-wearing-guide.html",
         1
       ],
       [
-        "/posts/2026-11-04-electric-pallet-truck-usage-guide.html",
+        "/posts/2026-11-13-gas-mask-cartridge-replacement-wearing-guide.html",
+        1
+      ],
+      [
+        "/tools.html",
         1
       ]
     ]
@@ -2115,7 +2129,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-22T01:30:39.438Z",
+    "lastRun": "2026-12-22T17:58:53.811Z",
     "cohort": {
       "new": {
         "total": 17,

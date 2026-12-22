@@ -1,20 +1,20 @@
 {
   "updated": "2026-12-22",
   "yesterday": 19,
-  "total": 525,
+  "total": 527,
   "pages": {
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 147,
-    "apps/shift.html": 127,
+    "apps/shift.html": 128,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
     "apps/ppe.html": 5,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
+    "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 5,
     "apps/convert.html": 4,
     "apps/dday.html": 4,
     "posts/2026-09-30-portable-ladder-fall-accident-analysis.html": 4,
     "posts/2026-09-30-risk-assessment-procedure-guide.html": 4,
     "posts/2026-11-12-lifting-sling-belt-usage-discard-criteria.html": 4,
-    "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 4,
     "posts/2026-10-05-toolbox-meeting-tbm-guide.html": 3,
     "posts/2026-10-16-permit-to-work-system-guide.html": 3,
     "posts/2026-10-19-clamp-meter-usage-guide.html": 3,
@@ -102,7 +102,7 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 54,
+      "(direct) / (none)": 55,
       "naver / organic": 49,
       "m.search.naver.com / referral": 21,
       "blog.naver.com / referral": 1,
@@ -2129,7 +2129,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-22T17:58:53.811Z",
+    "lastRun": "2026-12-22T20:51:59.975Z",
     "cohort": {
       "new": {
         "total": 17,

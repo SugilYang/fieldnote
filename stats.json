@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-23",
-  "yesterday": 19,
+  "yesterday": 11,
   "total": 536,
   "pages": {
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 148,
@@ -135,55 +135,55 @@
   "yesterdayDetail": {
     "source": [
       [
-        "m.search.naver.com / referral",
-        7
-      ],
-      [
         "(direct) / (none)",
-        3
+        4
       ],
       [
-        "naver / organic",
+        "m.search.naver.com / referral",
         3
       ],
       [
         "bing / organic",
-        2
+        1
       ],
       [
         "blog.naver.com / referral",
-        2
+        1
+      ],
+      [
+        "google / organic",
+        1
       ],
       [
         "m.blog.naver.com / referral",
-        2
+        1
       ]
     ],
     "country": [
       [
         "South Korea",
-        17
+        9
+      ],
+      [
+        "France",
+        1
       ],
       [
         "United States",
-        2
+        1
       ]
     ],
     "city": [
       [
         "Seoul",
-        7
+        3
       ],
       [
-        "Gwangyang-si",
+        "Incheon",
         2
       ],
       [
-        "Arlington",
-        1
-      ],
-      [
-        "Asan-si",
+        "Aubervilliers",
         1
       ],
       [
@@ -191,67 +191,43 @@
         1
       ],
       [
+        "Chilgok-gun",
+        1
+      ],
+      [
         "Council Bluffs",
         1
       ],
       [
-        "Hwaseong-si",
+        "Gimhae-si",
         1
       ],
       [
-        "Icheon-si",
-        1
-      ],
-      [
-        "Incheon",
-        1
-      ],
-      [
-        "Pyeongtaek-si",
-        1
-      ],
-      [
-        "Seosan-si",
-        1
-      ],
-      [
-        "Yangsan-si",
+        "Yangpyeong-gun",
         1
       ]
     ],
     "device": [
       [
         "mobile",
-        11
+        6
       ],
       [
         "desktop",
-        8
+        5
       ]
     ],
     "pages": [
       [
         "/apps/shift.html",
-        8
-      ],
-      [
-        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
-        7
+        6
       ],
       [
         "/",
-        3
+        4
       ],
       [
-        "/posts/2026-11-04-electric-pallet-truck-usage-guide.html",
-        2
-      ],
-      [
-        "/index.html",
-        1
-      ],
-      [
-        "/posts/2026-10-02-ppe-selection-and-wearing-guide.html",
+        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
         1
       ],
       [
@@ -259,7 +235,7 @@
         1
       ],
       [
-        "/tools.html",
+        "/posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html",
         1
       ]
     ]
@@ -2125,7 +2101,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-23T13:40:52.176Z",
+    "lastRun": "2026-12-23T15:06:28.297Z",
     "cohort": {
       "new": {
         "total": 17,

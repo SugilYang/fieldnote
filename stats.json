@@ -1,15 +1,15 @@
 {
   "updated": "2026-12-24",
-  "yesterday": 11,
-  "total": 543,
+  "yesterday": 13,
+  "total": 548,
   "pages": {
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 150,
-    "apps/shift.html": 136,
+    "apps/shift.html": 141,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
+    "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 6,
     "apps/ppe.html": 5,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
-    "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 5,
     "apps/convert.html": 4,
     "apps/dday.html": 4,
     "posts/2026-09-30-portable-ladder-fall-accident-analysis.html": 4,
@@ -105,9 +105,10 @@
       "(direct) / (none)": 57,
       "naver / organic": 49,
       "m.search.naver.com / referral": 26,
-      "blog.naver.com / referral": 2,
+      "m.blog.naver.com / referral": 4,
+      "blog.naver.com / referral": 3,
       "daum / organic": 1,
-      "m.blog.naver.com / referral": 1
+      "link.naver.com / referral": 1
     },
     "apps/ppe.html": {
       "naver / organic": 3,
@@ -135,38 +136,38 @@
   "yesterdayDetail": {
     "source": [
       [
-        "(direct) / (none)",
-        4
-      ],
-      [
-        "m.search.naver.com / referral",
+        "m.blog.naver.com / referral",
         3
       ],
       [
-        "bing / organic",
-        1
+        "naver / organic",
+        3
+      ],
+      [
+        "(direct) / (none)",
+        2
       ],
       [
         "blog.naver.com / referral",
+        2
+      ],
+      [
+        "m.search.naver.com / referral",
+        2
+      ],
+      [
+        "(not set)",
         1
       ],
       [
-        "google / organic",
-        1
-      ],
-      [
-        "m.blog.naver.com / referral",
+        "link.naver.com / referral",
         1
       ]
     ],
     "country": [
       [
         "South Korea",
-        9
-      ],
-      [
-        "France",
-        1
+        12
       ],
       [
         "United States",
@@ -179,19 +180,23 @@
         3
       ],
       [
+        "Iksan-si",
+        2
+      ],
+      [
         "Incheon",
         2
       ],
       [
-        "Aubervilliers",
+        "Namyangju-si",
+        2
+      ],
+      [
+        "Ansan-si",
         1
       ],
       [
-        "Busan",
-        1
-      ],
-      [
-        "Chilgok-gun",
+        "Asan-si",
         1
       ],
       [
@@ -199,39 +204,43 @@
         1
       ],
       [
-        "Gimhae-si",
-        1
-      ],
-      [
-        "Yangpyeong-gun",
+        "Wanju-gun",
         1
       ]
     ],
     "device": [
       [
+        "desktop",
+        6
+      ],
+      [
         "mobile",
         6
       ],
       [
-        "desktop",
-        5
+        "tablet",
+        1
       ]
     ],
     "pages": [
       [
         "/apps/shift.html",
-        6
+        8
       ],
       [
         "/",
-        4
+        2
       ],
       [
         "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
+        2
+      ],
+      [
+        "/index.html",
         1
       ],
       [
-        "/posts/2026-11-13-gas-mask-cartridge-replacement-wearing-guide.html",
+        "/posts/2026-10-05-angle-grinder-safe-use-guide.html",
         1
       ],
       [
@@ -2101,7 +2110,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-24T09:11:54.769Z",
+    "lastRun": "2026-12-24T17:59:02.083Z",
     "cohort": {
       "new": {
         "total": 17,

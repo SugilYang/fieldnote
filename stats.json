@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-25",
   "yesterday": 13,
-  "total": 551,
+  "total": 552,
   "pages": {
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 150,
-    "apps/shift.html": 142,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 151,
+    "apps/shift.html": 143,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
     "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 6,
@@ -102,7 +102,7 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 58,
+      "(direct) / (none)": 59,
       "naver / organic": 49,
       "m.search.naver.com / referral": 26,
       "m.blog.naver.com / referral": 4,
@@ -154,10 +154,6 @@
       [
         "m.search.naver.com / referral",
         2
-      ],
-      [
-        "(not set)",
-        1
       ],
       [
         "link.naver.com / referral",
@@ -2110,7 +2106,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-25T00:56:50.664Z",
+    "lastRun": "2026-12-25T08:38:14.351Z",
     "cohort": {
       "new": {
         "total": 17,

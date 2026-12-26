@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-26",
-  "yesterday": 5,
-  "total": 558,
+  "yesterday": 14,
+  "total": 566,
   "pages": {
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 155,
-    "apps/shift.html": 144,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 156,
+    "apps/shift.html": 151,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
     "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 6,
@@ -102,10 +102,10 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 59,
+      "(direct) / (none)": 64,
       "naver / organic": 49,
-      "m.search.naver.com / referral": 26,
-      "m.blog.naver.com / referral": 5,
+      "m.search.naver.com / referral": 27,
+      "m.blog.naver.com / referral": 6,
       "blog.naver.com / referral": 3,
       "daum / organic": 1,
       "link.naver.com / referral": 1
@@ -137,10 +137,22 @@
     "source": [
       [
         "(direct) / (none)",
-        3
+        8
+      ],
+      [
+        "m.blog.naver.com / referral",
+        2
       ],
       [
         "m.search.naver.com / referral",
+        2
+      ],
+      [
+        "(not set)",
+        1
+      ],
+      [
+        "bing / organic",
         1
       ],
       [
@@ -151,49 +163,81 @@
     "country": [
       [
         "South Korea",
-        4
+        9
       ],
       [
         "United States",
+        4
+      ],
+      [
+        "Netherlands",
         1
       ]
     ],
     "city": [
       [
-        "Incheon",
-        2
+        "Seoul",
+        4
       ],
       [
-        "Seoul",
+        "Boardman",
         2
       ],
       [
         "Council Bluffs",
+        1
+      ],
+      [
+        "Groningen",
+        1
+      ],
+      [
+        "Icheon-si",
+        1
+      ],
+      [
+        "Incheon",
+        1
+      ],
+      [
+        "Sangju-si",
+        1
+      ],
+      [
+        "Satellite Beach",
+        1
+      ],
+      [
+        "Seongnam-si",
+        1
+      ],
+      [
+        "Yongin-si",
         1
       ]
     ],
     "device": [
       [
         "mobile",
-        3
+        9
       ],
       [
         "desktop",
-        2
+        5
       ]
     ],
     "pages": [
       [
-        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
-        3
+        "/apps/shift.html",
+        8
       ],
       [
         "/",
-        2
+        6
       ],
       [
-        "/apps/shift.html",
-        2
+        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
+        3
       ]
     ]
   },
@@ -2058,7 +2102,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-26T06:57:56.843Z",
+    "lastRun": "2026-12-26T15:57:12.090Z",
     "cohort": {
       "new": {
         "total": 17,

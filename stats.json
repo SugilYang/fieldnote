@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-27",
-  "yesterday": 14,
-  "total": 568,
+  "yesterday": 5,
+  "total": 569,
   "pages": {
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 156,
     "apps/shift.html": 153,
@@ -137,58 +137,34 @@
     "source": [
       [
         "(direct) / (none)",
-        8
-      ],
-      [
-        "m.blog.naver.com / referral",
-        2
+        5
       ],
       [
         "m.search.naver.com / referral",
-        2
-      ],
-      [
-        "bing / organic",
-        1
-      ],
-      [
-        "naver / organic",
         1
       ]
     ],
     "country": [
       [
         "South Korea",
-        9
-      ],
-      [
-        "United States",
         4
       ],
       [
-        "Netherlands",
+        "United States",
         1
       ]
     ],
     "city": [
       [
-        "Seoul",
-        4
+        "Anyang-si",
+        1
       ],
       [
-        "Boardman",
-        2
+        "Asan-si",
+        1
       ],
       [
         "Council Bluffs",
-        1
-      ],
-      [
-        "Groningen",
-        1
-      ],
-      [
-        "Icheon-si",
         1
       ],
       [
@@ -196,44 +172,28 @@
         1
       ],
       [
-        "Sangju-si",
-        1
-      ],
-      [
-        "Satellite Beach",
-        1
-      ],
-      [
-        "Seongnam-si",
-        1
-      ],
-      [
-        "Yongin-si",
+        "Seoul",
         1
       ]
     ],
     "device": [
       [
         "mobile",
-        9
+        4
       ],
       [
         "desktop",
-        5
+        1
       ]
     ],
     "pages": [
       [
-        "/apps/shift.html",
-        8
-      ],
-      [
         "/",
-        6
+        5
       ],
       [
-        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
-        3
+        "/apps/shift.html",
+        2
       ]
     ]
   },
@@ -2098,7 +2058,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-27T12:06:40.666Z",
+    "lastRun": "2026-12-27T17:59:17.446Z",
     "cohort": {
       "new": {
         "total": 17,

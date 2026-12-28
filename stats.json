@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-28",
-  "yesterday": 7,
-  "total": 576,
+  "yesterday": 8,
+  "total": 578,
   "pages": {
-    "apps/shift.html": 157,
+    "apps/shift.html": 158,
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 157,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
@@ -103,7 +103,7 @@
   "tools": {
     "apps/shift.html": {
       "(direct) / (none)": 66,
-      "naver / organic": 50,
+      "naver / organic": 51,
       "m.search.naver.com / referral": 28,
       "m.blog.naver.com / referral": 8,
       "blog.naver.com / referral": 3,
@@ -137,7 +137,7 @@
     "source": [
       [
         "(direct) / (none)",
-        2
+        3
       ],
       [
         "m.blog.naver.com / referral",
@@ -160,6 +160,10 @@
       [
         "Cyprus",
         1
+      ],
+      [
+        "United States",
+        1
       ]
     ],
     "city": [
@@ -169,6 +173,10 @@
       ],
       [
         "",
+        1
+      ],
+      [
+        "Council Bluffs",
         1
       ],
       [
@@ -191,7 +199,7 @@
     "device": [
       [
         "desktop",
-        3
+        4
       ],
       [
         "mobile",
@@ -204,12 +212,12 @@
     ],
     "pages": [
       [
-        "/apps/shift.html",
+        "/",
         4
       ],
       [
-        "/",
-        3
+        "/apps/shift.html",
+        4
       ],
       [
         "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
@@ -2078,7 +2086,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-28T17:59:12.423Z",
+    "lastRun": "2026-12-28T23:44:20.016Z",
     "cohort": {
       "new": {
         "total": 17,

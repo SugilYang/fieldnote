@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-28",
-  "yesterday": 4,
-  "total": 570,
+  "yesterday": 7,
+  "total": 576,
   "pages": {
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 156,
-    "apps/shift.html": 153,
+    "apps/shift.html": 157,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 157,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
     "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 6,
@@ -103,9 +103,9 @@
   "tools": {
     "apps/shift.html": {
       "(direct) / (none)": 66,
-      "naver / organic": 49,
-      "m.search.naver.com / referral": 27,
-      "m.blog.naver.com / referral": 6,
+      "naver / organic": 50,
+      "m.search.naver.com / referral": 28,
+      "m.blog.naver.com / referral": 8,
       "blog.naver.com / referral": 3,
       "daum / organic": 1,
       "link.naver.com / referral": 1
@@ -137,7 +137,15 @@
     "source": [
       [
         "(direct) / (none)",
-        4
+        2
+      ],
+      [
+        "m.blog.naver.com / referral",
+        2
+      ],
+      [
+        "naver / organic",
+        2
       ],
       [
         "m.search.naver.com / referral",
@@ -147,24 +155,24 @@
     "country": [
       [
         "South Korea",
-        3
+        6
       ],
       [
-        "United States",
+        "Cyprus",
         1
       ]
     ],
     "city": [
       [
-        "Anyang-si",
+        "Seoul",
+        2
+      ],
+      [
+        "",
         1
       ],
       [
-        "Asan-si",
-        1
-      ],
-      [
-        "Council Bluffs",
+        "Hwaseong-si",
         1
       ],
       [
@@ -172,28 +180,40 @@
         1
       ],
       [
-        "Seoul",
+        "Pohang-si",
+        1
+      ],
+      [
+        "Yangsan-si",
         1
       ]
     ],
     "device": [
       [
+        "desktop",
+        3
+      ],
+      [
         "mobile",
         3
       ],
       [
-        "desktop",
+        "tablet",
         1
       ]
     ],
     "pages": [
       [
-        "/",
-        5
+        "/apps/shift.html",
+        4
       ],
       [
-        "/apps/shift.html",
-        2
+        "/",
+        3
+      ],
+      [
+        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
+        1
       ]
     ]
   },
@@ -2058,7 +2078,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-28T03:15:47.237Z",
+    "lastRun": "2026-12-28T17:59:12.423Z",
     "cohort": {
       "new": {
         "total": 17,

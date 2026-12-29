@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "yesterday": 8,
   "total": 578,
   "pages": {
@@ -226,7 +226,7 @@
     ]
   },
   "search": {
-    "period": "2026-11-28~2026-12-26",
+    "period": "2026-11-29~2026-12-27",
     "clicks": 0,
     "impressions": 1,
     "queries": [],
@@ -250,77 +250,77 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-18",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": true
     },
     "safety.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-18",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": true
     },
     "case.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-18",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": true
     },
     "tools.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-18",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": true
     },
     "trend.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-18",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": true
     },
     "life.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-18",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": true
     },
     "guide.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-18",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": true
     },
     "apps/shift.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": false
     },
     "apps/injury-rate.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": false
     },
     "apps/convert.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": false
     },
     "apps/dday.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-15",
       "indexedOn": "",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": false
     },
     "posts/2026-11-04-2027-national-technical-qualification-exam-schedule-announcement.html": {
@@ -2007,7 +2007,7 @@
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": false
     },
     "posts/2026-11-19-semiconductor-package-substrate-factory-jobs-ai.html": {
@@ -2035,21 +2035,21 @@
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": false
     },
     "posts/2026-11-23-wire-rope-discard-criteria-inspection-guide.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": false
     },
     "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "baseline": false
     },
     "posts/2026-11-25-industrial-safety-consultant-law-amendment-2026-study.html": {
@@ -2086,7 +2086,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-28T23:44:20.016Z",
+    "lastRun": "2026-12-29T00:06:09.136Z",
     "cohort": {
       "new": {
         "total": 17,

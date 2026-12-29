@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-29",
-  "yesterday": 10,
-  "total": 587,
+  "yesterday": 11,
+  "total": 589,
   "pages": {
-    "apps/shift.html": 168,
+    "apps/shift.html": 169,
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 157,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
@@ -105,7 +105,7 @@
       "(direct) / (none)": 70,
       "naver / organic": 52,
       "m.search.naver.com / referral": 28,
-      "m.blog.naver.com / referral": 13,
+      "m.blog.naver.com / referral": 14,
       "blog.naver.com / referral": 3,
       "daum / organic": 1,
       "link.naver.com / referral": 1
@@ -138,7 +138,7 @@
     "source": [
       [
         "(direct) / (none)",
-        6
+        7
       ],
       [
         "m.blog.naver.com / referral",
@@ -156,7 +156,7 @@
       ],
       [
         "United States",
-        2
+        3
       ]
     ],
     "city": [
@@ -170,6 +170,10 @@
       ],
       [
         "Cheonan-si",
+        1
+      ],
+      [
+        "Council Bluffs",
         1
       ],
       [
@@ -196,7 +200,7 @@
       ],
       [
         "desktop",
-        4
+        5
       ]
     ],
     "pages": [
@@ -206,7 +210,7 @@
       ],
       [
         "/",
-        3
+        4
       ],
       [
         "/apps/convert.html",
@@ -2079,7 +2083,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-29T17:59:04.384Z",
+    "lastRun": "2026-12-29T21:51:59.155Z",
     "cohort": {
       "new": {
         "total": 17,

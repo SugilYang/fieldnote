@@ -1,21 +1,21 @@
 {
   "updated": "2026-12-29",
   "yesterday": 8,
-  "total": 578,
+  "total": 585,
   "pages": {
-    "apps/shift.html": 158,
+    "apps/shift.html": 167,
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 157,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
+    "apps/convert.html": 6,
     "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 6,
     "apps/ppe.html": 5,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
-    "apps/convert.html": 4,
+    "posts/2026-11-13-gas-mask-cartridge-replacement-wearing-guide.html": 5,
     "apps/dday.html": 4,
     "posts/2026-09-30-portable-ladder-fall-accident-analysis.html": 4,
     "posts/2026-09-30-risk-assessment-procedure-guide.html": 4,
     "posts/2026-11-12-lifting-sling-belt-usage-discard-criteria.html": 4,
-    "posts/2026-11-13-gas-mask-cartridge-replacement-wearing-guide.html": 4,
     "posts/2026-10-05-toolbox-meeting-tbm-guide.html": 3,
     "posts/2026-10-16-permit-to-work-system-guide.html": 3,
     "posts/2026-10-19-clamp-meter-usage-guide.html": 3,
@@ -102,10 +102,10 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 66,
-      "naver / organic": 51,
+      "(direct) / (none)": 70,
+      "naver / organic": 52,
       "m.search.naver.com / referral": 28,
-      "m.blog.naver.com / referral": 8,
+      "m.blog.naver.com / referral": 12,
       "blog.naver.com / referral": 3,
       "daum / organic": 1,
       "link.naver.com / referral": 1
@@ -117,6 +117,7 @@
     },
     "apps/convert.html": {
       "(direct) / (none)": 2,
+      "m.blog.naver.com / referral": 2,
       "blog.naver.com / referral": 1,
       "naver / organic": 1
     },
@@ -172,7 +173,7 @@
         2
       ],
       [
-        "",
+        "(not set)",
         1
       ],
       [
@@ -2086,7 +2087,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-29T00:13:28.440Z",
+    "lastRun": "2026-12-29T07:17:28.837Z",
     "cohort": {
       "new": {
         "total": 17,

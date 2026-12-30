@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-30",
-  "yesterday": 17,
-  "total": 605,
+  "yesterday": 18,
+  "total": 606,
   "pages": {
     "apps/shift.html": 179,
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 161,
@@ -153,22 +153,26 @@
         3
       ],
       [
+        "(direct) / (none)",
+        2
+      ],
+      [
         "bing / organic",
         2
       ],
       [
         "blog.naver.com / referral",
         2
-      ],
-      [
-        "(direct) / (none)",
-        1
       ]
     ],
     "country": [
       [
         "South Korea",
         17
+      ],
+      [
+        "United States",
+        1
       ]
     ],
     "city": [
@@ -187,6 +191,10 @@
       [
         "Pohang-si",
         2
+      ],
+      [
+        "",
+        1
       ],
       [
         "Bucheon-si",
@@ -213,6 +221,10 @@
         1
       ],
       [
+        "San Diego",
+        1
+      ],
+      [
         "Yeoju-si",
         1
       ],
@@ -224,7 +236,7 @@
     "device": [
       [
         "desktop",
-        9
+        10
       ],
       [
         "mobile",
@@ -246,6 +258,10 @@
       ],
       [
         "/",
+        1
+      ],
+      [
+        "/guide.html",
         1
       ],
       [
@@ -2115,7 +2131,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-30T16:41:47.229Z",
+    "lastRun": "2026-12-30T17:58:09.443Z",
     "cohort": {
       "new": {
         "total": 17,

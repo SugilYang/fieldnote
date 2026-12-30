@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-30",
-  "yesterday": 11,
-  "total": 603,
+  "yesterday": 17,
+  "total": 605,
   "pages": {
-    "apps/shift.html": 178,
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 160,
+    "apps/shift.html": 179,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 161,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
     "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 7,
@@ -105,7 +105,7 @@
       "(direct) / (none)": 71,
       "naver / organic": 56,
       "m.search.naver.com / referral": 28,
-      "m.blog.naver.com / referral": 16,
+      "m.blog.naver.com / referral": 17,
       "blog.naver.com / referral": 5,
       "daum / organic": 1,
       "link.naver.com / referral": 1
@@ -137,74 +137,98 @@
   "yesterdayDetail": {
     "source": [
       [
-        "(direct) / (none)",
-        7
+        "naver / organic",
+        5
+      ],
+      [
+        "(not set)",
+        4
       ],
       [
         "m.blog.naver.com / referral",
+        4
+      ],
+      [
+        "m.search.naver.com / referral",
+        3
+      ],
+      [
+        "bing / organic",
         2
       ],
       [
-        "naver / organic",
+        "blog.naver.com / referral",
         2
+      ],
+      [
+        "(direct) / (none)",
+        1
       ]
     ],
     "country": [
       [
         "South Korea",
-        8
-      ],
-      [
-        "United States",
-        3
+        17
       ]
     ],
     "city": [
       [
-        "Asan-si",
+        "Seoul",
         3
       ],
       [
-        "Glenview",
+        "Gwangju",
         2
+      ],
+      [
+        "Incheon",
+        2
+      ],
+      [
+        "Pohang-si",
+        2
+      ],
+      [
+        "Bucheon-si",
+        1
       ],
       [
         "Busan",
         1
       ],
       [
-        "Cheonan-si",
+        "Cheongju-si",
         1
       ],
       [
-        "Council Bluffs",
+        "Gapyeong-gun",
         1
       ],
       [
-        "Daejeon",
+        "Gumi-si",
         1
       ],
       [
-        "Incheon",
+        "Hadong-gun",
         1
       ],
       [
-        "Seoul",
+        "Yeoju-si",
         1
       ],
       [
-        "Ulsan",
+        "Yeosu-si",
         1
       ]
     ],
     "device": [
       [
-        "mobile",
-        6
+        "desktop",
+        9
       ],
       [
-        "desktop",
-        5
+        "mobile",
+        8
       ]
     ],
     "pages": [
@@ -213,15 +237,19 @@
         11
       ],
       [
-        "/",
+        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
         4
       ],
       [
-        "/apps/convert.html",
-        2
+        "/posts/2026-10-08-fire-extinguisher-types-use-inspection.html",
+        3
       ],
       [
-        "/posts/2026-11-13-gas-mask-cartridge-replacement-wearing-guide.html",
+        "/",
+        1
+      ],
+      [
+        "/posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html",
         1
       ]
     ]
@@ -2087,7 +2115,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-30T13:03:20.207Z",
+    "lastRun": "2026-12-30T16:41:47.229Z",
     "cohort": {
       "new": {
         "total": 17,

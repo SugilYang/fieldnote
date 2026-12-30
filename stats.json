@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-30",
-  "yesterday": 18,
-  "total": 606,
+  "yesterday": 19,
+  "total": 608,
   "pages": {
-    "apps/shift.html": 179,
+    "apps/shift.html": 180,
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 161,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
@@ -106,7 +106,7 @@
       "naver / organic": 56,
       "m.search.naver.com / referral": 28,
       "m.blog.naver.com / referral": 17,
-      "blog.naver.com / referral": 5,
+      "blog.naver.com / referral": 6,
       "daum / organic": 1,
       "link.naver.com / referral": 1
     },
@@ -149,12 +149,12 @@
         4
       ],
       [
-        "m.search.naver.com / referral",
+        "(direct) / (none)",
         3
       ],
       [
-        "(direct) / (none)",
-        2
+        "m.search.naver.com / referral",
+        3
       ],
       [
         "bing / organic",
@@ -172,7 +172,7 @@
       ],
       [
         "United States",
-        1
+        2
       ]
     ],
     "city": [
@@ -209,6 +209,10 @@
         1
       ],
       [
+        "Council Bluffs",
+        1
+      ],
+      [
         "Gapyeong-gun",
         1
       ],
@@ -236,7 +240,7 @@
     "device": [
       [
         "desktop",
-        10
+        11
       ],
       [
         "mobile",
@@ -258,7 +262,7 @@
       ],
       [
         "/",
-        1
+        2
       ],
       [
         "/guide.html",
@@ -2131,7 +2135,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-30T17:58:09.443Z",
+    "lastRun": "2026-12-30T21:17:20.962Z",
     "cohort": {
       "new": {
         "total": 17,

@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-30",
   "yesterday": 11,
-  "total": 593,
+  "total": 603,
   "pages": {
-    "apps/shift.html": 171,
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 157,
+    "apps/shift.html": 178,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 160,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
     "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 7,
@@ -15,6 +15,7 @@
     "apps/dday.html": 4,
     "posts/2026-09-30-portable-ladder-fall-accident-analysis.html": 4,
     "posts/2026-09-30-risk-assessment-procedure-guide.html": 4,
+    "posts/2026-10-08-fire-extinguisher-types-use-inspection.html": 1,
     "posts/2026-11-12-lifting-sling-belt-usage-discard-criteria.html": 4,
     "posts/2026-10-05-toolbox-meeting-tbm-guide.html": 3,
     "posts/2026-10-16-permit-to-work-system-guide.html": 3,
@@ -57,7 +58,6 @@
     "posts/2026-10-07-air-compressor-pneumatic-tools-guide.html": 1,
     "posts/2026-10-07-press-machine-crush-accident-analysis.html": 1,
     "posts/2026-10-07-safety-signs-colors-and-placement.html": 1,
-    "posts/2026-10-08-fire-extinguisher-types-use-inspection.html": 1,
     "posts/2026-10-13-supervisor-legal-duties-checklist.html": 1,
     "posts/2026-10-15-stacked-load-collapse-crush-accident-analysis.html": 1,
     "posts/2026-10-16-cnc-lathe-milling-craftsman-exam-guide.html": 1,
@@ -102,11 +102,11 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 70,
-      "naver / organic": 53,
+      "(direct) / (none)": 71,
+      "naver / organic": 56,
       "m.search.naver.com / referral": 28,
-      "m.blog.naver.com / referral": 15,
-      "blog.naver.com / referral": 3,
+      "m.blog.naver.com / referral": 16,
+      "blog.naver.com / referral": 5,
       "daum / organic": 1,
       "link.naver.com / referral": 1
     },
@@ -2087,7 +2087,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-30T05:34:50.934Z",
+    "lastRun": "2026-12-30T13:03:20.207Z",
     "cohort": {
       "new": {
         "total": 17,

@@ -1,15 +1,15 @@
 {
   "updated": "2026-12-31",
-  "yesterday": 19,
-  "total": 610,
+  "yesterday": 9,
+  "total": 614,
   "pages": {
-    "apps/shift.html": 181,
-    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 161,
+    "apps/shift.html": 184,
+    "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 162,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
+    "apps/ppe.html": 7,
     "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": 7,
     "apps/convert.html": 6,
-    "apps/ppe.html": 5,
     "posts/2026-10-14-forklift-work-plan-writing-guide.html": 5,
     "posts/2026-11-13-gas-mask-cartridge-replacement-wearing-guide.html": 5,
     "apps/dday.html": 4,
@@ -44,6 +44,7 @@
     "posts/2026-11-03-industrial-safety-consultant-eligibility-schedule.html": 2,
     "posts/2026-11-03-industrial-safety-consultant-first-exam-structure.html": 2,
     "posts/2026-11-03-industrial-safety-consultant-what-they-do.html": 2,
+    "posts/2026-11-04-hard-hat-replacement-cycle-wearing-guide.html": 2,
     "posts/2026-11-18-safety-glasses-anti-fog-mask-winter-tips.html": 2,
     "posts/2026-11-19-grease-gun-usage-amount-nipple-cartridge-guide.html": 2,
     "posts/2026-11-27-industrial-safety-consultant-second-exam-answer-writing.html": 2,
@@ -82,7 +83,6 @@
     "posts/2026-10-29-semiconductor-back-end-packaging-test-jobs.html": 1,
     "posts/2026-11-02-black-ice-winter-commute-driving-tips.html": 1,
     "posts/2026-11-04-2027-national-technical-qualification-exam-schedule-announcement.html": 1,
-    "posts/2026-11-04-hard-hat-replacement-cycle-wearing-guide.html": 1,
     "posts/2026-11-05-industrial-safety-consultant-safety-general-study.html": 1,
     "posts/2026-11-11-pressure-washer-nozzle-usage-safety-guide.html": 1,
     "posts/2026-11-13-construction-safety-industrial-engineer-exam-guide.html": 1,
@@ -102,16 +102,17 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 72,
+      "(direct) / (none)": 73,
       "naver / organic": 56,
-      "m.search.naver.com / referral": 28,
+      "m.search.naver.com / referral": 29,
       "m.blog.naver.com / referral": 17,
-      "blog.naver.com / referral": 6,
+      "blog.naver.com / referral": 7,
       "daum / organic": 1,
       "link.naver.com / referral": 1
     },
     "apps/ppe.html": {
       "naver / organic": 3,
+      "m.blog.naver.com / referral": 2,
       "(direct) / (none)": 1,
       "blog.naver.com / referral": 1
     },
@@ -137,38 +138,34 @@
   "yesterdayDetail": {
     "source": [
       [
-        "naver / organic",
-        5
-      ],
-      [
-        "m.blog.naver.com / referral",
-        4
-      ],
-      [
         "(direct) / (none)",
-        3
-      ],
-      [
-        "m.search.naver.com / referral",
-        3
-      ],
-      [
-        "bing / organic",
         2
       ],
       [
         "blog.naver.com / referral",
         2
+      ],
+      [
+        "m.search.naver.com / referral",
+        2
+      ],
+      [
+        "daum / organic",
+        1
+      ],
+      [
+        "m.blog.naver.com / referral",
+        1
+      ],
+      [
+        "naver / organic",
+        1
       ]
     ],
     "country": [
       [
         "South Korea",
-        17
-      ],
-      [
-        "United States",
-        2
+        9
       ]
     ],
     "city": [
@@ -177,95 +174,59 @@
         3
       ],
       [
-        "Gwangju",
-        2
+        "Anseong-si",
+        1
+      ],
+      [
+        "Hwaseong-si",
+        1
       ],
       [
         "Incheon",
-        2
+        1
+      ],
+      [
+        "Namwon-si",
+        1
       ],
       [
         "Pohang-si",
-        2
-      ],
-      [
-        "(not set)",
         1
       ],
       [
-        "Bucheon-si",
-        1
-      ],
-      [
-        "Busan",
-        1
-      ],
-      [
-        "Cheongju-si",
-        1
-      ],
-      [
-        "Council Bluffs",
-        1
-      ],
-      [
-        "Gapyeong-gun",
-        1
-      ],
-      [
-        "Gumi-si",
-        1
-      ],
-      [
-        "Hadong-gun",
-        1
-      ],
-      [
-        "San Diego",
-        1
-      ],
-      [
-        "Yeoju-si",
-        1
-      ],
-      [
-        "Yeosu-si",
+        "Seongnam-si",
         1
       ]
     ],
     "device": [
       [
         "desktop",
-        11
+        5
       ],
       [
         "mobile",
-        8
+        5
       ]
     ],
     "pages": [
       [
         "/apps/shift.html",
-        11
-      ],
-      [
-        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
-        4
-      ],
-      [
-        "/posts/2026-10-08-fire-extinguisher-types-use-inspection.html",
-        3
+        5
       ],
       [
         "/",
+        4
+      ],
+      [
+        "/apps/ppe.html",
         2
       ],
       [
-        "/guide.html",
+        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
         1
       ],
       [
-        "/posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html",
+        "/posts/2026-11-04-hard-hat-replacement-cycle-wearing-guide.html",
         1
       ]
     ]
@@ -2131,7 +2092,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-31T06:41:16.374Z",
+    "lastRun": "2026-12-31T17:58:50.946Z",
     "cohort": {
       "new": {
         "total": 17,

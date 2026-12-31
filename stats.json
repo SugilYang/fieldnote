@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "yesterday": 19,
-  "total": 608,
+  "total": 610,
   "pages": {
-    "apps/shift.html": 180,
+    "apps/shift.html": 181,
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 161,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
@@ -102,7 +102,7 @@
   },
   "tools": {
     "apps/shift.html": {
-      "(direct) / (none)": 71,
+      "(direct) / (none)": 72,
       "naver / organic": 56,
       "m.search.naver.com / referral": 28,
       "m.blog.naver.com / referral": 17,
@@ -139,10 +139,6 @@
       [
         "naver / organic",
         5
-      ],
-      [
-        "(not set)",
-        4
       ],
       [
         "m.blog.naver.com / referral",
@@ -193,7 +189,7 @@
         2
       ],
       [
-        "",
+        "(not set)",
         1
       ],
       [
@@ -275,7 +271,7 @@
     ]
   },
   "search": {
-    "period": "2026-11-30~2026-12-28",
+    "period": "2026-12-01~2026-12-29",
     "clicks": 0,
     "impressions": 1,
     "queries": [],
@@ -299,91 +295,91 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-18",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "safety.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-18",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "case.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-18",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "tools.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-18",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "trend.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-18",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "life.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-18",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "guide.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-18",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "apps/shift.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "apps/injury-rate.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "apps/convert.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "apps/dday.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-15",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-04-2027-national-technical-qualification-exam-schedule-announcement.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-04-hard-hat-replacement-cycle-wearing-guide.html": {
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-06",
       "indexedOn": "2026-11-08",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-04-woodworking-circular-saw-hand-injury-accident-analysis.html": {
@@ -397,7 +393,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-06",
       "indexedOn": "2026-11-08",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-04-industrial-drone-inspection-jobs-trend.html": {
@@ -432,7 +428,7 @@
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-03-aerial-work-platform-entrapment-accident-analysis.html": {
@@ -474,7 +470,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-04",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-03-industrial-safety-consultant-first-exam-structure.html": {
@@ -607,7 +603,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-03",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "posts/2026-10-28-elevator-craftsman-exam-jobs-guide.html": {
@@ -663,7 +659,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-10-28",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "posts/2026-10-27-forklift-tip-over-accident-analysis.html": {
@@ -691,7 +687,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-10-27",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "posts/2026-10-26-ndt-craftsman-types-exam-guide.html": {
@@ -789,7 +785,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-10-27",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "posts/2026-10-22-confined-space-asphyxiation-accident-analysis.html": {
@@ -803,7 +799,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-10-27",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "posts/2026-10-22-cold-chain-warehouse-jobs-overview.html": {
@@ -929,7 +925,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-10-27",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "posts/2026-10-19-shipyard-jobs-overview.html": {
@@ -1153,7 +1149,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-05-lfp-vs-ncm-battery-difference-production.html": {
@@ -1258,7 +1254,7 @@
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-10-08-slip-trip-fall-accident-analysis.html": {
@@ -1272,7 +1268,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-10-28",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "posts/2026-10-08-ess-energy-storage-industry-overview.html": {
@@ -1398,7 +1394,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-10-27",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "posts/2026-10-05-collaborative-robot-overview.html": {
@@ -1426,7 +1422,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-10-27",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "posts/2026-10-02-electric-shock-accident-analysis.html": {
@@ -1510,7 +1506,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-10-27",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "posts/2026-09-30-portable-ladder-fall-accident-analysis.html": {
@@ -1538,7 +1534,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-10-27",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "posts/2026-09-29-forklift-license-guide.html": {
@@ -1552,7 +1548,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-10-28",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "posts/2026-09-29-legal-safety-training-hours-guide.html": {
@@ -1573,7 +1569,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-10-27",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "posts/2026-09-29-battery-manufacturing-process-overview.html": {
@@ -1587,7 +1583,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-10-27",
       "indexedOn": "2026-11-04",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": true
     },
     "posts/2026-11-06-construction-safety-vs-industrial-safety-engineer.html": {
@@ -1650,7 +1646,7 @@
       "status": "Crawled - currently not indexed",
       "crawled": "2026-11-09",
       "indexedOn": "2026-11-09",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-09-arc-flash-burn-accident-analysis.html": {
@@ -1713,7 +1709,7 @@
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-10-solid-state-battery-mass-production-trend.html": {
@@ -1762,7 +1758,7 @@
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-11-battery-formation-process-aging-jobs.html": {
@@ -1811,7 +1807,7 @@
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-12-battery-materials-plant-nickel-sulfate-cathode-jobs.html": {
@@ -1846,7 +1842,7 @@
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-13-gas-leak-explosion-accident-analysis.html": {
@@ -1909,7 +1905,7 @@
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-16-industrial-exoskeleton-wearable-robot-trend.html": {
@@ -1944,7 +1940,7 @@
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-17-electric-pallet-truck-foot-crush-accident-analysis.html": {
@@ -1958,7 +1954,7 @@
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-17-ai-human-detection-smart-safety-equipment-subsidy.html": {
@@ -1993,7 +1989,7 @@
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-18-cold-storage-freezer-entrapment-hypothermia-accident-analysis.html": {
@@ -2056,7 +2052,7 @@
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-19-semiconductor-package-substrate-factory-jobs-ai.html": {
@@ -2084,21 +2080,21 @@
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-23-wire-rope-discard-criteria-inspection-guide.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-24-earplug-types-ep1-ep2-earmuff-wearing-guide.html": {
       "status": "URL is unknown to Google",
       "crawled": "",
       "indexedOn": "",
-      "checked": "2026-12-30",
+      "checked": "2026-12-31",
       "baseline": false
     },
     "posts/2026-11-25-industrial-safety-consultant-law-amendment-2026-study.html": {
@@ -2135,7 +2131,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2026-12-30T21:17:20.962Z",
+    "lastRun": "2026-12-31T06:41:16.374Z",
     "cohort": {
       "new": {
         "total": 17,

@@ -1,9 +1,9 @@
 {
   "updated": "2027-01-01",
-  "yesterday": 9,
-  "total": 618,
+  "yesterday": 7,
+  "total": 621,
   "pages": {
-    "apps/shift.html": 188,
+    "apps/shift.html": 192,
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 162,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
@@ -104,9 +104,9 @@
     "apps/shift.html": {
       "(direct) / (none)": 73,
       "naver / organic": 56,
-      "m.search.naver.com / referral": 29,
+      "m.search.naver.com / referral": 31,
       "m.blog.naver.com / referral": 21,
-      "blog.naver.com / referral": 7,
+      "blog.naver.com / referral": 9,
       "daum / organic": 1,
       "link.naver.com / referral": 1
     },
@@ -142,7 +142,7 @@
         2
       ],
       [
-        "blog.naver.com / referral",
+        "m.blog.naver.com / referral",
         2
       ],
       [
@@ -150,35 +150,43 @@
         2
       ],
       [
-        "daum / organic",
+        "(not set)",
         1
       ],
       [
-        "m.blog.naver.com / referral",
-        1
-      ],
-      [
-        "naver / organic",
+        "blog.naver.com / referral",
         1
       ]
     ],
     "country": [
       [
         "South Korea",
-        9
+        6
+      ],
+      [
+        "United States",
+        1
       ]
     ],
     "city": [
       [
-        "Seoul",
-        3
-      ],
-      [
-        "Anseong-si",
+        "Asan-si",
         1
       ],
       [
-        "Hwaseong-si",
+        "Changwon-si",
+        1
+      ],
+      [
+        "Cheongju-si",
+        1
+      ],
+      [
+        "Council Bluffs",
+        1
+      ],
+      [
+        "Gumi-si",
         1
       ],
       [
@@ -186,48 +194,28 @@
         1
       ],
       [
-        "Namwon-si",
-        1
-      ],
-      [
-        "Pohang-si",
-        1
-      ],
-      [
-        "Seongnam-si",
+        "Seoul",
         1
       ]
     ],
     "device": [
       [
-        "desktop",
+        "mobile",
         5
       ],
       [
-        "mobile",
-        5
+        "desktop",
+        2
       ]
     ],
     "pages": [
       [
         "/apps/shift.html",
-        5
+        8
       ],
       [
         "/",
         4
-      ],
-      [
-        "/apps/ppe.html",
-        2
-      ],
-      [
-        "/posts/2026-10-22-safety-harness-wearing-anchor-guide.html",
-        1
-      ],
-      [
-        "/posts/2026-11-04-hard-hat-replacement-cycle-wearing-guide.html",
-        1
       ]
     ]
   },
@@ -2092,7 +2080,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2027-01-01T12:02:09.576Z",
+    "lastRun": "2027-01-01T21:44:30.449Z",
     "cohort": {
       "new": {
         "total": 17,

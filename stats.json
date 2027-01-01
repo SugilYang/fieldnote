@@ -1,9 +1,9 @@
 {
   "updated": "2027-01-01",
   "yesterday": 9,
-  "total": 617,
+  "total": 618,
   "pages": {
-    "apps/shift.html": 185,
+    "apps/shift.html": 188,
     "posts/2026-10-22-safety-harness-wearing-anchor-guide.html": 162,
     "posts/2026-10-12-msds-reading-ghs-pictograms.html": 16,
     "posts/2026-09-29-torque-wrench-types-and-usage.html": 8,
@@ -105,7 +105,7 @@
       "(direct) / (none)": 73,
       "naver / organic": 56,
       "m.search.naver.com / referral": 29,
-      "m.blog.naver.com / referral": 18,
+      "m.blog.naver.com / referral": 21,
       "blog.naver.com / referral": 7,
       "daum / organic": 1,
       "link.naver.com / referral": 1
@@ -2092,7 +2092,7 @@
     "checked": 46,
     "unchecked": 0,
     "indexedAmongChecked": 1,
-    "lastRun": "2027-01-01T07:32:21.024Z",
+    "lastRun": "2027-01-01T11:47:09.808Z",
     "cohort": {
       "new": {
         "total": 17,

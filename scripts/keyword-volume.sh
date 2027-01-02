@@ -22,7 +22,7 @@ if rows is None:
     print("조회 실패:", json.dumps(d, ensure_ascii=False)[:300]); sys.exit(1)
 num = lambda v: v if isinstance(v, int) else 5  # "< 10"은 5로 친다
 rows.sort(key=lambda r: -(num(r["monthlyPcQcCnt"]) + num(r["monthlyMobileQcCnt"])))
-print("키워드 | PC | 모바일  (월간 검색 수, ★ = 넣은 키워드)")
-for r in [r for r in rows if r["relKeyword"] in want] + [r for r in rows if r["relKeyword"] not in want][:15]:
-    print(("★ " if r["relKeyword"] in want else "  ") + r["relKeyword"], "|", r["monthlyPcQcCnt"], "|", r["monthlyMobileQcCnt"])
+print("키워드 | PC | 모바일 | 광고 경쟁  (월간 검색 수, ★ = 넣은 키워드, 아래는 연관 키워드 30개)")
+for r in [r for r in rows if r["relKeyword"] in want] + [r for r in rows if r["relKeyword"] not in want][:30]:
+    print(("★ " if r["relKeyword"] in want else "  ") + r["relKeyword"], "|", r["monthlyPcQcCnt"], "|", r["monthlyMobileQcCnt"], "|", r.get("compIdx", "-"))
 ' "$@"

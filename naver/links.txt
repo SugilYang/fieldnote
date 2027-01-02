@@ -4,16 +4,16 @@
 줄자 끝 고리가 흔들리는 이유 | https://blog.naver.com/fedor0725/224472027731
 전동자키 사용법 | https://blog.naver.com/fedor0725/224488180505
 안전화 수명 | https://blog.naver.com/fedor0725/224484303690
-임팩트렌치 사용법 | https://blog.naver.com/fedor0725/224480085061
+임팩렌치(임팩트렌치) 사용법 | https://blog.naver.com/fedor0725/224480085061
 고압세척기 사용법 | https://blog.naver.com/fedor0725/224472682606
 안전대 착용법 | https://blog.naver.com/fedor0725/224492593591
 방독마스크 정화통 교체 주기 | https://blog.naver.com/fedor0725/224475391333
 체인블럭 사용법 | https://blog.naver.com/fedor0725/224490229391
-그리스건 사용법 | https://blog.naver.com/fedor0725/224482957487
+구리스건(그리스건) 사용법 | https://blog.naver.com/fedor0725/224482957487
 귀마개 착용법 | https://blog.naver.com/fedor0725/224497823067
 안전화 교체 시기, 알림판에 적어 두는 법 | https://blog.naver.com/fedor0725/224499437656
 방진마스크 착용법 | https://blog.naver.com/fedor0725/224501342921
-후크미터(클램프미터) 사용법 | https://blog.naver.com/fedor0725/224502500813
+후크메타(클램프미터) 사용법 | https://blog.naver.com/fedor0725/224502500813
 토크렌치 사용법 | https://blog.naver.com/fedor0725/224503559351
 그라인더 사용법 | https://blog.naver.com/fedor0725/224505048011
 소화기 사용법 | https://blog.naver.com/fedor0725/224505309458
@@ -27,7 +27,7 @@
 방진마스크 1급 2급 차이, KF94는 1급이 아니에요 | https://blog.naver.com/fedor0725/224511529650
 방한장갑, 드릴·그라인더 앞에서는 한 켤레로 안 돼요 | https://blog.naver.com/fedor0725/224512282407
 텐트 난로 일산화탄소, 45초면 위험 농도까지 올라요 | https://blog.naver.com/fedor0725/224513677305
-전기히터 멀티탭, 뒷면 숫자부터 확인하세요 | https://blog.naver.com/fedor0725/224514448683
+멀티탭 용량, 전기히터 꽂기 전 뒷면 숫자부터 보세요 | https://blog.naver.com/fedor0725/224514448683
 수도 동파 방지, 물은 똑똑 말고 졸졸 틀어야 해요 | https://blog.naver.com/fedor0725/224514854216
 토크렌치 범위 고르는 법, 1-5짜리로는 휠너트 못 조여요 | https://blog.naver.com/fedor0725/224515440073
 한파주의보 한파경보 차이, 야외 작업은 해도 되나요? | https://blog.naver.com/fedor0725/224516584500
@@ -35,7 +35,7 @@
 염화칼슘 소금 차이, 영하 9도가 갈림길이에요 | https://blog.naver.com/fedor0725/224518431121
 산업안전기사 산업기사 차이, 2027년엔 필기 과목이 같아요 | https://blog.naver.com/fedor0725/224518750803
 안전모 AB AE ABE 차이, 전기 작업에 AB는 안 돼요 | https://blog.naver.com/fedor0725/224519806719
-임팩트 드라이버 렌치 차이, 세다고 렌치가 답은 아니에요 | https://blog.naver.com/fedor0725/224520814044
+임팩드라이버 임팩렌치 차이, 세다고 렌치가 답은 아니에요 | https://blog.naver.com/fedor0725/224520814044
 산업안전기사 응시자격, 경력 4년이면 학과는 안 봐요 | https://blog.naver.com/fedor0725/224521399562
 자동차 배터리 방전, 틱틱 소리만 나면 이 순서로 살려요 | https://blog.naver.com/fedor0725/224522662146
 보일러 외출모드 예약모드 차이, 전원 뽑으면 동파돼요 | https://blog.naver.com/fedor0725/224522801707
@@ -44,12 +44,12 @@
 안전화 고르는 법, 제일 튼튼한 걸 사면 오히려 안 신어요 | https://blog.naver.com/fedor0725/224524624831
 자동차 앞유리 얼었을 때, 뜨거운 물 부으면 금 가요 | https://blog.naver.com/fedor0725/224525270996
 떨어지면 꺼지는 그라인더, 손을 놔도 돈다면 잠금 스위치예요 | https://blog.naver.com/fedor0725/224525988731
-겨울 차 예열 시간, 5분 공회전보다 20초 뒤 서행이에요 | https://blog.naver.com/fedor0725/224526858239
+자동차 예열 시간, 5분 공회전보다 20초 뒤 서행이에요 | https://blog.naver.com/fedor0725/224526858239
 산업안전기사 필기 합격 기준, 평균 60점 넘어도 떨어져요 | https://blog.naver.com/fedor0725/224527873763
 숙취운전 단속, 송년회 다음 날 아침에도 0.03%면 걸려요 | https://blog.naver.com/fedor0725/224528620725
 블랙아이스, 비 그친 뒤 영하 아침엔 제동거리가 5배 | https://blog.naver.com/fedor0725/224529635837
 전기장판 화재, 접어서 보관하면 그 자리 열선이 상해요 | https://blog.naver.com/fedor0725/224530171941
-장거리 운전 졸음, 커피보다 졸음쉼터 15분이 먼저예요 | https://blog.naver.com/fedor0725/224530874917
+졸음운전, 커피보다 졸음쉼터 15분이 먼저예요 | https://blog.naver.com/fedor0725/224530874917
 아이젠 체인젠 차이, 해돋이 산이 어디냐로 갈려요 | https://blog.naver.com/fedor0725/224531174421
 수도 얼었을 때 녹이는 법, 50도 넘는 물은 계량기 고장 나요 | https://blog.naver.com/fedor0725/224531542512
 뽁뽁이 붙이는 법, 유리만 말고 창틀까지 덮어야 효과 커요 | https://blog.naver.com/fedor0725/224532588049
@@ -63,4 +63,4 @@
 2027년 달라지는 도로교통법, 술 마신 사람에게 차 키만 줘도 처벌 | https://blog.naver.com/fedor0725/224538194098
 화재감지기 삐 소리, 배터리부터 빼면 경보도 멈춰요 | https://blog.naver.com/fedor0725/224539453670
 눈 온 뒤 하부세차, 노즐을 바짝 대면 오히려 상해요 | https://blog.naver.com/fedor0725/224539703459
-동상 응급처치, 뜨거운 물 말고 38~42도 물에 담가요 | https://blog.naver.com/fedor0725/224540252493
+동상 증상과 응급처치, 뜨거운 물 말고 38~42도 물 | https://blog.naver.com/fedor0725/224540252493
